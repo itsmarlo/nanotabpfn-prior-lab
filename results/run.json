@@ -1,0 +1,43 @@
+{
+  "device": "cpu",
+  "platform": "macOS-26.7.5-arm64-arm-64bit",
+  "torch": "2.10.0",
+  "steps": 750,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "timings": [
+    {
+      "model": "course-lines",
+      "seed": 42,
+      "seconds": 17.68
+    },
+    {
+      "model": "outlier-lines",
+      "seed": 42,
+      "seconds": 16.59
+    },
+    {
+      "model": "course-lines",
+      "seed": 43,
+      "seconds": 16.58
+    },
+    {
+      "model": "outlier-lines",
+      "seed": 43,
+      "seconds": 18.53
+    },
+    {
+      "model": "course-lines",
+      "seed": 44,
+      "seconds": 17.27
+    },
+    {
+      "model": "outlier-lines",
+      "seed": 44,
+      "seconds": 18.58
+    }
+  ]
+}
