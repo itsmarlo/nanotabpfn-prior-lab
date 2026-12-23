@@ -87,9 +87,9 @@ def line_tables():
     return torch.stack((first, second), dim=-1), labels, context_size
 
 
-def corrupt(features, reference, rng):
+def corrupt(features, reference, rng, *, rate=OUTLIER_RATE):
     """Add sparse signed spikes in units of each clean context column's SD."""
-    selected = rng.random(features.shape) < OUTLIER_RATE
+    selected = rng.random(features.shape) < rate
     signs = np.where(rng.random(features.shape) < 0.5, -1.0, 1.0)
     scales = reference.std(axis=-2, ddof=1, keepdims=True)
     return (features + selected * signs * OUTLIER_SCALE * scales).astype(
@@ -155,29 +155,36 @@ def score(dataset, condition, split, prior, seed, labels, probabilities):
     }
 
 
-def evaluate(models):
+def real_splits():
     for dataset, x, y in real_datasets():
         splitter = StratifiedShuffleSplit(n_splits=SPLITS, train_size=CONTEXT_SIZE,
                                          random_state=2201)
         for split, (context, query) in enumerate(splitter.split(x, y), start=1):
-            # A context-constant column has no reliable scale. Drop it in both conditions.
+            # A context-constant column has no reliable scale.
             active = x[context].std(axis=0) > 0
-            clean_context = x[context][:, active]
-            clean_query = x[query][:, active]
-            corrupted = corrupt(np.concatenate((clean_context, clean_query)), clean_context,
-                                np.random.default_rng(5500 + split))
-            conditions = (
-                ("clean", clean_context, clean_query),
-                ("outliers", corrupted[:CONTEXT_SIZE], corrupted[CONTEXT_SIZE:]),
-            )
-            for condition, context_x, query_x in conditions:
-                logreg = make_pipeline(StandardScaler(), LogisticRegression())
-                logreg.fit(context_x, y[context])
-                yield score(dataset, condition, split, "logistic", "",
-                            y[query], logreg.predict_proba(query_x)[:, 1])
-                for (prior, seed), model in models.items():
-                    yield score(dataset, condition, split, prior, seed, y[query],
-                                predict(model, context_x, y[context], query_x))
+            yield dataset, split, x[context][:, active], y[context], x[query][:, active], y[query]
+
+
+def logistic_probabilities(context_x, context_y, query_x):
+    logreg = make_pipeline(StandardScaler(), LogisticRegression())
+    logreg.fit(context_x, context_y)
+    return logreg.predict_proba(query_x)[:, 1]
+
+
+def evaluate(models):
+    for dataset, split, clean_context, context_y, clean_query, query_y in real_splits():
+        corrupted = corrupt(np.concatenate((clean_context, clean_query)), clean_context,
+                            np.random.default_rng(5500 + split))
+        conditions = (
+            ("clean", clean_context, clean_query),
+            ("outliers", corrupted[:CONTEXT_SIZE], corrupted[CONTEXT_SIZE:]),
+        )
+        for condition, context_x, query_x in conditions:
+            yield score(dataset, condition, split, "logistic", "", query_y,
+                        logistic_probabilities(context_x, context_y, query_x))
+            for (prior, seed), model in models.items():
+                yield score(dataset, condition, split, prior, seed, query_y,
+                            predict(model, context_x, context_y, query_x))
 
 
 def main():

@@ -1,0 +1,2201 @@
+dataset,condition,split,model,seed,roc_auc,accuracy
+Breast cancer,clean,1,logistic,,0.9817210682492583,0.9236499068901304
+Breast cancer,clean,1,logistic-clipped,,0.9862166172106825,0.9329608938547486
+Breast cancer,clean,1,course-lines,42,0.17968842729970327,0.2569832402234637
+Breast cancer,clean,1,course-lines-clipped,42,0.191973293768546,0.27932960893854747
+Breast cancer,clean,1,outlier-lines,42,0.8267210682492583,0.7318435754189944
+Breast cancer,clean,1,course-lines,43,0.946261127596439,0.7988826815642458
+Breast cancer,clean,1,course-lines-clipped,43,0.9245994065281898,0.7877094972067039
+Breast cancer,clean,1,outlier-lines,43,0.4713056379821959,0.478584729981378
+Breast cancer,clean,1,course-lines,44,0.3239169139465875,0.5977653631284916
+Breast cancer,clean,1,course-lines-clipped,44,0.22772997032640951,0.547486033519553
+Breast cancer,clean,1,outlier-lines,44,0.5502522255192878,0.5102420856610801
+Breast cancer,context-only,1,logistic,,0.982759643916914,0.8957169459962756
+Breast cancer,context-only,1,logistic-clipped,,0.989272997032641,0.9143389199255121
+Breast cancer,context-only,1,course-lines,42,0.09796735905044512,0.16945996275605213
+Breast cancer,context-only,1,course-lines-clipped,42,0.11040059347181011,0.18063314711359404
+Breast cancer,context-only,1,outlier-lines,42,0.33332344213649845,0.36685288640595903
+Breast cancer,context-only,1,course-lines,43,0.097433234421365,0.3985102420856611
+Breast cancer,context-only,1,course-lines-clipped,43,0.3157715133531157,0.5307262569832403
+Breast cancer,context-only,1,outlier-lines,43,0.0699406528189911,0.2048417132216015
+Breast cancer,context-only,1,course-lines,44,0.2232640949554896,0.3500931098696462
+Breast cancer,context-only,1,course-lines-clipped,44,0.2138278931750742,0.3743016759776536
+Breast cancer,context-only,1,outlier-lines,44,0.26569732937685464,0.5977653631284916
+Breast cancer,query-only,1,logistic,,0.9444955489614244,0.8864059590316573
+Breast cancer,query-only,1,logistic-clipped,,0.9752522255192878,0.9162011173184358
+Breast cancer,query-only,1,course-lines,42,0.5391543026706231,0.6033519553072626
+Breast cancer,query-only,1,course-lines-clipped,42,0.45967359050445106,0.5288640595903166
+Breast cancer,query-only,1,outlier-lines,42,0.24132047477744809,0.2737430167597765
+Breast cancer,query-only,1,course-lines,43,0.7765875370919882,0.6964618249534451
+Breast cancer,query-only,1,course-lines-clipped,43,0.9537240356083087,0.8621973929236499
+Breast cancer,query-only,1,outlier-lines,43,0.2863056379821959,0.329608938547486
+Breast cancer,query-only,1,course-lines,44,0.6313501483679524,0.6089385474860335
+Breast cancer,query-only,1,course-lines-clipped,44,0.4602967359050445,0.5679702048417132
+Breast cancer,query-only,1,outlier-lines,44,0.5419584569732938,0.6182495344506518
+Breast cancer,both,1,logistic,,0.8893323442136498,0.8472998137802608
+Breast cancer,both,1,logistic-clipped,,0.9587833827893174,0.8901303538175046
+Breast cancer,both,1,course-lines,42,0.3840727002967359,0.441340782122905
+Breast cancer,both,1,course-lines-clipped,42,0.33041543026706227,0.4059590316573557
+Breast cancer,both,1,outlier-lines,42,0.5731899109792284,0.5996275605214153
+Breast cancer,both,1,course-lines,43,0.2426261127596439,0.4543761638733706
+Breast cancer,both,1,course-lines-clipped,43,0.46333827893175067,0.5977653631284916
+Breast cancer,both,1,outlier-lines,43,0.07856083086053413,0.1564245810055866
+Breast cancer,both,1,course-lines,44,0.4611424332344214,0.4897579143389199
+Breast cancer,both,1,course-lines-clipped,44,0.5198961424332345,0.5884543761638734
+Breast cancer,both,1,outlier-lines,44,0.37689910979228486,0.409683426443203
+Breast cancer,both-double-rate,1,logistic,,0.8348367952522255,0.7839851024208566
+Breast cancer,both-double-rate,1,logistic-clipped,,0.90553412462908,0.8417132216014898
+Breast cancer,both-double-rate,1,course-lines,42,0.28744065281899106,0.41899441340782123
+Breast cancer,both-double-rate,1,course-lines-clipped,42,0.27065281899109794,0.42830540037243947
+Breast cancer,both-double-rate,1,outlier-lines,42,0.5659792284866468,0.5567970204841713
+Breast cancer,both-double-rate,1,course-lines,43,0.17283382789317508,0.3426443202979516
+Breast cancer,both-double-rate,1,course-lines-clipped,43,0.1643620178041543,0.3575418994413408
+Breast cancer,both-double-rate,1,outlier-lines,43,0.11157270029673592,0.1787709497206704
+Breast cancer,both-double-rate,1,course-lines,44,0.39746290801186945,0.49906890130353815
+Breast cancer,both-double-rate,1,course-lines-clipped,44,0.556379821958457,0.6350093109869647
+Breast cancer,both-double-rate,1,outlier-lines,44,0.3315875370919881,0.36312849162011174
+Breast cancer,clean,2,logistic,,0.9846587537091989,0.9180633147113594
+Breast cancer,clean,2,logistic-clipped,,0.9833531157270029,0.9180633147113594
+Breast cancer,clean,2,course-lines,42,0.22853115727002968,0.31098696461824954
+Breast cancer,clean,2,course-lines-clipped,42,0.2745548961424332,0.3258845437616387
+Breast cancer,clean,2,outlier-lines,42,0.7487388724035609,0.6741154562383612
+Breast cancer,clean,2,course-lines,43,0.8457418397626112,0.770949720670391
+Breast cancer,clean,2,course-lines-clipped,43,0.8677448071216618,0.7616387337057728
+Breast cancer,clean,2,outlier-lines,43,0.43200296735905036,0.45251396648044695
+Breast cancer,clean,2,course-lines,44,0.31977744807121655,0.4823091247672253
+Breast cancer,clean,2,course-lines-clipped,44,0.28738872403560833,0.49162011173184356
+Breast cancer,clean,2,outlier-lines,44,0.5470919881305638,0.49162011173184356
+Breast cancer,context-only,2,logistic,,0.9793916913946588,0.8845437616387337
+Breast cancer,context-only,2,logistic-clipped,,0.987240356083086,0.9124767225325885
+Breast cancer,context-only,2,course-lines,42,0.19784866468842732,0.24208566108007448
+Breast cancer,context-only,2,course-lines-clipped,42,0.24080118694362018,0.25884543761638734
+Breast cancer,context-only,2,outlier-lines,42,0.33945103857566766,0.2849162011173184
+Breast cancer,context-only,2,course-lines,43,0.27648367952522257,0.48044692737430167
+Breast cancer,context-only,2,course-lines-clipped,43,0.457166172106825,0.6163873370577281
+Breast cancer,context-only,2,outlier-lines,43,0.06952522255192879,0.15456238361266295
+Breast cancer,context-only,2,course-lines,44,0.2636721068249258,0.3575418994413408
+Breast cancer,context-only,2,course-lines-clipped,44,0.286379821958457,0.35195530726256985
+Breast cancer,context-only,2,outlier-lines,44,0.34721068249258163,0.5102420856610801
+Breast cancer,query-only,2,logistic,,0.9401928783382789,0.8715083798882681
+Breast cancer,query-only,2,logistic-clipped,,0.9717507418397625,0.9031657355679702
+Breast cancer,query-only,2,course-lines,42,0.6393620178041542,0.6405959031657356
+Breast cancer,query-only,2,course-lines-clipped,42,0.5621513353115728,0.5549348230912476
+Breast cancer,query-only,2,outlier-lines,42,0.2473887240356083,0.2756052141527002
+Breast cancer,query-only,2,course-lines,43,0.7699258160237389,0.7113594040968343
+Breast cancer,query-only,2,course-lines-clipped,43,0.9144658753709198,0.8100558659217877
+Breast cancer,query-only,2,outlier-lines,43,0.30767062314540056,0.3426443202979516
+Breast cancer,query-only,2,course-lines,44,0.5012611275964391,0.521415270018622
+Breast cancer,query-only,2,course-lines-clipped,44,0.3631305637982196,0.5065176908752328
+Breast cancer,query-only,2,outlier-lines,44,0.45670623145400596,0.5549348230912476
+Breast cancer,both,2,logistic,,0.8869584569732939,0.8342644320297952
+Breast cancer,both,2,logistic-clipped,,0.9642878338278931,0.9031657355679702
+Breast cancer,both,2,course-lines,42,0.43159495548961424,0.45251396648044695
+Breast cancer,both,2,course-lines-clipped,42,0.47482195845697334,0.46368715083798884
+Breast cancer,both,2,outlier-lines,42,0.506513353115727,0.5512104283054003
+Breast cancer,both,2,course-lines,43,0.30152818991097924,0.49162011173184356
+Breast cancer,both,2,course-lines-clipped,43,0.523813056379822,0.6163873370577281
+Breast cancer,both,2,outlier-lines,43,0.08851632047477746,0.16387337057728119
+Breast cancer,both,2,course-lines,44,0.4694807121661721,0.4823091247672253
+Breast cancer,both,2,course-lines-clipped,44,0.5529525222551929,0.5679702048417132
+Breast cancer,both,2,outlier-lines,44,0.40078635014836794,0.40782122905027934
+Breast cancer,both-double-rate,2,logistic,,0.7974480712166172,0.7430167597765364
+Breast cancer,both-double-rate,2,logistic-clipped,,0.9075074183976262,0.8472998137802608
+Breast cancer,both-double-rate,2,course-lines,42,0.3809643916913946,0.48789571694599626
+Breast cancer,both-double-rate,2,course-lines-clipped,42,0.4438278931750742,0.515828677839851
+Breast cancer,both-double-rate,2,outlier-lines,42,0.5610089020771514,0.5586592178770949
+Breast cancer,both-double-rate,2,course-lines,43,0.22244807121661722,0.45623836126629425
+Breast cancer,both-double-rate,2,course-lines-clipped,43,0.25712166172106826,0.5009310986964618
+Breast cancer,both-double-rate,2,outlier-lines,43,0.12725519287833828,0.18994413407821228
+Breast cancer,both-double-rate,2,course-lines,44,0.4841913946587537,0.5493482309124768
+Breast cancer,both-double-rate,2,course-lines-clipped,44,0.6628041543026706,0.6573556797020484
+Breast cancer,both-double-rate,2,outlier-lines,44,0.3047626112759644,0.36312849162011174
+Breast cancer,clean,3,logistic,,0.9926261127596439,0.9683426443202979
+Breast cancer,clean,3,logistic-clipped,,0.9932195845697329,0.9739292364990689
+Breast cancer,clean,3,course-lines,42,0.2520919881305638,0.35567970204841715
+Breast cancer,clean,3,course-lines-clipped,42,0.3128635014836796,0.3780260707635009
+Breast cancer,clean,3,outlier-lines,42,0.7935756676557864,0.6983240223463687
+Breast cancer,clean,3,course-lines,43,0.9169287833827894,0.851024208566108
+Breast cancer,clean,3,course-lines-clipped,43,0.9294955489614243,0.8770949720670391
+Breast cancer,clean,3,outlier-lines,43,0.47734421364985163,0.515828677839851
+Breast cancer,clean,3,course-lines,44,0.5284272997032642,0.6573556797020484
+Breast cancer,clean,3,course-lines-clipped,44,0.5111275964391692,0.6126629422718808
+Breast cancer,clean,3,outlier-lines,44,0.5730860534124629,0.5121042830540037
+Breast cancer,context-only,3,logistic,,0.9858011869436203,0.9385474860335196
+Breast cancer,context-only,3,logistic-clipped,,0.992759643916914,0.9608938547486033
+Breast cancer,context-only,3,course-lines,42,0.07599406528189911,0.2011173184357542
+Breast cancer,context-only,3,course-lines-clipped,42,0.15234421364985162,0.23649906890130354
+Breast cancer,context-only,3,outlier-lines,42,0.24442136498516318,0.30353817504655495
+Breast cancer,context-only,3,course-lines,43,0.10682492581602374,0.48044692737430167
+Breast cancer,context-only,3,course-lines-clipped,43,0.5083160237388724,0.6294227188081937
+Breast cancer,context-only,3,outlier-lines,43,0.0738278931750742,0.18808193668528864
+Breast cancer,context-only,3,course-lines,44,0.24234421364985165,0.42830540037243947
+Breast cancer,context-only,3,course-lines-clipped,44,0.5097329376854599,0.6573556797020484
+Breast cancer,context-only,3,outlier-lines,44,0.36486646884273,0.5195530726256983
+Breast cancer,query-only,3,logistic,,0.9034124629080118,0.8417132216014898
+Breast cancer,query-only,3,logistic-clipped,,0.9721513353115726,0.925512104283054
+Breast cancer,query-only,3,course-lines,42,0.697833827893175,0.6685288640595903
+Breast cancer,query-only,3,course-lines-clipped,42,0.573820474777448,0.5679702048417132
+Breast cancer,query-only,3,outlier-lines,42,0.20759643916913947,0.25884543761638734
+Breast cancer,query-only,3,course-lines,43,0.7473145400593473,0.7355679702048417
+Breast cancer,query-only,3,course-lines-clipped,43,0.910207715133531,0.8733705772811918
+Breast cancer,query-only,3,outlier-lines,43,0.30747774480712164,0.30353817504655495
+Breast cancer,query-only,3,course-lines,44,0.7312908011869436,0.6964618249534451
+Breast cancer,query-only,3,course-lines-clipped,44,0.562759643916914,0.6294227188081937
+Breast cancer,query-only,3,outlier-lines,44,0.5283827893175074,0.5623836126629422
+Breast cancer,both,3,logistic,,0.8804451038575667,0.8007448789571695
+Breast cancer,both,3,logistic-clipped,,0.9658011869436203,0.9031657355679702
+Breast cancer,both,3,course-lines,42,0.41516320474777446,0.4692737430167598
+Breast cancer,both,3,course-lines-clipped,42,0.44643175074183983,0.4729981378026071
+Breast cancer,both,3,outlier-lines,42,0.5079228486646884,0.5418994413407822
+Breast cancer,both,3,course-lines,43,0.3331008902077151,0.5307262569832403
+Breast cancer,both,3,course-lines-clipped,43,0.6439169139465876,0.6890130353817505
+Breast cancer,both,3,outlier-lines,43,0.12507418397626116,0.21787709497206703
+Breast cancer,both,3,course-lines,44,0.5095919881305638,0.5139664804469274
+Breast cancer,both,3,course-lines-clipped,44,0.6483234421364985,0.6722532588454376
+Breast cancer,both,3,outlier-lines,44,0.5177893175074184,0.4729981378026071
+Breast cancer,both-double-rate,3,logistic,,0.6682640949554896,0.6480446927374302
+Breast cancer,both-double-rate,3,logistic-clipped,,0.7893471810089021,0.7430167597765364
+Breast cancer,both-double-rate,3,course-lines,42,0.3205489614243323,0.4897579143389199
+Breast cancer,both-double-rate,3,course-lines-clipped,42,0.5195697329376855,0.5344506517690876
+Breast cancer,both-double-rate,3,outlier-lines,42,0.4976112759643917,0.5083798882681564
+Breast cancer,both-double-rate,3,course-lines,43,0.21824925816023744,0.44692737430167595
+Breast cancer,both-double-rate,3,course-lines-clipped,43,0.2509643916913947,0.48789571694599626
+Breast cancer,both-double-rate,3,outlier-lines,43,0.13752225519287836,0.18435754189944134
+Breast cancer,both-double-rate,3,course-lines,44,0.4446290801186944,0.5232774674115456
+Breast cancer,both-double-rate,3,course-lines-clipped,44,0.7120029673590504,0.6815642458100558
+Breast cancer,both-double-rate,3,outlier-lines,44,0.37851632047477746,0.3817504655493482
+Breast cancer,clean,4,logistic,,0.9894807121661721,0.9590316573556797
+Breast cancer,clean,4,logistic-clipped,,0.9910089020771513,0.9590316573556797
+Breast cancer,clean,4,course-lines,42,0.22973293768545996,0.33519553072625696
+Breast cancer,clean,4,course-lines-clipped,42,0.2218100890207715,0.3463687150837989
+Breast cancer,clean,4,outlier-lines,42,0.8468694362017803,0.7299813780260708
+Breast cancer,clean,4,course-lines,43,0.9533086053412463,0.8640595903165735
+Breast cancer,clean,4,course-lines-clipped,43,0.9727596439169139,0.8752327746741154
+Breast cancer,clean,4,outlier-lines,43,0.6193026706231454,0.5810055865921788
+Breast cancer,clean,4,course-lines,44,0.5001632047477744,0.6256983240223464
+Breast cancer,clean,4,course-lines-clipped,44,0.3805192878338278,0.5567970204841713
+Breast cancer,clean,4,outlier-lines,44,0.5399851632047478,0.4767225325884544
+Breast cancer,context-only,4,logistic,,0.9887091988130563,0.9329608938547486
+Breast cancer,context-only,4,logistic-clipped,,0.990786350148368,0.957169459962756
+Breast cancer,context-only,4,course-lines,42,0.10149851632047478,0.22532588454376165
+Breast cancer,context-only,4,course-lines-clipped,42,0.14617210682492582,0.21042830540037244
+Breast cancer,context-only,4,outlier-lines,42,0.17066765578635015,0.24953445065176907
+Breast cancer,context-only,4,course-lines,43,0.48556379821958456,0.6368715083798883
+Breast cancer,context-only,4,course-lines-clipped,43,0.7403560830860535,0.7281191806331471
+Breast cancer,context-only,4,outlier-lines,43,0.20551928783382792,0.3780260707635009
+Breast cancer,context-only,4,course-lines,44,0.3420623145400593,0.6294227188081937
+Breast cancer,context-only,4,course-lines-clipped,44,0.34372403560830855,0.48044692737430167
+Breast cancer,context-only,4,outlier-lines,44,0.5979970326409496,0.6201117318435754
+Breast cancer,query-only,4,logistic,,0.941379821958457,0.8975791433891993
+Breast cancer,query-only,4,logistic-clipped,,0.9780563798219585,0.9534450651769087
+Breast cancer,query-only,4,course-lines,42,0.662952522255193,0.6778398510242085
+Breast cancer,query-only,4,course-lines-clipped,42,0.5094436201780415,0.5418994413407822
+Breast cancer,query-only,4,outlier-lines,42,0.23973293768545995,0.2681564245810056
+Breast cancer,query-only,4,course-lines,43,0.786572700296736,0.7430167597765364
+Breast cancer,query-only,4,course-lines-clipped,43,0.9681305637982197,0.9031657355679702
+Breast cancer,query-only,4,outlier-lines,43,0.3807566765578635,0.3500931098696462
+Breast cancer,query-only,4,course-lines,44,0.6983382789317507,0.6536312849162011
+Breast cancer,query-only,4,course-lines-clipped,44,0.5072551928783382,0.5884543761638734
+Breast cancer,query-only,4,outlier-lines,44,0.5112982195845697,0.5251396648044693
+Breast cancer,both,4,logistic,,0.9256379821958457,0.8919925512104283
+Breast cancer,both,4,logistic-clipped,,0.9740059347181008,0.9292364990689013
+Breast cancer,both,4,course-lines,42,0.4614688427299703,0.4860335195530726
+Breast cancer,both,4,course-lines-clipped,42,0.41624629080118697,0.48044692737430167
+Breast cancer,both,4,outlier-lines,42,0.5342581602373887,0.5679702048417132
+Breast cancer,both,4,course-lines,43,0.6043175074183976,0.6443202979515829
+Breast cancer,both,4,course-lines-clipped,43,0.8149703264094955,0.7728119180633147
+Breast cancer,both,4,outlier-lines,43,0.2139317507418398,0.26629422718808193
+Breast cancer,both,4,course-lines,44,0.5762759643916915,0.5735567970204841
+Breast cancer,both,4,course-lines-clipped,44,0.6885163204747775,0.6480446927374302
+Breast cancer,both,4,outlier-lines,44,0.4822106824925816,0.45251396648044695
+Breast cancer,both-double-rate,4,logistic,,0.870727002967359,0.819366852886406
+Breast cancer,both-double-rate,4,logistic-clipped,,0.9335608308605342,0.88268156424581
+Breast cancer,both-double-rate,4,course-lines,42,0.38014836795252227,0.49162011173184356
+Breast cancer,both-double-rate,4,course-lines-clipped,42,0.4178783382789318,0.49906890130353815
+Breast cancer,both-double-rate,4,outlier-lines,42,0.6751928783382789,0.6443202979515829
+Breast cancer,both-double-rate,4,course-lines,43,0.2511572700296736,0.4692737430167598
+Breast cancer,both-double-rate,4,course-lines-clipped,43,0.35032640949554894,0.5437616387337058
+Breast cancer,both-double-rate,4,outlier-lines,43,0.08565281899109795,0.15828677839851024
+Breast cancer,both-double-rate,4,course-lines,44,0.5141988130563797,0.5605214152700186
+Breast cancer,both-double-rate,4,course-lines-clipped,44,0.7607121661721069,0.7150837988826816
+Breast cancer,both-double-rate,4,outlier-lines,44,0.26347181008902076,0.3407821229050279
+Breast cancer,clean,5,logistic,,0.9893323442136498,0.9608938547486033
+Breast cancer,clean,5,logistic-clipped,,0.9877893175074184,0.9608938547486033
+Breast cancer,clean,5,course-lines,42,0.3805786350148368,0.4245810055865922
+Breast cancer,clean,5,course-lines-clipped,42,0.3886795252225519,0.41154562383612664
+Breast cancer,clean,5,outlier-lines,42,0.8164836795252226,0.7001862197392924
+Breast cancer,clean,5,course-lines,43,0.926973293768546,0.8379888268156425
+Breast cancer,clean,5,course-lines-clipped,43,0.9542581602373886,0.8584729981378026
+Breast cancer,clean,5,outlier-lines,43,0.440919881305638,0.441340782122905
+Breast cancer,clean,5,course-lines,44,0.49590504451038575,0.5921787709497207
+Breast cancer,clean,5,course-lines-clipped,44,0.39678041543026704,0.5400372439478585
+Breast cancer,clean,5,outlier-lines,44,0.4802225519287834,0.43575418994413406
+Breast cancer,context-only,5,logistic,,0.9844955489614243,0.9348230912476723
+Breast cancer,context-only,5,logistic-clipped,,0.9840356083086054,0.9404096834264432
+Breast cancer,context-only,5,course-lines,42,0.1744362017804154,0.22532588454376165
+Breast cancer,context-only,5,course-lines-clipped,42,0.23357566765578636,0.2681564245810056
+Breast cancer,context-only,5,outlier-lines,42,0.5683976261127596,0.553072625698324
+Breast cancer,context-only,5,course-lines,43,0.1401186943620178,0.3947858472998138
+Breast cancer,context-only,5,course-lines-clipped,43,0.42313056379821956,0.5977653631284916
+Breast cancer,context-only,5,outlier-lines,43,0.09681008902077153,0.2271880819366853
+Breast cancer,context-only,5,course-lines,44,0.558879821958457,0.6238361266294227
+Breast cancer,context-only,5,course-lines-clipped,44,0.4109124629080118,0.46741154562383613
+Breast cancer,context-only,5,outlier-lines,44,0.4433679525222552,0.5493482309124768
+Breast cancer,query-only,5,logistic,,0.9569436201780416,0.8919925512104283
+Breast cancer,query-only,5,logistic-clipped,,0.9809198813056379,0.9422718808193669
+Breast cancer,query-only,5,course-lines,42,0.6622106824925815,0.6368715083798883
+Breast cancer,query-only,5,course-lines-clipped,42,0.6200667655786349,0.5586592178770949
+Breast cancer,query-only,5,outlier-lines,42,0.18491097922848665,0.23277467411545624
+Breast cancer,query-only,5,course-lines,43,0.7948516320474777,0.7616387337057728
+Breast cancer,query-only,5,course-lines-clipped,43,0.9438130563798219,0.8733705772811918
+Breast cancer,query-only,5,outlier-lines,43,0.26908011869436205,0.31471135940409684
+Breast cancer,query-only,5,course-lines,44,0.6077002967359051,0.6070763500931099
+Breast cancer,query-only,5,course-lines-clipped,44,0.4410830860534124,0.5456238361266295
+Breast cancer,query-only,5,outlier-lines,44,0.5071068249258159,0.5772811918063314
+Breast cancer,both,5,logistic,,0.9434272997032641,0.88268156424581
+Breast cancer,both,5,logistic-clipped,,0.9749109792284867,0.925512104283054
+Breast cancer,both,5,course-lines,42,0.46250741839762605,0.46741154562383613
+Breast cancer,both,5,course-lines-clipped,42,0.4491023738872404,0.4748603351955307
+Breast cancer,both,5,outlier-lines,42,0.605192878338279,0.5735567970204841
+Breast cancer,both,5,course-lines,43,0.20973293768545992,0.4581005586592179
+Breast cancer,both,5,course-lines-clipped,43,0.5711275964391691,0.6405959031657356
+Breast cancer,both,5,outlier-lines,43,0.0945252225519288,0.18063314711359404
+Breast cancer,both,5,course-lines,44,0.6476854599406527,0.633147113594041
+Breast cancer,both,5,course-lines-clipped,44,0.6392433234421365,0.6219739292364991
+Breast cancer,both,5,outlier-lines,44,0.39675074183976256,0.4245810055865922
+Breast cancer,both-double-rate,5,logistic,,0.875326409495549,0.819366852886406
+Breast cancer,both-double-rate,5,logistic-clipped,,0.9420771513353116,0.8901303538175046
+Breast cancer,both-double-rate,5,course-lines,42,0.37067507418397627,0.4450651769087523
+Breast cancer,both-double-rate,5,course-lines-clipped,42,0.4313501483679525,0.48044692737430167
+Breast cancer,both-double-rate,5,outlier-lines,42,0.56013353115727,0.5716945996275605
+Breast cancer,both-double-rate,5,course-lines,43,0.1941543026706231,0.441340782122905
+Breast cancer,both-double-rate,5,course-lines-clipped,43,0.2504005934718101,0.5456238361266295
+Breast cancer,both-double-rate,5,outlier-lines,43,0.1233827893175074,0.1787709497206704
+Breast cancer,both-double-rate,5,course-lines,44,0.48002225519287833,0.5400372439478585
+Breast cancer,both-double-rate,5,course-lines-clipped,44,0.7157418397626113,0.6852886405959032
+Breast cancer,both-double-rate,5,outlier-lines,44,0.42290801186943616,0.38361266294227186
+Breast cancer,clean,6,logistic,,0.9720029673590505,0.9143389199255121
+Breast cancer,clean,6,logistic-clipped,,0.9787685459940654,0.9273743016759777
+Breast cancer,clean,6,course-lines,42,0.3123590504451038,0.4860335195530726
+Breast cancer,clean,6,course-lines-clipped,42,0.28853115727002965,0.49906890130353815
+Breast cancer,clean,6,outlier-lines,42,0.7591839762611275,0.6424581005586593
+Breast cancer,clean,6,course-lines,43,0.9114540059347181,0.8715083798882681
+Breast cancer,clean,6,course-lines-clipped,43,0.9479673590504452,0.888268156424581
+Breast cancer,clean,6,outlier-lines,43,0.5388427299703265,0.515828677839851
+Breast cancer,clean,6,course-lines,44,0.42618694362017806,0.5046554934823091
+Breast cancer,clean,6,course-lines-clipped,44,0.33362017804154304,0.46368715083798884
+Breast cancer,clean,6,outlier-lines,44,0.40126112759643917,0.3649906890130354
+Breast cancer,context-only,6,logistic,,0.9758308605341247,0.9068901303538175
+Breast cancer,context-only,6,logistic-clipped,,0.9809495548961424,0.9236499068901304
+Breast cancer,context-only,6,course-lines,42,0.18874629080118693,0.43947858472998136
+Breast cancer,context-only,6,course-lines-clipped,42,0.2184124629080119,0.35940409683426444
+Breast cancer,context-only,6,outlier-lines,42,0.5531157270029674,0.5251396648044693
+Breast cancer,context-only,6,course-lines,43,0.41517804154302673,0.590316573556797
+Breast cancer,context-only,6,course-lines-clipped,43,0.7330118694362018,0.7057728119180633
+Breast cancer,context-only,6,outlier-lines,43,0.3541097922848665,0.5176908752327747
+Breast cancer,context-only,6,course-lines,44,0.5441246290801187,0.6294227188081937
+Breast cancer,context-only,6,course-lines-clipped,44,0.579406528189911,0.6014897579143389
+Breast cancer,context-only,6,outlier-lines,44,0.4183456973293768,0.521415270018622
+Breast cancer,query-only,6,logistic,,0.9289169139465874,0.8491620111731844
+Breast cancer,query-only,6,logistic-clipped,,0.9711572700296736,0.9236499068901304
+Breast cancer,query-only,6,course-lines,42,0.7236275964391691,0.6945996275605214
+Breast cancer,query-only,6,course-lines-clipped,42,0.5348961424332345,0.590316573556797
+Breast cancer,query-only,6,outlier-lines,42,0.19069732937685463,0.22532588454376165
+Breast cancer,query-only,6,course-lines,43,0.75,0.7262569832402235
+Breast cancer,query-only,6,course-lines-clipped,43,0.930652818991098,0.8845437616387337
+Breast cancer,query-only,6,outlier-lines,43,0.30955489614243326,0.30353817504655495
+Breast cancer,query-only,6,course-lines,44,0.5971513353115727,0.5623836126629422
+Breast cancer,query-only,6,course-lines-clipped,44,0.3920919881305638,0.5027932960893855
+Breast cancer,query-only,6,outlier-lines,44,0.39725519287833827,0.4729981378026071
+Breast cancer,both,6,logistic,,0.9079376854599407,0.8417132216014898
+Breast cancer,both,6,logistic-clipped,,0.9709643916913946,0.9031657355679702
+Breast cancer,both,6,course-lines,42,0.4522700296735905,0.5307262569832403
+Breast cancer,both,6,course-lines-clipped,42,0.5140281899109792,0.5251396648044693
+Breast cancer,both,6,outlier-lines,42,0.6615133531157269,0.638733705772812
+Breast cancer,both,6,course-lines,43,0.5471513353115727,0.633147113594041
+Breast cancer,both,6,course-lines-clipped,43,0.7772997032640949,0.7281191806331471
+Breast cancer,both,6,outlier-lines,43,0.25210682492581604,0.3054003724394786
+Breast cancer,both,6,course-lines,44,0.5689169139465875,0.5586592178770949
+Breast cancer,both,6,course-lines-clipped,44,0.7382863501483681,0.6890130353817505
+Breast cancer,both,6,outlier-lines,44,0.40405044510385757,0.40409683426443205
+Breast cancer,both-double-rate,6,logistic,,0.8231602373887239,0.776536312849162
+Breast cancer,both-double-rate,6,logistic-clipped,,0.9224332344213649,0.8566108007448789
+Breast cancer,both-double-rate,6,course-lines,42,0.36622403560830863,0.5325884543761639
+Breast cancer,both-double-rate,6,course-lines-clipped,42,0.4239020771513352,0.527001862197393
+Breast cancer,both-double-rate,6,outlier-lines,42,0.6760237388724035,0.6405959031657356
+Breast cancer,both-double-rate,6,course-lines,43,0.3437388724035608,0.527001862197393
+Breast cancer,both-double-rate,6,course-lines-clipped,43,0.3770326409495549,0.5307262569832403
+Breast cancer,both-double-rate,6,outlier-lines,43,0.11814540059347181,0.186219739292365
+Breast cancer,both-double-rate,6,course-lines,44,0.5348961424332345,0.5828677839851024
+Breast cancer,both-double-rate,6,course-lines-clipped,44,0.7855044510385756,0.7188081936685289
+Breast cancer,both-double-rate,6,outlier-lines,44,0.36832344213649854,0.3929236499068901
+Breast cancer,clean,7,logistic,,0.9769287833827894,0.931098696461825
+Breast cancer,clean,7,logistic-clipped,,0.9841691394658754,0.9292364990689013
+Breast cancer,clean,7,course-lines,42,0.33770029673590507,0.45996275605214154
+Breast cancer,clean,7,course-lines-clipped,42,0.370459940652819,0.4823091247672253
+Breast cancer,clean,7,outlier-lines,42,0.7662166172106826,0.6573556797020484
+Breast cancer,clean,7,course-lines,43,0.8887388724035609,0.8491620111731844
+Breast cancer,clean,7,course-lines-clipped,43,0.9118694362017804,0.8770949720670391
+Breast cancer,clean,7,outlier-lines,43,0.5710682492581602,0.6070763500931099
+Breast cancer,clean,7,course-lines,44,0.361246290801187,0.5344506517690876
+Breast cancer,clean,7,course-lines-clipped,44,0.2863056379821959,0.49162011173184356
+Breast cancer,clean,7,outlier-lines,44,0.3640652818991098,0.35567970204841715
+Breast cancer,context-only,7,logistic,,0.9536943620178041,0.8994413407821229
+Breast cancer,context-only,7,logistic-clipped,,0.9752225519287834,0.9180633147113594
+Breast cancer,context-only,7,course-lines,42,0.17963649851632046,0.3370577281191806
+Breast cancer,context-only,7,course-lines-clipped,42,0.2666023738872404,0.30353817504655495
+Breast cancer,context-only,7,outlier-lines,42,0.22908011869436198,0.24767225325884543
+Breast cancer,context-only,7,course-lines,43,0.18336795252225524,0.6108007448789572
+Breast cancer,context-only,7,course-lines-clipped,43,0.7086127596439169,0.6480446927374302
+Breast cancer,context-only,7,outlier-lines,43,0.20345697329376852,0.45251396648044695
+Breast cancer,context-only,7,course-lines,44,0.33009643916913944,0.6014897579143389
+Breast cancer,context-only,7,course-lines-clipped,44,0.4374480712166173,0.5512104283054003
+Breast cancer,context-only,7,outlier-lines,44,0.3526112759643917,0.553072625698324
+Breast cancer,query-only,7,logistic,,0.941973293768546,0.8566108007448789
+Breast cancer,query-only,7,logistic-clipped,,0.9781899109792285,0.9292364990689013
+Breast cancer,query-only,7,course-lines,42,0.6860979228486648,0.6797020484171322
+Breast cancer,query-only,7,course-lines-clipped,42,0.5663501483679525,0.5754189944134078
+Breast cancer,query-only,7,outlier-lines,42,0.20593471810089023,0.24394785847299813
+Breast cancer,query-only,7,course-lines,43,0.7544362017804156,0.7206703910614525
+Breast cancer,query-only,7,course-lines-clipped,43,0.9226112759643917,0.8770949720670391
+Breast cancer,query-only,7,outlier-lines,43,0.36413946587537094,0.4450651769087523
+Breast cancer,query-only,7,course-lines,44,0.6011721068249258,0.6089385474860335
+Breast cancer,query-only,7,course-lines-clipped,44,0.38235163204747774,0.5344506517690876
+Breast cancer,query-only,7,outlier-lines,44,0.4500296735905045,0.5027932960893855
+Breast cancer,both,7,logistic,,0.9131157270029673,0.851024208566108
+Breast cancer,both,7,logistic-clipped,,0.9640356083086052,0.9050279329608939
+Breast cancer,both,7,course-lines,42,0.4367136498516321,0.45623836126629425
+Breast cancer,both,7,course-lines-clipped,42,0.5183827893175075,0.4860335195530726
+Breast cancer,both,7,outlier-lines,42,0.6334272997032641,0.6443202979515829
+Breast cancer,both,7,course-lines,43,0.3808160237388724,0.5977653631284916
+Breast cancer,both,7,course-lines-clipped,43,0.7856379821958457,0.7113594040968343
+Breast cancer,both,7,outlier-lines,43,0.1871513353115727,0.27001862197392923
+Breast cancer,both,7,course-lines,44,0.5080860534124629,0.5009310986964618
+Breast cancer,both,7,course-lines-clipped,44,0.6641246290801186,0.6350093109869647
+Breast cancer,both,7,outlier-lines,44,0.35335311572700295,0.3891992551210428
+Breast cancer,both-double-rate,7,logistic,,0.8658753709198812,0.7914338919925512
+Breast cancer,both-double-rate,7,logistic-clipped,,0.92,0.8659217877094972
+Breast cancer,both-double-rate,7,course-lines,42,0.3390652818991098,0.4618249534450652
+Breast cancer,both-double-rate,7,course-lines-clipped,42,0.3578338278931751,0.46741154562383613
+Breast cancer,both-double-rate,7,outlier-lines,42,0.5585608308605341,0.5642458100558659
+Breast cancer,both-double-rate,7,course-lines,43,0.1979525222551929,0.4729981378026071
+Breast cancer,both-double-rate,7,course-lines-clipped,43,0.18480712166172109,0.5288640595903166
+Breast cancer,both-double-rate,7,outlier-lines,43,0.13562314540059348,0.18994413407821228
+Breast cancer,both-double-rate,7,course-lines,44,0.46932492581602375,0.5325884543761639
+Breast cancer,both-double-rate,7,course-lines-clipped,44,0.6877151335311573,0.6871508379888268
+Breast cancer,both-double-rate,7,outlier-lines,44,0.3492729970326409,0.38733705772811916
+Breast cancer,clean,8,logistic,,0.9912759643916914,0.9366852886405959
+Breast cancer,clean,8,logistic-clipped,,0.9904302670623145,0.9366852886405959
+Breast cancer,clean,8,course-lines,42,0.343353115727003,0.3854748603351955
+Breast cancer,clean,8,course-lines-clipped,42,0.33559347181008903,0.3929236499068901
+Breast cancer,clean,8,outlier-lines,42,0.765252225519288,0.6964618249534451
+Breast cancer,clean,8,course-lines,43,0.9292878338278933,0.839851024208566
+Breast cancer,clean,8,course-lines-clipped,43,0.9589169139465875,0.839851024208566
+Breast cancer,clean,8,outlier-lines,43,0.4190504451038576,0.44320297951582865
+Breast cancer,clean,8,course-lines,44,0.47084569732937687,0.5716945996275605
+Breast cancer,clean,8,course-lines-clipped,44,0.40314540059347176,0.5325884543761639
+Breast cancer,clean,8,outlier-lines,44,0.47099406528189913,0.43202979515828677
+Breast cancer,context-only,8,logistic,,0.9778486646884272,0.9180633147113594
+Breast cancer,context-only,8,logistic-clipped,,0.984673590504451,0.9292364990689013
+Breast cancer,context-only,8,course-lines,42,0.1851186943620178,0.2271880819366853
+Breast cancer,context-only,8,course-lines-clipped,42,0.21597922848664688,0.2756052141527002
+Breast cancer,context-only,8,outlier-lines,42,0.494540059347181,0.47113594040968343
+Breast cancer,context-only,8,course-lines,43,0.39530415430267063,0.6089385474860335
+Breast cancer,context-only,8,course-lines-clipped,43,0.622759643916914,0.6424581005586593
+Breast cancer,context-only,8,outlier-lines,43,0.04376854599406529,0.15083798882681565
+Breast cancer,context-only,8,course-lines,44,0.3799851632047478,0.4748603351955307
+Breast cancer,context-only,8,course-lines-clipped,44,0.35764094955489617,0.5083798882681564
+Breast cancer,context-only,8,outlier-lines,44,0.46060830860534124,0.5083798882681564
+Breast cancer,query-only,8,logistic,,0.9524183976261127,0.8845437616387337
+Breast cancer,query-only,8,logistic-clipped,,0.986246290801187,0.9273743016759777
+Breast cancer,query-only,8,course-lines,42,0.6474925816023739,0.6312849162011173
+Breast cancer,query-only,8,course-lines-clipped,42,0.5523145400593471,0.5605214152700186
+Breast cancer,query-only,8,outlier-lines,42,0.2189020771513353,0.260707635009311
+Breast cancer,query-only,8,course-lines,43,0.7759792284866469,0.7281191806331471
+Breast cancer,query-only,8,course-lines-clipped,43,0.9666765578635015,0.8938547486033519
+Breast cancer,query-only,8,outlier-lines,43,0.3391543026706232,0.40409683426443205
+Breast cancer,query-only,8,course-lines,44,0.6366172106824926,0.6163873370577281
+Breast cancer,query-only,8,course-lines-clipped,44,0.47072700296735903,0.5679702048417132
+Breast cancer,query-only,8,outlier-lines,44,0.48194362017804154,0.5065176908752328
+Breast cancer,both,8,logistic,,0.9050741839762612,0.8547486033519553
+Breast cancer,both,8,logistic-clipped,,0.9745994065281899,0.9031657355679702
+Breast cancer,both,8,course-lines,42,0.40728486646884277,0.4729981378026071
+Breast cancer,both,8,course-lines-clipped,42,0.4768916913946587,0.4972067039106145
+Breast cancer,both,8,outlier-lines,42,0.491186943620178,0.5437616387337058
+Breast cancer,both,8,course-lines,43,0.5006973293768546,0.5996275605214153
+Breast cancer,both,8,course-lines-clipped,43,0.7452077151335312,0.6722532588454376
+Breast cancer,both,8,outlier-lines,43,0.11243323442136499,0.19553072625698323
+Breast cancer,both,8,course-lines,44,0.5456899109792284,0.5437616387337058
+Breast cancer,both,8,course-lines-clipped,44,0.5555192878338279,0.6033519553072626
+Breast cancer,both,8,outlier-lines,44,0.5145103857566765,0.43575418994413406
+Breast cancer,both-double-rate,8,logistic,,0.8477893175074184,0.8026070763500931
+Breast cancer,both-double-rate,8,logistic-clipped,,0.9237833827893176,0.8640595903165735
+Breast cancer,both-double-rate,8,course-lines,42,0.3779376854599406,0.48789571694599626
+Breast cancer,both-double-rate,8,course-lines-clipped,42,0.4379821958456973,0.521415270018622
+Breast cancer,both-double-rate,8,outlier-lines,42,0.6000148367952521,0.6126629422718808
+Breast cancer,both-double-rate,8,course-lines,43,0.2437091988130564,0.5139664804469274
+Breast cancer,both-double-rate,8,course-lines-clipped,43,0.26927299703264096,0.5716945996275605
+Breast cancer,both-double-rate,8,outlier-lines,43,0.10896142433234421,0.1452513966480447
+Breast cancer,both-double-rate,8,course-lines,44,0.5141988130563798,0.5605214152700186
+Breast cancer,both-double-rate,8,course-lines-clipped,44,0.6355637982195845,0.638733705772812
+Breast cancer,both-double-rate,8,outlier-lines,44,0.37436201780415435,0.3817504655493482
+Breast cancer,clean,9,logistic,,0.9921216617210683,0.9590316573556797
+Breast cancer,clean,9,logistic-clipped,,0.9927002967359051,0.962756052141527
+Breast cancer,clean,9,course-lines,42,0.24179525222551929,0.3538175046554935
+Breast cancer,clean,9,course-lines-clipped,42,0.21722551928783382,0.37243947858473
+Breast cancer,clean,9,outlier-lines,42,0.8116172106824925,0.7411545623836127
+Breast cancer,clean,9,course-lines,43,0.9086498516320475,0.8528864059590316
+Breast cancer,clean,9,course-lines-clipped,43,0.9463946587537093,0.8677839851024208
+Breast cancer,clean,9,outlier-lines,43,0.29094955489614244,0.4059590316573557
+Breast cancer,clean,9,course-lines,44,0.31452522255192883,0.5121042830540037
+Breast cancer,clean,9,course-lines-clipped,44,0.2555341246290801,0.47113594040968343
+Breast cancer,clean,9,outlier-lines,44,0.34939169139465875,0.3407821229050279
+Breast cancer,context-only,9,logistic,,0.9595845697329376,0.8957169459962756
+Breast cancer,context-only,9,logistic-clipped,,0.977759643916914,0.9180633147113594
+Breast cancer,context-only,9,course-lines,42,0.12252225519287835,0.2122905027932961
+Breast cancer,context-only,9,course-lines-clipped,42,0.12181008902077152,0.21415270018621974
+Breast cancer,context-only,9,outlier-lines,42,0.3170474777448071,0.3240223463687151
+Breast cancer,context-only,9,course-lines,43,0.14488130563798218,0.6201117318435754
+Breast cancer,context-only,9,course-lines-clipped,43,0.589673590504451,0.6610800744878957
+Breast cancer,context-only,9,outlier-lines,43,0.08609792284866469,0.24953445065176907
+Breast cancer,context-only,9,course-lines,44,0.19068249258160241,0.4897579143389199
+Breast cancer,context-only,9,course-lines-clipped,44,0.15175074183976262,0.4264432029795158
+Breast cancer,context-only,9,outlier-lines,44,0.4041246290801187,0.5828677839851024
+Breast cancer,query-only,9,logistic,,0.911839762611276,0.845437616387337
+Breast cancer,query-only,9,logistic-clipped,,0.9741839762611276,0.931098696461825
+Breast cancer,query-only,9,course-lines,42,0.6520771513353114,0.6424581005586593
+Breast cancer,query-only,9,course-lines-clipped,42,0.5048442136498515,0.5344506517690876
+Breast cancer,query-only,9,outlier-lines,42,0.12875370919881307,0.18994413407821228
+Breast cancer,query-only,9,course-lines,43,0.6997477744807122,0.6871508379888268
+Breast cancer,query-only,9,course-lines-clipped,43,0.9327448071216616,0.88268156424581
+Breast cancer,query-only,9,outlier-lines,43,0.24636498516320476,0.3016759776536313
+Breast cancer,query-only,9,course-lines,44,0.5973293768545994,0.5772811918063314
+Breast cancer,query-only,9,course-lines-clipped,44,0.3735385756676558,0.521415270018622
+Breast cancer,query-only,9,outlier-lines,44,0.42069732937685456,0.527001862197393
+Breast cancer,both,9,logistic,,0.8862314540059348,0.8212290502793296
+Breast cancer,both,9,logistic-clipped,,0.9641691394658753,0.9068901303538175
+Breast cancer,both,9,course-lines,42,0.4468620178041543,0.48789571694599626
+Breast cancer,both,9,course-lines-clipped,42,0.4250074183976261,0.4748603351955307
+Breast cancer,both,9,outlier-lines,42,0.6233531157270029,0.6368715083798883
+Breast cancer,both,9,course-lines,43,0.41698813056379824,0.5847299813780261
+Breast cancer,both,9,course-lines-clipped,43,0.7339169139465875,0.7057728119180633
+Breast cancer,both,9,outlier-lines,43,0.12851632047477746,0.2085661080074488
+Breast cancer,both,9,course-lines,44,0.5049406528189911,0.5586592178770949
+Breast cancer,both,9,course-lines-clipped,44,0.5752373887240356,0.590316573556797
+Breast cancer,both,9,outlier-lines,44,0.41442136498516324,0.4245810055865922
+Breast cancer,both-double-rate,9,logistic,,0.843620178041543,0.7579143389199255
+Breast cancer,both-double-rate,9,logistic-clipped,,0.9311127596439169,0.8528864059590316
+Breast cancer,both-double-rate,9,course-lines,42,0.3645994065281899,0.5195530726256983
+Breast cancer,both-double-rate,9,course-lines-clipped,42,0.46597922848664686,0.5046554934823091
+Breast cancer,both-double-rate,9,outlier-lines,42,0.592433234421365,0.6070763500931099
+Breast cancer,both-double-rate,9,course-lines,43,0.32028189910979227,0.4934823091247672
+Breast cancer,both-double-rate,9,course-lines-clipped,43,0.3793916913946588,0.6014897579143389
+Breast cancer,both-double-rate,9,outlier-lines,43,0.16043026706231456,0.21973929236499068
+Breast cancer,both-double-rate,9,course-lines,44,0.4756973293768546,0.5698324022346368
+Breast cancer,both-double-rate,9,course-lines-clipped,44,0.6672106824925815,0.6759776536312849
+Breast cancer,both-double-rate,9,outlier-lines,44,0.30544510385756674,0.3929236499068901
+Breast cancer,clean,10,logistic,,0.9856676557863501,0.9553072625698324
+Breast cancer,clean,10,logistic-clipped,,0.9884718100890209,0.9515828677839852
+Breast cancer,clean,10,course-lines,42,0.32997032640949553,0.3743016759776536
+Breast cancer,clean,10,course-lines-clipped,42,0.2776557863501484,0.3538175046554935
+Breast cancer,clean,10,outlier-lines,42,0.8293916913946587,0.750465549348231
+Breast cancer,clean,10,course-lines,43,0.9397774480712167,0.8659217877094972
+Breast cancer,clean,10,course-lines-clipped,43,0.9560682492581604,0.8659217877094972
+Breast cancer,clean,10,outlier-lines,43,0.48899109792284867,0.47113594040968343
+Breast cancer,clean,10,course-lines,44,0.5799183976261127,0.633147113594041
+Breast cancer,clean,10,course-lines-clipped,44,0.46749258160237395,0.5642458100558659
+Breast cancer,clean,10,outlier-lines,44,0.5099109792284866,0.4543761638733706
+Breast cancer,context-only,10,logistic,,0.9814836795252226,0.9515828677839852
+Breast cancer,context-only,10,logistic-clipped,,0.9885459940652819,0.9515828677839852
+Breast cancer,context-only,10,course-lines,42,0.0797106824925816,0.1787709497206704
+Breast cancer,context-only,10,course-lines-clipped,42,0.11445103857566769,0.17690875232774675
+Breast cancer,context-only,10,outlier-lines,42,0.14875370919881306,0.1787709497206704
+Breast cancer,context-only,10,course-lines,43,0.11299703264094955,0.41899441340782123
+Breast cancer,context-only,10,course-lines-clipped,43,0.22642433234421366,0.5418994413407822
+Breast cancer,context-only,10,outlier-lines,43,0.035163204747774485,0.1005586592178771
+Breast cancer,context-only,10,course-lines,44,0.1795326409495549,0.3202979515828678
+Breast cancer,context-only,10,course-lines-clipped,44,0.20746290801186945,0.33519553072625696
+Breast cancer,context-only,10,outlier-lines,44,0.3599258160237389,0.5865921787709497
+Breast cancer,query-only,10,logistic,,0.911899109792285,0.839851024208566
+Breast cancer,query-only,10,logistic-clipped,,0.9629228486646884,0.8994413407821229
+Breast cancer,query-only,10,course-lines,42,0.7010237388724037,0.6927374301675978
+Breast cancer,query-only,10,course-lines-clipped,42,0.6025816023738872,0.5754189944134078
+Breast cancer,query-only,10,outlier-lines,42,0.22838278931750744,0.25884543761638734
+Breast cancer,query-only,10,course-lines,43,0.771394658753709,0.7281191806331471
+Breast cancer,query-only,10,course-lines-clipped,43,0.9626261127596439,0.8919925512104283
+Breast cancer,query-only,10,outlier-lines,43,0.2963798219584569,0.29608938547486036
+Breast cancer,query-only,10,course-lines,44,0.6693323442136498,0.6182495344506518
+Breast cancer,query-only,10,course-lines-clipped,44,0.4759792284866469,0.5512104283054003
+Breast cancer,query-only,10,outlier-lines,44,0.5123590504451039,0.5512104283054003
+Breast cancer,both,10,logistic,,0.9000148367952522,0.8268156424581006
+Breast cancer,both,10,logistic-clipped,,0.9559495548961424,0.8845437616387337
+Breast cancer,both,10,course-lines,42,0.39467359050445106,0.44692737430167595
+Breast cancer,both,10,course-lines-clipped,42,0.4429005934718101,0.43947858472998136
+Breast cancer,both,10,outlier-lines,42,0.4509792284866469,0.4748603351955307
+Breast cancer,both,10,course-lines,43,0.25789317507418397,0.4618249534450652
+Breast cancer,both,10,course-lines-clipped,43,0.3645771513353116,0.5754189944134078
+Breast cancer,both,10,outlier-lines,43,0.08209198813056383,0.14338919925512103
+Breast cancer,both,10,course-lines,44,0.47443620178041546,0.48044692737430167
+Breast cancer,both,10,course-lines-clipped,44,0.570979228486647,0.590316573556797
+Breast cancer,both,10,outlier-lines,44,0.33768545994065285,0.3891992551210428
+Breast cancer,both-double-rate,10,logistic,,0.7968249258160238,0.7560521415270018
+Breast cancer,both-double-rate,10,logistic-clipped,,0.9099258160237389,0.8528864059590316
+Breast cancer,both-double-rate,10,course-lines,42,0.3490504451038576,0.45996275605214154
+Breast cancer,both-double-rate,10,course-lines-clipped,42,0.4401928783382789,0.49534450651769085
+Breast cancer,both-double-rate,10,outlier-lines,42,0.4539317507418397,0.5083798882681564
+Breast cancer,both-double-rate,10,course-lines,43,0.20336795252225517,0.40782122905027934
+Breast cancer,both-double-rate,10,course-lines-clipped,43,0.2369584569732938,0.4748603351955307
+Breast cancer,both-double-rate,10,outlier-lines,43,0.10988130563798221,0.1713221601489758
+Breast cancer,both-double-rate,10,course-lines,44,0.44354599406528195,0.4972067039106145
+Breast cancer,both-double-rate,10,course-lines-clipped,44,0.6606899109792285,0.6629422718808193
+Breast cancer,both-double-rate,10,outlier-lines,44,0.34376854599406526,0.3463687150837989
+Iris 1 vs 2,clean,1,logistic,,0.995674740484429,0.9558823529411765
+Iris 1 vs 2,clean,1,logistic-clipped,,0.995674740484429,0.9558823529411765
+Iris 1 vs 2,clean,1,course-lines,42,0.9749134948096886,0.9411764705882353
+Iris 1 vs 2,clean,1,course-lines-clipped,42,0.9757785467128027,0.9411764705882353
+Iris 1 vs 2,clean,1,outlier-lines,42,0.9757785467128027,0.8970588235294118
+Iris 1 vs 2,clean,1,course-lines,43,0.9870242214532872,0.9264705882352942
+Iris 1 vs 2,clean,1,course-lines-clipped,43,0.9896193771626297,0.9264705882352942
+Iris 1 vs 2,clean,1,outlier-lines,43,0.8884083044982699,0.8529411764705882
+Iris 1 vs 2,clean,1,course-lines,44,0.9783737024221453,0.9264705882352942
+Iris 1 vs 2,clean,1,course-lines-clipped,44,0.9783737024221453,0.9264705882352942
+Iris 1 vs 2,clean,1,outlier-lines,44,0.9619377162629758,0.9411764705882353
+Iris 1 vs 2,context-only,1,logistic,,0.9896193771626297,0.9264705882352942
+Iris 1 vs 2,context-only,1,logistic-clipped,,0.990484429065744,0.9264705882352942
+Iris 1 vs 2,context-only,1,course-lines,42,0.990484429065744,0.9411764705882353
+Iris 1 vs 2,context-only,1,course-lines-clipped,42,0.9887543252595156,0.9411764705882353
+Iris 1 vs 2,context-only,1,outlier-lines,42,0.9801038062283738,0.9117647058823529
+Iris 1 vs 2,context-only,1,course-lines,43,0.9896193771626297,0.9117647058823529
+Iris 1 vs 2,context-only,1,course-lines-clipped,43,0.9870242214532872,0.9264705882352942
+Iris 1 vs 2,context-only,1,outlier-lines,43,0.9411764705882353,0.9117647058823529
+Iris 1 vs 2,context-only,1,course-lines,44,0.9913494809688581,0.9264705882352942
+Iris 1 vs 2,context-only,1,course-lines-clipped,44,0.9887543252595156,0.9264705882352942
+Iris 1 vs 2,context-only,1,outlier-lines,44,0.9550173010380623,0.9117647058823529
+Iris 1 vs 2,query-only,1,logistic,,0.8650519031141868,0.9117647058823529
+Iris 1 vs 2,query-only,1,logistic-clipped,,0.8572664359861591,0.8970588235294118
+Iris 1 vs 2,query-only,1,course-lines,42,0.907439446366782,0.8382352941176471
+Iris 1 vs 2,query-only,1,course-lines-clipped,42,0.9195501730103807,0.9264705882352942
+Iris 1 vs 2,query-only,1,outlier-lines,42,0.9697231833910034,0.9117647058823529
+Iris 1 vs 2,query-only,1,course-lines,43,0.944636678200692,0.8676470588235294
+Iris 1 vs 2,query-only,1,course-lines-clipped,43,0.9368512110726643,0.9117647058823529
+Iris 1 vs 2,query-only,1,outlier-lines,43,0.9022491349480969,0.8235294117647058
+Iris 1 vs 2,query-only,1,course-lines,44,0.9100346020761244,0.8382352941176471
+Iris 1 vs 2,query-only,1,course-lines-clipped,44,0.9108996539792388,0.8823529411764706
+Iris 1 vs 2,query-only,1,outlier-lines,44,0.9809688581314879,0.9117647058823529
+Iris 1 vs 2,both,1,logistic,,0.856401384083045,0.8823529411764706
+Iris 1 vs 2,both,1,logistic-clipped,,0.8633217993079585,0.8676470588235294
+Iris 1 vs 2,both,1,course-lines,42,0.9256055363321799,0.8823529411764706
+Iris 1 vs 2,both,1,course-lines-clipped,42,0.9091695501730104,0.8970588235294118
+Iris 1 vs 2,both,1,outlier-lines,42,0.9731833910034602,0.8823529411764706
+Iris 1 vs 2,both,1,course-lines,43,0.9411764705882353,0.8676470588235294
+Iris 1 vs 2,both,1,course-lines-clipped,43,0.9143598615916955,0.8823529411764706
+Iris 1 vs 2,both,1,outlier-lines,43,0.9351211072664359,0.8676470588235294
+Iris 1 vs 2,both,1,course-lines,44,0.9195501730103807,0.8676470588235294
+Iris 1 vs 2,both,1,course-lines-clipped,44,0.8884083044982699,0.8823529411764706
+Iris 1 vs 2,both,1,outlier-lines,44,0.9636678200692042,0.8970588235294118
+Iris 1 vs 2,both-double-rate,1,logistic,,0.7283737024221453,0.75
+Iris 1 vs 2,both-double-rate,1,logistic-clipped,,0.763840830449827,0.8235294117647058
+Iris 1 vs 2,both-double-rate,1,course-lines,42,0.6583044982698961,0.6617647058823529
+Iris 1 vs 2,both-double-rate,1,course-lines-clipped,42,0.7387543252595156,0.75
+Iris 1 vs 2,both-double-rate,1,outlier-lines,42,0.9437716262975779,0.8382352941176471
+Iris 1 vs 2,both-double-rate,1,course-lines,43,0.7326989619377162,0.6911764705882353
+Iris 1 vs 2,both-double-rate,1,course-lines-clipped,43,0.7491349480968859,0.6911764705882353
+Iris 1 vs 2,both-double-rate,1,outlier-lines,43,0.9403114186851211,0.8529411764705882
+Iris 1 vs 2,both-double-rate,1,course-lines,44,0.7058823529411764,0.6764705882352942
+Iris 1 vs 2,both-double-rate,1,course-lines-clipped,44,0.726643598615917,0.7058823529411765
+Iris 1 vs 2,both-double-rate,1,outlier-lines,44,0.9653979238754327,0.8823529411764706
+Iris 1 vs 2,clean,2,logistic,,0.9974048442906575,0.9411764705882353
+Iris 1 vs 2,clean,2,logistic-clipped,,0.9974048442906575,0.9411764705882353
+Iris 1 vs 2,clean,2,course-lines,42,0.9705882352941176,0.9117647058823529
+Iris 1 vs 2,clean,2,course-lines-clipped,42,0.9671280276816608,0.9117647058823529
+Iris 1 vs 2,clean,2,outlier-lines,42,0.884083044982699,0.8382352941176471
+Iris 1 vs 2,clean,2,course-lines,43,0.9489619377162629,0.8382352941176471
+Iris 1 vs 2,clean,2,course-lines-clipped,43,0.9489619377162629,0.8382352941176471
+Iris 1 vs 2,clean,2,outlier-lines,43,0.8728373702422145,0.7794117647058824
+Iris 1 vs 2,clean,2,course-lines,44,0.9282006920415224,0.8235294117647058
+Iris 1 vs 2,clean,2,course-lines-clipped,44,0.9282006920415224,0.8235294117647058
+Iris 1 vs 2,clean,2,outlier-lines,44,0.9342560553633217,0.8529411764705882
+Iris 1 vs 2,context-only,2,logistic,,0.9930795847750865,0.9264705882352942
+Iris 1 vs 2,context-only,2,logistic-clipped,,0.9965397923875432,0.9411764705882353
+Iris 1 vs 2,context-only,2,course-lines,42,0.9913494809688581,0.9411764705882353
+Iris 1 vs 2,context-only,2,course-lines-clipped,42,0.9982698961937716,0.9558823529411765
+Iris 1 vs 2,context-only,2,outlier-lines,42,0.9013840830449826,0.8235294117647058
+Iris 1 vs 2,context-only,2,course-lines,43,0.9801038062283737,0.8529411764705882
+Iris 1 vs 2,context-only,2,course-lines-clipped,43,0.9896193771626297,0.9117647058823529
+Iris 1 vs 2,context-only,2,outlier-lines,43,0.9688581314878894,0.9117647058823529
+Iris 1 vs 2,context-only,2,course-lines,44,0.9844290657439446,0.9264705882352942
+Iris 1 vs 2,context-only,2,course-lines-clipped,44,0.9835640138408305,0.9411764705882353
+Iris 1 vs 2,context-only,2,outlier-lines,44,0.929930795847751,0.8529411764705882
+Iris 1 vs 2,query-only,2,logistic,,0.8538062283737023,0.8382352941176471
+Iris 1 vs 2,query-only,2,logistic-clipped,,0.9005190311418685,0.8823529411764706
+Iris 1 vs 2,query-only,2,course-lines,42,0.8927335640138407,0.7941176470588235
+Iris 1 vs 2,query-only,2,course-lines-clipped,42,0.9022491349480968,0.8382352941176471
+Iris 1 vs 2,query-only,2,outlier-lines,42,0.893598615916955,0.8529411764705882
+Iris 1 vs 2,query-only,2,course-lines,43,0.9031141868512111,0.7647058823529411
+Iris 1 vs 2,query-only,2,course-lines-clipped,43,0.8927335640138409,0.7647058823529411
+Iris 1 vs 2,query-only,2,outlier-lines,43,0.8183391003460209,0.7205882352941176
+Iris 1 vs 2,query-only,2,course-lines,44,0.8615916955017302,0.7647058823529411
+Iris 1 vs 2,query-only,2,course-lines-clipped,44,0.8512110726643598,0.7647058823529411
+Iris 1 vs 2,query-only,2,outlier-lines,44,0.9160899653979239,0.8088235294117647
+Iris 1 vs 2,both,2,logistic,,0.8754325259515571,0.8676470588235294
+Iris 1 vs 2,both,2,logistic-clipped,,0.9108996539792387,0.8676470588235294
+Iris 1 vs 2,both,2,course-lines,42,0.8987889273356401,0.8823529411764706
+Iris 1 vs 2,both,2,course-lines-clipped,42,0.9368512110726643,0.9264705882352942
+Iris 1 vs 2,both,2,outlier-lines,42,0.865916955017301,0.8088235294117647
+Iris 1 vs 2,both,2,course-lines,43,0.9126297577854671,0.8235294117647058
+Iris 1 vs 2,both,2,course-lines-clipped,43,0.9463667820069204,0.8382352941176471
+Iris 1 vs 2,both,2,outlier-lines,43,0.9169550173010381,0.7941176470588235
+Iris 1 vs 2,both,2,course-lines,44,0.8918685121107266,0.8529411764705882
+Iris 1 vs 2,both,2,course-lines-clipped,44,0.9048442906574395,0.8676470588235294
+Iris 1 vs 2,both,2,outlier-lines,44,0.8970588235294118,0.7794117647058824
+Iris 1 vs 2,both-double-rate,2,logistic,,0.7413494809688581,0.7647058823529411
+Iris 1 vs 2,both-double-rate,2,logistic-clipped,,0.8027681660899653,0.7941176470588235
+Iris 1 vs 2,both-double-rate,2,course-lines,42,0.7846020761245674,0.7794117647058824
+Iris 1 vs 2,both-double-rate,2,course-lines-clipped,42,0.801038062283737,0.7941176470588235
+Iris 1 vs 2,both-double-rate,2,outlier-lines,42,0.8970588235294118,0.8235294117647058
+Iris 1 vs 2,both-double-rate,2,course-lines,43,0.7958477508650518,0.7352941176470589
+Iris 1 vs 2,both-double-rate,2,course-lines-clipped,43,0.8581314878892733,0.7647058823529411
+Iris 1 vs 2,both-double-rate,2,outlier-lines,43,0.8858131487889273,0.7647058823529411
+Iris 1 vs 2,both-double-rate,2,course-lines,44,0.8105536332179931,0.7794117647058824
+Iris 1 vs 2,both-double-rate,2,course-lines-clipped,44,0.8140138408304497,0.7794117647058824
+Iris 1 vs 2,both-double-rate,2,outlier-lines,44,0.8468858131487889,0.7205882352941176
+Iris 1 vs 2,clean,3,logistic,,0.9757785467128027,0.9264705882352942
+Iris 1 vs 2,clean,3,logistic-clipped,,0.9757785467128027,0.9264705882352942
+Iris 1 vs 2,clean,3,course-lines,42,0.9913494809688581,0.9558823529411765
+Iris 1 vs 2,clean,3,course-lines-clipped,42,0.9922145328719723,0.9558823529411765
+Iris 1 vs 2,clean,3,outlier-lines,42,0.972318339100346,0.8970588235294118
+Iris 1 vs 2,clean,3,course-lines,43,0.9965397923875432,0.9558823529411765
+Iris 1 vs 2,clean,3,course-lines-clipped,43,0.9948096885813149,0.9558823529411765
+Iris 1 vs 2,clean,3,outlier-lines,43,0.9282006920415224,0.8823529411764706
+Iris 1 vs 2,clean,3,course-lines,44,0.9948096885813149,0.9558823529411765
+Iris 1 vs 2,clean,3,course-lines-clipped,44,0.9913494809688581,0.9411764705882353
+Iris 1 vs 2,clean,3,outlier-lines,44,1.0,0.9411764705882353
+Iris 1 vs 2,context-only,3,logistic,,0.8010380622837371,0.6764705882352942
+Iris 1 vs 2,context-only,3,logistic-clipped,,0.8408304498269895,0.7352941176470589
+Iris 1 vs 2,context-only,3,course-lines,42,0.6972318339100345,0.6617647058823529
+Iris 1 vs 2,context-only,3,course-lines-clipped,42,0.7897923875432525,0.7352941176470589
+Iris 1 vs 2,context-only,3,outlier-lines,42,0.9809688581314878,0.8970588235294118
+Iris 1 vs 2,context-only,3,course-lines,43,0.9809688581314879,0.9264705882352942
+Iris 1 vs 2,context-only,3,course-lines-clipped,43,0.986159169550173,0.9264705882352942
+Iris 1 vs 2,context-only,3,outlier-lines,43,0.976643598615917,0.9411764705882353
+Iris 1 vs 2,context-only,3,course-lines,44,0.6098615916955017,0.6176470588235294
+Iris 1 vs 2,context-only,3,course-lines-clipped,44,0.7733564013840831,0.7352941176470589
+Iris 1 vs 2,context-only,3,outlier-lines,44,0.9939446366782007,0.9705882352941176
+Iris 1 vs 2,query-only,3,logistic,,0.8538062283737023,0.8382352941176471
+Iris 1 vs 2,query-only,3,logistic-clipped,,0.9212802768166091,0.8382352941176471
+Iris 1 vs 2,query-only,3,course-lines,42,0.9325259515570934,0.8676470588235294
+Iris 1 vs 2,query-only,3,course-lines-clipped,42,0.9844290657439447,0.9411764705882353
+Iris 1 vs 2,query-only,3,outlier-lines,42,0.9480968858131489,0.8382352941176471
+Iris 1 vs 2,query-only,3,course-lines,43,0.9498269896193771,0.8235294117647058
+Iris 1 vs 2,query-only,3,course-lines-clipped,43,0.9593425605536332,0.8970588235294118
+Iris 1 vs 2,query-only,3,outlier-lines,43,0.9031141868512109,0.8382352941176471
+Iris 1 vs 2,query-only,3,course-lines,44,0.9515570934256057,0.8529411764705882
+Iris 1 vs 2,query-only,3,course-lines-clipped,44,0.9714532871972319,0.8823529411764706
+Iris 1 vs 2,query-only,3,outlier-lines,44,0.9801038062283736,0.9117647058823529
+Iris 1 vs 2,both,3,logistic,,0.6608996539792387,0.6176470588235294
+Iris 1 vs 2,both,3,logistic-clipped,,0.740484429065744,0.6764705882352942
+Iris 1 vs 2,both,3,course-lines,42,0.5942906574394463,0.6176470588235294
+Iris 1 vs 2,both,3,course-lines-clipped,42,0.6626297577854671,0.6764705882352942
+Iris 1 vs 2,both,3,outlier-lines,42,0.9558823529411764,0.8529411764705882
+Iris 1 vs 2,both,3,course-lines,43,0.8529411764705882,0.8235294117647058
+Iris 1 vs 2,both,3,course-lines-clipped,43,0.8823529411764706,0.8823529411764706
+Iris 1 vs 2,both,3,outlier-lines,43,0.9653979238754326,0.8823529411764706
+Iris 1 vs 2,both,3,course-lines,44,0.5302768166089965,0.5882352941176471
+Iris 1 vs 2,both,3,course-lines-clipped,44,0.6349480968858132,0.6911764705882353
+Iris 1 vs 2,both,3,outlier-lines,44,0.9783737024221454,0.9558823529411765
+Iris 1 vs 2,both-double-rate,3,logistic,,0.5155709342560554,0.5441176470588235
+Iris 1 vs 2,both-double-rate,3,logistic-clipped,,0.6003460207612457,0.5882352941176471
+Iris 1 vs 2,both-double-rate,3,course-lines,42,0.4394463667820069,0.5294117647058824
+Iris 1 vs 2,both-double-rate,3,course-lines-clipped,42,0.47837370242214533,0.5441176470588235
+Iris 1 vs 2,both-double-rate,3,outlier-lines,42,0.9108996539792388,0.7794117647058824
+Iris 1 vs 2,both-double-rate,3,course-lines,43,0.7119377162629759,0.6470588235294118
+Iris 1 vs 2,both-double-rate,3,course-lines-clipped,43,0.7560553633217993,0.7058823529411765
+Iris 1 vs 2,both-double-rate,3,outlier-lines,43,0.8217993079584776,0.7352941176470589
+Iris 1 vs 2,both-double-rate,3,course-lines,44,0.38494809688581316,0.4411764705882353
+Iris 1 vs 2,both-double-rate,3,course-lines-clipped,44,0.4230103806228374,0.5
+Iris 1 vs 2,both-double-rate,3,outlier-lines,44,0.8918685121107266,0.7647058823529411
+Iris 1 vs 2,clean,4,logistic,,0.9939446366782007,0.9411764705882353
+Iris 1 vs 2,clean,4,logistic-clipped,,0.9930795847750865,0.9411764705882353
+Iris 1 vs 2,clean,4,course-lines,42,0.9835640138408305,0.9558823529411765
+Iris 1 vs 2,clean,4,course-lines-clipped,42,0.9844290657439446,0.9705882352941176
+Iris 1 vs 2,clean,4,outlier-lines,42,0.9524221453287197,0.8823529411764706
+Iris 1 vs 2,clean,4,course-lines,43,0.9852941176470588,0.9264705882352942
+Iris 1 vs 2,clean,4,course-lines-clipped,43,0.9878892733564013,0.9264705882352942
+Iris 1 vs 2,clean,4,outlier-lines,43,0.9359861591695502,0.8529411764705882
+Iris 1 vs 2,clean,4,course-lines,44,0.9913494809688581,0.9558823529411765
+Iris 1 vs 2,clean,4,course-lines-clipped,44,0.9922145328719723,0.9558823529411765
+Iris 1 vs 2,clean,4,outlier-lines,44,0.9593425605536332,0.9264705882352942
+Iris 1 vs 2,context-only,4,logistic,,0.9256055363321799,0.8088235294117647
+Iris 1 vs 2,context-only,4,logistic-clipped,,0.953287197231834,0.8823529411764706
+Iris 1 vs 2,context-only,4,course-lines,42,0.8884083044982699,0.7941176470588235
+Iris 1 vs 2,context-only,4,course-lines-clipped,42,0.8987889273356401,0.7794117647058824
+Iris 1 vs 2,context-only,4,outlier-lines,42,0.9679930795847751,0.8970588235294118
+Iris 1 vs 2,context-only,4,course-lines,43,0.9325259515570935,0.8235294117647058
+Iris 1 vs 2,context-only,4,course-lines-clipped,43,0.9480968858131488,0.8529411764705882
+Iris 1 vs 2,context-only,4,outlier-lines,43,0.9679930795847751,0.9117647058823529
+Iris 1 vs 2,context-only,4,course-lines,44,0.8633217993079585,0.7794117647058824
+Iris 1 vs 2,context-only,4,course-lines-clipped,44,0.8996539792387543,0.8088235294117647
+Iris 1 vs 2,context-only,4,outlier-lines,44,0.9705882352941175,0.9411764705882353
+Iris 1 vs 2,query-only,4,logistic,,0.8295847750865052,0.8529411764705882
+Iris 1 vs 2,query-only,4,logistic-clipped,,0.8797577854671279,0.8529411764705882
+Iris 1 vs 2,query-only,4,course-lines,42,0.903114186851211,0.8382352941176471
+Iris 1 vs 2,query-only,4,course-lines-clipped,42,0.9290657439446367,0.9117647058823529
+Iris 1 vs 2,query-only,4,outlier-lines,42,0.9342560553633218,0.8676470588235294
+Iris 1 vs 2,query-only,4,course-lines,43,0.8987889273356402,0.7647058823529411
+Iris 1 vs 2,query-only,4,course-lines-clipped,43,0.9186851211072664,0.8088235294117647
+Iris 1 vs 2,query-only,4,outlier-lines,43,0.8754325259515571,0.8088235294117647
+Iris 1 vs 2,query-only,4,course-lines,44,0.8858131487889274,0.7941176470588235
+Iris 1 vs 2,query-only,4,course-lines-clipped,44,0.9083044982698962,0.8382352941176471
+Iris 1 vs 2,query-only,4,outlier-lines,44,0.9550173010380623,0.8823529411764706
+Iris 1 vs 2,both,4,logistic,,0.8391003460207611,0.75
+Iris 1 vs 2,both,4,logistic-clipped,,0.884083044982699,0.8235294117647058
+Iris 1 vs 2,both,4,course-lines,42,0.8347750865051903,0.7647058823529411
+Iris 1 vs 2,both,4,course-lines-clipped,42,0.8122837370242214,0.75
+Iris 1 vs 2,both,4,outlier-lines,42,0.9567474048442907,0.8823529411764706
+Iris 1 vs 2,both,4,course-lines,43,0.8840830449826989,0.7794117647058824
+Iris 1 vs 2,both,4,course-lines-clipped,43,0.8996539792387543,0.8088235294117647
+Iris 1 vs 2,both,4,outlier-lines,43,0.9221453287197232,0.8235294117647058
+Iris 1 vs 2,both,4,course-lines,44,0.736159169550173,0.7352941176470589
+Iris 1 vs 2,both,4,course-lines-clipped,44,0.7629757785467127,0.7647058823529411
+Iris 1 vs 2,both,4,outlier-lines,44,0.9653979238754324,0.9117647058823529
+Iris 1 vs 2,both-double-rate,4,logistic,,0.8070934256055363,0.7941176470588235
+Iris 1 vs 2,both-double-rate,4,logistic-clipped,,0.8365051903114188,0.8382352941176471
+Iris 1 vs 2,both-double-rate,4,course-lines,42,0.6920415224913494,0.6617647058823529
+Iris 1 vs 2,both-double-rate,4,course-lines-clipped,42,0.7231833910034602,0.7352941176470589
+Iris 1 vs 2,both-double-rate,4,outlier-lines,42,0.9204152249134948,0.8529411764705882
+Iris 1 vs 2,both-double-rate,4,course-lines,43,0.8572664359861591,0.8235294117647058
+Iris 1 vs 2,both-double-rate,4,course-lines-clipped,43,0.8719723183391003,0.8676470588235294
+Iris 1 vs 2,both-double-rate,4,outlier-lines,43,0.9455017301038062,0.8235294117647058
+Iris 1 vs 2,both-double-rate,4,course-lines,44,0.6366782006920415,0.6029411764705882
+Iris 1 vs 2,both-double-rate,4,course-lines-clipped,44,0.6955017301038062,0.7058823529411765
+Iris 1 vs 2,both-double-rate,4,outlier-lines,44,0.935121107266436,0.8235294117647058
+Iris 1 vs 2,clean,5,logistic,,0.9930795847750865,0.9264705882352942
+Iris 1 vs 2,clean,5,logistic-clipped,,0.9930795847750865,0.9264705882352942
+Iris 1 vs 2,clean,5,course-lines,42,0.9818339100346021,0.9558823529411765
+Iris 1 vs 2,clean,5,course-lines-clipped,42,0.9818339100346021,0.9558823529411765
+Iris 1 vs 2,clean,5,outlier-lines,42,0.9576124567474048,0.9411764705882353
+Iris 1 vs 2,clean,5,course-lines,43,0.9878892733564014,0.9558823529411765
+Iris 1 vs 2,clean,5,course-lines-clipped,43,0.9878892733564014,0.9558823529411765
+Iris 1 vs 2,clean,5,outlier-lines,43,0.9143598615916956,0.8823529411764706
+Iris 1 vs 2,clean,5,course-lines,44,0.9922145328719723,0.9705882352941176
+Iris 1 vs 2,clean,5,course-lines-clipped,44,0.9930795847750865,0.9705882352941176
+Iris 1 vs 2,clean,5,outlier-lines,44,0.96280276816609,0.8529411764705882
+Iris 1 vs 2,context-only,5,logistic,,0.9688581314878892,0.9117647058823529
+Iris 1 vs 2,context-only,5,logistic-clipped,,0.972318339100346,0.9264705882352942
+Iris 1 vs 2,context-only,5,course-lines,42,0.944636678200692,0.8676470588235294
+Iris 1 vs 2,context-only,5,course-lines-clipped,42,0.9264705882352942,0.8823529411764706
+Iris 1 vs 2,context-only,5,outlier-lines,42,0.9705882352941178,0.8529411764705882
+Iris 1 vs 2,context-only,5,course-lines,43,0.972318339100346,0.9264705882352942
+Iris 1 vs 2,context-only,5,course-lines-clipped,43,0.9688581314878892,0.8970588235294118
+Iris 1 vs 2,context-only,5,outlier-lines,43,0.9844290657439446,0.9411764705882353
+Iris 1 vs 2,context-only,5,course-lines,44,0.9801038062283736,0.9264705882352942
+Iris 1 vs 2,context-only,5,course-lines-clipped,44,0.9740484429065743,0.9264705882352942
+Iris 1 vs 2,context-only,5,outlier-lines,44,0.9775086505190311,0.9117647058823529
+Iris 1 vs 2,query-only,5,logistic,,0.8391003460207612,0.8382352941176471
+Iris 1 vs 2,query-only,5,logistic-clipped,,0.8650519031141869,0.8382352941176471
+Iris 1 vs 2,query-only,5,course-lines,42,0.9083044982698961,0.8529411764705882
+Iris 1 vs 2,query-only,5,course-lines-clipped,42,0.9091695501730104,0.9117647058823529
+Iris 1 vs 2,query-only,5,outlier-lines,42,0.9515570934256056,0.9117647058823529
+Iris 1 vs 2,query-only,5,course-lines,43,0.9437716262975778,0.8529411764705882
+Iris 1 vs 2,query-only,5,course-lines-clipped,43,0.9506920415224913,0.9117647058823529
+Iris 1 vs 2,query-only,5,outlier-lines,43,0.8970588235294117,0.8529411764705882
+Iris 1 vs 2,query-only,5,course-lines,44,0.9117647058823529,0.8529411764705882
+Iris 1 vs 2,query-only,5,course-lines-clipped,44,0.8979238754325259,0.8823529411764706
+Iris 1 vs 2,query-only,5,outlier-lines,44,0.9403114186851211,0.8382352941176471
+Iris 1 vs 2,both,5,logistic,,0.870242214532872,0.8235294117647058
+Iris 1 vs 2,both,5,logistic-clipped,,0.9048442906574394,0.8676470588235294
+Iris 1 vs 2,both,5,course-lines,42,0.7586505190311418,0.7205882352941176
+Iris 1 vs 2,both,5,course-lines-clipped,42,0.8226643598615917,0.7794117647058824
+Iris 1 vs 2,both,5,outlier-lines,42,0.9117647058823529,0.8529411764705882
+Iris 1 vs 2,both,5,course-lines,43,0.9169550173010381,0.8676470588235294
+Iris 1 vs 2,both,5,course-lines-clipped,43,0.9160899653979239,0.8529411764705882
+Iris 1 vs 2,both,5,outlier-lines,43,0.9584775086505191,0.9117647058823529
+Iris 1 vs 2,both,5,course-lines,44,0.9221453287197232,0.8529411764705882
+Iris 1 vs 2,both,5,course-lines-clipped,44,0.8814878892733564,0.8529411764705882
+Iris 1 vs 2,both,5,outlier-lines,44,0.9506920415224913,0.8676470588235294
+Iris 1 vs 2,both-double-rate,5,logistic,,0.6453287197231834,0.6176470588235294
+Iris 1 vs 2,both-double-rate,5,logistic-clipped,,0.7309688581314879,0.6470588235294118
+Iris 1 vs 2,both-double-rate,5,course-lines,42,0.5622837370242215,0.5735294117647058
+Iris 1 vs 2,both-double-rate,5,course-lines-clipped,42,0.5562283737024222,0.5588235294117647
+Iris 1 vs 2,both-double-rate,5,outlier-lines,42,0.926470588235294,0.8970588235294118
+Iris 1 vs 2,both-double-rate,5,course-lines,43,0.7941176470588235,0.7352941176470589
+Iris 1 vs 2,both-double-rate,5,course-lines-clipped,43,0.8780276816608997,0.8235294117647058
+Iris 1 vs 2,both-double-rate,5,outlier-lines,43,0.9472318339100346,0.8823529411764706
+Iris 1 vs 2,both-double-rate,5,course-lines,44,0.4948096885813149,0.5588235294117647
+Iris 1 vs 2,both-double-rate,5,course-lines-clipped,44,0.4446366782006921,0.5147058823529411
+Iris 1 vs 2,both-double-rate,5,outlier-lines,44,0.9333910034602076,0.8235294117647058
+Iris 1 vs 2,clean,6,logistic,,0.9974048442906575,0.9411764705882353
+Iris 1 vs 2,clean,6,logistic-clipped,,0.9965397923875432,0.9411764705882353
+Iris 1 vs 2,clean,6,course-lines,42,0.9922145328719723,0.9411764705882353
+Iris 1 vs 2,clean,6,course-lines-clipped,42,0.9913494809688581,0.9264705882352942
+Iris 1 vs 2,clean,6,outlier-lines,42,0.9766435986159169,0.9117647058823529
+Iris 1 vs 2,clean,6,course-lines,43,0.9913494809688581,0.9705882352941176
+Iris 1 vs 2,clean,6,course-lines-clipped,43,0.9922145328719723,0.9558823529411765
+Iris 1 vs 2,clean,6,outlier-lines,43,0.9325259515570934,0.8235294117647058
+Iris 1 vs 2,clean,6,course-lines,44,0.995674740484429,0.9411764705882353
+Iris 1 vs 2,clean,6,course-lines-clipped,44,0.9948096885813149,0.9411764705882353
+Iris 1 vs 2,clean,6,outlier-lines,44,0.9939446366782007,0.9411764705882353
+Iris 1 vs 2,context-only,6,logistic,,0.9705882352941176,0.8823529411764706
+Iris 1 vs 2,context-only,6,logistic-clipped,,0.9844290657439445,0.9264705882352942
+Iris 1 vs 2,context-only,6,course-lines,42,0.9429065743944637,0.8382352941176471
+Iris 1 vs 2,context-only,6,course-lines-clipped,42,0.9455017301038062,0.8529411764705882
+Iris 1 vs 2,context-only,6,outlier-lines,42,0.9818339100346021,0.8676470588235294
+Iris 1 vs 2,context-only,6,course-lines,43,0.976643598615917,0.8970588235294118
+Iris 1 vs 2,context-only,6,course-lines-clipped,43,0.9844290657439446,0.9264705882352942
+Iris 1 vs 2,context-only,6,outlier-lines,43,0.9705882352941175,0.8823529411764706
+Iris 1 vs 2,context-only,6,course-lines,44,0.9757785467128027,0.9117647058823529
+Iris 1 vs 2,context-only,6,course-lines-clipped,44,0.9775086505190311,0.9117647058823529
+Iris 1 vs 2,context-only,6,outlier-lines,44,0.9567474048442908,0.8529411764705882
+Iris 1 vs 2,query-only,6,logistic,,0.8252595155709341,0.8823529411764706
+Iris 1 vs 2,query-only,6,logistic-clipped,,0.8615916955017302,0.8823529411764706
+Iris 1 vs 2,query-only,6,course-lines,42,0.9178200692041522,0.8823529411764706
+Iris 1 vs 2,query-only,6,course-lines-clipped,42,0.8823529411764706,0.8970588235294118
+Iris 1 vs 2,query-only,6,outlier-lines,42,0.9610726643598615,0.8676470588235294
+Iris 1 vs 2,query-only,6,course-lines,43,0.9333910034602076,0.8529411764705882
+Iris 1 vs 2,query-only,6,course-lines-clipped,43,0.9679930795847751,0.8970588235294118
+Iris 1 vs 2,query-only,6,outlier-lines,43,0.9316608996539792,0.8676470588235294
+Iris 1 vs 2,query-only,6,course-lines,44,0.8737024221453288,0.8823529411764706
+Iris 1 vs 2,query-only,6,course-lines-clipped,44,0.865051903114187,0.8823529411764706
+Iris 1 vs 2,query-only,6,outlier-lines,44,0.9870242214532872,0.9264705882352942
+Iris 1 vs 2,both,6,logistic,,0.764705882352941,0.7794117647058824
+Iris 1 vs 2,both,6,logistic-clipped,,0.8546712802768166,0.8823529411764706
+Iris 1 vs 2,both,6,course-lines,42,0.801038062283737,0.7352941176470589
+Iris 1 vs 2,both,6,course-lines-clipped,42,0.801038062283737,0.7941176470588235
+Iris 1 vs 2,both,6,outlier-lines,42,0.9602076124567474,0.8529411764705882
+Iris 1 vs 2,both,6,course-lines,43,0.8399653979238755,0.8088235294117647
+Iris 1 vs 2,both,6,course-lines-clipped,43,0.8685121107266436,0.8823529411764706
+Iris 1 vs 2,both,6,outlier-lines,43,0.954152249134948,0.8529411764705882
+Iris 1 vs 2,both,6,course-lines,44,0.7993079584775087,0.8088235294117647
+Iris 1 vs 2,both,6,course-lines-clipped,44,0.8391003460207613,0.8382352941176471
+Iris 1 vs 2,both,6,outlier-lines,44,0.9567474048442907,0.8676470588235294
+Iris 1 vs 2,both-double-rate,6,logistic,,0.6634948096885812,0.7205882352941176
+Iris 1 vs 2,both-double-rate,6,logistic-clipped,,0.7517301038062283,0.7058823529411765
+Iris 1 vs 2,both-double-rate,6,course-lines,42,0.6029411764705882,0.6323529411764706
+Iris 1 vs 2,both-double-rate,6,course-lines-clipped,42,0.6678200692041522,0.6470588235294118
+Iris 1 vs 2,both-double-rate,6,outlier-lines,42,0.8391003460207612,0.75
+Iris 1 vs 2,both-double-rate,6,course-lines,43,0.703287197231834,0.7058823529411765
+Iris 1 vs 2,both-double-rate,6,course-lines-clipped,43,0.7491349480968857,0.7352941176470589
+Iris 1 vs 2,both-double-rate,6,outlier-lines,43,0.9221453287197231,0.8529411764705882
+Iris 1 vs 2,both-double-rate,6,course-lines,44,0.6496539792387543,0.6764705882352942
+Iris 1 vs 2,both-double-rate,6,course-lines-clipped,44,0.6790657439446366,0.7352941176470589
+Iris 1 vs 2,both-double-rate,6,outlier-lines,44,0.8771626297577855,0.7941176470588235
+Iris 1 vs 2,clean,7,logistic,,0.9939446366782007,0.9411764705882353
+Iris 1 vs 2,clean,7,logistic-clipped,,0.9939446366782007,0.9411764705882353
+Iris 1 vs 2,clean,7,course-lines,42,0.9965397923875432,0.9705882352941176
+Iris 1 vs 2,clean,7,course-lines-clipped,42,0.9948096885813149,0.9705882352941176
+Iris 1 vs 2,clean,7,outlier-lines,42,0.9714532871972319,0.9117647058823529
+Iris 1 vs 2,clean,7,course-lines,43,0.9982698961937716,0.9558823529411765
+Iris 1 vs 2,clean,7,course-lines-clipped,43,0.9982698961937716,0.9558823529411765
+Iris 1 vs 2,clean,7,outlier-lines,43,0.9498269896193772,0.8529411764705882
+Iris 1 vs 2,clean,7,course-lines,44,1.0,0.9558823529411765
+Iris 1 vs 2,clean,7,course-lines-clipped,44,1.0,0.9558823529411765
+Iris 1 vs 2,clean,7,outlier-lines,44,0.9991349480968859,0.9117647058823529
+Iris 1 vs 2,context-only,7,logistic,,0.9870242214532872,0.8382352941176471
+Iris 1 vs 2,context-only,7,logistic-clipped,,0.9982698961937716,0.8970588235294118
+Iris 1 vs 2,context-only,7,course-lines,42,0.9679930795847751,0.8970588235294118
+Iris 1 vs 2,context-only,7,course-lines-clipped,42,0.9359861591695502,0.8235294117647058
+Iris 1 vs 2,context-only,7,outlier-lines,42,0.9922145328719723,0.9117647058823529
+Iris 1 vs 2,context-only,7,course-lines,43,0.9965397923875432,0.8970588235294118
+Iris 1 vs 2,context-only,7,course-lines-clipped,43,0.9939446366782007,0.8823529411764706
+Iris 1 vs 2,context-only,7,outlier-lines,43,0.9922145328719723,0.9117647058823529
+Iris 1 vs 2,context-only,7,course-lines,44,0.9602076124567474,0.8235294117647058
+Iris 1 vs 2,context-only,7,course-lines-clipped,44,0.8685121107266436,0.7647058823529411
+Iris 1 vs 2,context-only,7,outlier-lines,44,1.0,1.0
+Iris 1 vs 2,query-only,7,logistic,,0.838235294117647,0.8676470588235294
+Iris 1 vs 2,query-only,7,logistic-clipped,,0.8875432525951557,0.8676470588235294
+Iris 1 vs 2,query-only,7,course-lines,42,0.9740484429065743,0.8823529411764706
+Iris 1 vs 2,query-only,7,course-lines-clipped,42,0.9697231833910035,0.9411764705882353
+Iris 1 vs 2,query-only,7,outlier-lines,42,0.9186851211072664,0.8970588235294118
+Iris 1 vs 2,query-only,7,course-lines,43,0.9238754325259516,0.8235294117647058
+Iris 1 vs 2,query-only,7,course-lines-clipped,43,0.9065743944636678,0.8676470588235294
+Iris 1 vs 2,query-only,7,outlier-lines,43,0.889273356401384,0.7794117647058824
+Iris 1 vs 2,query-only,7,course-lines,44,0.9126297577854672,0.8235294117647058
+Iris 1 vs 2,query-only,7,course-lines-clipped,44,0.8961937716262975,0.8823529411764706
+Iris 1 vs 2,query-only,7,outlier-lines,44,0.9679930795847751,0.9117647058823529
+Iris 1 vs 2,both,7,logistic,,0.8019031141868512,0.75
+Iris 1 vs 2,both,7,logistic-clipped,,0.8832179930795848,0.8529411764705882
+Iris 1 vs 2,both,7,course-lines,42,0.6634948096885812,0.7352941176470589
+Iris 1 vs 2,both,7,course-lines-clipped,42,0.6565743944636678,0.7058823529411765
+Iris 1 vs 2,both,7,outlier-lines,42,0.9480968858131488,0.8970588235294118
+Iris 1 vs 2,both,7,course-lines,43,0.8728373702422145,0.8235294117647058
+Iris 1 vs 2,both,7,course-lines-clipped,43,0.8754325259515571,0.8529411764705882
+Iris 1 vs 2,both,7,outlier-lines,43,0.9593425605536333,0.8529411764705882
+Iris 1 vs 2,both,7,course-lines,44,0.7214532871972319,0.6617647058823529
+Iris 1 vs 2,both,7,course-lines-clipped,44,0.6410034602076125,0.6470588235294118
+Iris 1 vs 2,both,7,outlier-lines,44,1.0,1.0
+Iris 1 vs 2,both-double-rate,7,logistic,,0.71280276816609,0.7352941176470589
+Iris 1 vs 2,both-double-rate,7,logistic-clipped,,0.7750865051903114,0.7794117647058824
+Iris 1 vs 2,both-double-rate,7,course-lines,42,0.5051903114186851,0.5147058823529411
+Iris 1 vs 2,both-double-rate,7,course-lines-clipped,42,0.5735294117647058,0.5588235294117647
+Iris 1 vs 2,both-double-rate,7,outlier-lines,42,0.9576124567474049,0.8823529411764706
+Iris 1 vs 2,both-double-rate,7,course-lines,43,0.7897923875432526,0.8382352941176471
+Iris 1 vs 2,both-double-rate,7,course-lines-clipped,43,0.7975778546712801,0.8382352941176471
+Iris 1 vs 2,both-double-rate,7,outlier-lines,43,0.9628027681660899,0.9117647058823529
+Iris 1 vs 2,both-double-rate,7,course-lines,44,0.5051903114186851,0.4852941176470588
+Iris 1 vs 2,both-double-rate,7,course-lines-clipped,44,0.5354671280276817,0.5735294117647058
+Iris 1 vs 2,both-double-rate,7,outlier-lines,44,0.9636678200692042,0.8382352941176471
+Iris 1 vs 2,clean,8,logistic,,0.9965397923875432,0.9558823529411765
+Iris 1 vs 2,clean,8,logistic-clipped,,0.9965397923875432,0.9558823529411765
+Iris 1 vs 2,clean,8,course-lines,42,0.9844290657439446,0.9264705882352942
+Iris 1 vs 2,clean,8,course-lines-clipped,42,0.9844290657439446,0.9411764705882353
+Iris 1 vs 2,clean,8,outlier-lines,42,0.9852941176470588,0.9558823529411765
+Iris 1 vs 2,clean,8,course-lines,43,0.9939446366782007,0.9705882352941176
+Iris 1 vs 2,clean,8,course-lines-clipped,43,0.9948096885813149,0.9705882352941176
+Iris 1 vs 2,clean,8,outlier-lines,43,0.96280276816609,0.8823529411764706
+Iris 1 vs 2,clean,8,course-lines,44,0.9939446366782007,0.9558823529411765
+Iris 1 vs 2,clean,8,course-lines-clipped,44,0.9948096885813149,0.9558823529411765
+Iris 1 vs 2,clean,8,outlier-lines,44,0.9792387543252595,0.9558823529411765
+Iris 1 vs 2,context-only,8,logistic,,0.8564013840830449,0.7794117647058824
+Iris 1 vs 2,context-only,8,logistic-clipped,,0.9446366782006921,0.8235294117647058
+Iris 1 vs 2,context-only,8,course-lines,42,0.6825259515570934,0.6911764705882353
+Iris 1 vs 2,context-only,8,course-lines-clipped,42,0.7586505190311418,0.7205882352941176
+Iris 1 vs 2,context-only,8,outlier-lines,42,0.9697231833910034,0.9264705882352942
+Iris 1 vs 2,context-only,8,course-lines,43,0.953287197231834,0.8235294117647058
+Iris 1 vs 2,context-only,8,course-lines-clipped,43,0.9930795847750864,0.8970588235294118
+Iris 1 vs 2,context-only,8,outlier-lines,43,0.9835640138408305,0.9558823529411765
+Iris 1 vs 2,context-only,8,course-lines,44,0.6358131487889274,0.5441176470588235
+Iris 1 vs 2,context-only,8,course-lines-clipped,44,0.7794117647058824,0.6764705882352942
+Iris 1 vs 2,context-only,8,outlier-lines,44,0.9887543252595156,0.9411764705882353
+Iris 1 vs 2,query-only,8,logistic,,0.828719723183391,0.8235294117647058
+Iris 1 vs 2,query-only,8,logistic-clipped,,0.8711072664359862,0.8676470588235294
+Iris 1 vs 2,query-only,8,course-lines,42,0.8728373702422145,0.8235294117647058
+Iris 1 vs 2,query-only,8,course-lines-clipped,42,0.9247404844290658,0.8970588235294118
+Iris 1 vs 2,query-only,8,outlier-lines,42,0.9636678200692042,0.8676470588235294
+Iris 1 vs 2,query-only,8,course-lines,43,0.8970588235294118,0.8382352941176471
+Iris 1 vs 2,query-only,8,course-lines-clipped,43,0.9057093425605536,0.8970588235294118
+Iris 1 vs 2,query-only,8,outlier-lines,43,0.9532871972318339,0.8823529411764706
+Iris 1 vs 2,query-only,8,course-lines,44,0.8823529411764706,0.8088235294117647
+Iris 1 vs 2,query-only,8,course-lines-clipped,44,0.9013840830449827,0.8676470588235294
+Iris 1 vs 2,query-only,8,outlier-lines,44,0.972318339100346,0.9411764705882353
+Iris 1 vs 2,both,8,logistic,,0.745674740484429,0.7205882352941176
+Iris 1 vs 2,both,8,logistic-clipped,,0.846885813148789,0.7941176470588235
+Iris 1 vs 2,both,8,course-lines,42,0.5743944636678201,0.6470588235294118
+Iris 1 vs 2,both,8,course-lines-clipped,42,0.5735294117647058,0.6176470588235294
+Iris 1 vs 2,both,8,outlier-lines,42,0.944636678200692,0.8823529411764706
+Iris 1 vs 2,both,8,course-lines,43,0.8503460207612457,0.7647058823529411
+Iris 1 vs 2,both,8,course-lines-clipped,43,0.9083044982698961,0.8235294117647058
+Iris 1 vs 2,both,8,outlier-lines,43,0.9653979238754324,0.9117647058823529
+Iris 1 vs 2,both,8,course-lines,44,0.5380622837370242,0.5147058823529411
+Iris 1 vs 2,both,8,course-lines-clipped,44,0.5856401384083044,0.5735294117647058
+Iris 1 vs 2,both,8,outlier-lines,44,0.948961937716263,0.8970588235294118
+Iris 1 vs 2,both-double-rate,8,logistic,,0.7214532871972318,0.6029411764705882
+Iris 1 vs 2,both-double-rate,8,logistic-clipped,,0.745674740484429,0.7058823529411765
+Iris 1 vs 2,both-double-rate,8,course-lines,42,0.6461937716262975,0.6764705882352942
+Iris 1 vs 2,both-double-rate,8,course-lines-clipped,42,0.5622837370242214,0.6176470588235294
+Iris 1 vs 2,both-double-rate,8,outlier-lines,42,0.9221453287197232,0.8676470588235294
+Iris 1 vs 2,both-double-rate,8,course-lines,43,0.8321799307958478,0.75
+Iris 1 vs 2,both-double-rate,8,course-lines-clipped,43,0.8477508650519031,0.7647058823529411
+Iris 1 vs 2,both-double-rate,8,outlier-lines,43,0.9316608996539792,0.8235294117647058
+Iris 1 vs 2,both-double-rate,8,course-lines,44,0.610726643598616,0.5882352941176471
+Iris 1 vs 2,both-double-rate,8,course-lines-clipped,44,0.5570934256055363,0.5441176470588235
+Iris 1 vs 2,both-double-rate,8,outlier-lines,44,0.8996539792387543,0.8088235294117647
+Iris 1 vs 2,clean,9,logistic,,0.9948096885813148,0.9411764705882353
+Iris 1 vs 2,clean,9,logistic-clipped,,0.9948096885813148,0.9411764705882353
+Iris 1 vs 2,clean,9,course-lines,42,0.9636678200692042,0.9558823529411765
+Iris 1 vs 2,clean,9,course-lines-clipped,42,0.9653979238754326,0.9558823529411765
+Iris 1 vs 2,clean,9,outlier-lines,42,0.9913494809688581,0.9264705882352942
+Iris 1 vs 2,clean,9,course-lines,43,0.9835640138408304,0.9411764705882353
+Iris 1 vs 2,clean,9,course-lines-clipped,43,0.9887543252595156,0.9411764705882353
+Iris 1 vs 2,clean,9,outlier-lines,43,0.9359861591695502,0.8970588235294118
+Iris 1 vs 2,clean,9,course-lines,44,0.9792387543252594,0.8970588235294118
+Iris 1 vs 2,clean,9,course-lines-clipped,44,0.9818339100346021,0.8970588235294118
+Iris 1 vs 2,clean,9,outlier-lines,44,0.9532871972318339,0.9117647058823529
+Iris 1 vs 2,context-only,9,logistic,,0.9697231833910034,0.8676470588235294
+Iris 1 vs 2,context-only,9,logistic-clipped,,0.9861591695501729,0.9264705882352942
+Iris 1 vs 2,context-only,9,course-lines,42,0.9541522491349481,0.8235294117647058
+Iris 1 vs 2,context-only,9,course-lines-clipped,42,0.9749134948096886,0.9264705882352942
+Iris 1 vs 2,context-only,9,outlier-lines,42,0.9818339100346021,0.9411764705882353
+Iris 1 vs 2,context-only,9,course-lines,43,0.9887543252595156,0.9411764705882353
+Iris 1 vs 2,context-only,9,course-lines-clipped,43,0.9939446366782007,0.9411764705882353
+Iris 1 vs 2,context-only,9,outlier-lines,43,0.9852941176470589,0.9117647058823529
+Iris 1 vs 2,context-only,9,course-lines,44,0.7897923875432525,0.6323529411764706
+Iris 1 vs 2,context-only,9,course-lines-clipped,44,0.9506920415224913,0.8676470588235294
+Iris 1 vs 2,context-only,9,outlier-lines,44,0.9922145328719723,0.9411764705882353
+Iris 1 vs 2,query-only,9,logistic,,0.9852941176470588,0.9117647058823529
+Iris 1 vs 2,query-only,9,logistic-clipped,,0.990484429065744,0.9117647058823529
+Iris 1 vs 2,query-only,9,course-lines,42,0.8858131487889274,0.8382352941176471
+Iris 1 vs 2,query-only,9,course-lines-clipped,42,0.9411764705882353,0.8970588235294118
+Iris 1 vs 2,query-only,9,outlier-lines,42,0.9740484429065744,0.9117647058823529
+Iris 1 vs 2,query-only,9,course-lines,43,0.9290657439446367,0.8235294117647058
+Iris 1 vs 2,query-only,9,course-lines-clipped,43,0.9766435986159169,0.8823529411764706
+Iris 1 vs 2,query-only,9,outlier-lines,43,0.8927335640138409,0.8529411764705882
+Iris 1 vs 2,query-only,9,course-lines,44,0.9160899653979239,0.7794117647058824
+Iris 1 vs 2,query-only,9,course-lines-clipped,44,0.9558823529411764,0.8529411764705882
+Iris 1 vs 2,query-only,9,outlier-lines,44,0.9143598615916955,0.8235294117647058
+Iris 1 vs 2,both,9,logistic,,0.9524221453287196,0.8823529411764706
+Iris 1 vs 2,both,9,logistic-clipped,,0.9913494809688581,0.9264705882352942
+Iris 1 vs 2,both,9,course-lines,42,0.889273356401384,0.8235294117647058
+Iris 1 vs 2,both,9,course-lines-clipped,42,0.9195501730103806,0.8823529411764706
+Iris 1 vs 2,both,9,outlier-lines,42,0.9697231833910034,0.8823529411764706
+Iris 1 vs 2,both,9,course-lines,43,0.9835640138408304,0.9411764705882353
+Iris 1 vs 2,both,9,course-lines-clipped,43,0.9896193771626298,0.8970588235294118
+Iris 1 vs 2,both,9,outlier-lines,43,0.9714532871972318,0.8823529411764706
+Iris 1 vs 2,both,9,course-lines,44,0.768166089965398,0.6764705882352942
+Iris 1 vs 2,both,9,course-lines-clipped,44,0.8884083044982698,0.8676470588235294
+Iris 1 vs 2,both,9,outlier-lines,44,0.9446366782006921,0.8823529411764706
+Iris 1 vs 2,both-double-rate,9,logistic,,0.8096885813148789,0.7647058823529411
+Iris 1 vs 2,both-double-rate,9,logistic-clipped,,0.842560553633218,0.7647058823529411
+Iris 1 vs 2,both-double-rate,9,course-lines,42,0.7759515570934256,0.7352941176470589
+Iris 1 vs 2,both-double-rate,9,course-lines-clipped,42,0.7846020761245674,0.75
+Iris 1 vs 2,both-double-rate,9,outlier-lines,42,0.9377162629757786,0.8529411764705882
+Iris 1 vs 2,both-double-rate,9,course-lines,43,0.8944636678200693,0.8235294117647058
+Iris 1 vs 2,both-double-rate,9,course-lines-clipped,43,0.9446366782006921,0.8529411764705882
+Iris 1 vs 2,both-double-rate,9,outlier-lines,43,0.96280276816609,0.9117647058823529
+Iris 1 vs 2,both-double-rate,9,course-lines,44,0.7067474048442907,0.6911764705882353
+Iris 1 vs 2,both-double-rate,9,course-lines-clipped,44,0.6929065743944637,0.7058823529411765
+Iris 1 vs 2,both-double-rate,9,outlier-lines,44,0.9247404844290656,0.8676470588235294
+Iris 1 vs 2,clean,10,logistic,,0.9913494809688581,0.9411764705882353
+Iris 1 vs 2,clean,10,logistic-clipped,,0.990484429065744,0.9411764705882353
+Iris 1 vs 2,clean,10,course-lines,42,0.9506920415224913,0.9117647058823529
+Iris 1 vs 2,clean,10,course-lines-clipped,42,0.9506920415224913,0.8970588235294118
+Iris 1 vs 2,clean,10,outlier-lines,42,0.9480968858131488,0.9117647058823529
+Iris 1 vs 2,clean,10,course-lines,43,0.972318339100346,0.9117647058823529
+Iris 1 vs 2,clean,10,course-lines-clipped,43,0.9731833910034602,0.9264705882352942
+Iris 1 vs 2,clean,10,outlier-lines,43,0.8918685121107266,0.8235294117647058
+Iris 1 vs 2,clean,10,course-lines,44,0.9844290657439446,0.9558823529411765
+Iris 1 vs 2,clean,10,course-lines-clipped,44,0.986159169550173,0.9558823529411765
+Iris 1 vs 2,clean,10,outlier-lines,44,0.9576124567474048,0.9264705882352942
+Iris 1 vs 2,context-only,10,logistic,,0.9567474048442905,0.8529411764705882
+Iris 1 vs 2,context-only,10,logistic-clipped,,0.9636678200692042,0.8823529411764706
+Iris 1 vs 2,context-only,10,course-lines,42,0.893598615916955,0.7794117647058824
+Iris 1 vs 2,context-only,10,course-lines-clipped,42,0.8910034602076125,0.7794117647058824
+Iris 1 vs 2,context-only,10,outlier-lines,42,0.9636678200692042,0.8529411764705882
+Iris 1 vs 2,context-only,10,course-lines,43,0.9948096885813149,0.9411764705882353
+Iris 1 vs 2,context-only,10,course-lines-clipped,43,0.9835640138408304,0.8970588235294118
+Iris 1 vs 2,context-only,10,outlier-lines,43,0.954152249134948,0.8676470588235294
+Iris 1 vs 2,context-only,10,course-lines,44,0.7742214532871973,0.6176470588235294
+Iris 1 vs 2,context-only,10,course-lines-clipped,44,0.8269896193771626,0.7352941176470589
+Iris 1 vs 2,context-only,10,outlier-lines,44,0.9783737024221453,0.9117647058823529
+Iris 1 vs 2,query-only,10,logistic,,0.842560553633218,0.8529411764705882
+Iris 1 vs 2,query-only,10,logistic-clipped,,0.9065743944636678,0.8676470588235294
+Iris 1 vs 2,query-only,10,course-lines,42,0.88840830449827,0.8382352941176471
+Iris 1 vs 2,query-only,10,course-lines-clipped,42,0.9541522491349481,0.8823529411764706
+Iris 1 vs 2,query-only,10,outlier-lines,42,0.9498269896193772,0.9264705882352942
+Iris 1 vs 2,query-only,10,course-lines,43,0.9204152249134948,0.8382352941176471
+Iris 1 vs 2,query-only,10,course-lines-clipped,43,0.9143598615916956,0.8823529411764706
+Iris 1 vs 2,query-only,10,outlier-lines,43,0.8641868512110726,0.7794117647058824
+Iris 1 vs 2,query-only,10,course-lines,44,0.9230103806228374,0.8823529411764706
+Iris 1 vs 2,query-only,10,course-lines-clipped,44,0.9359861591695502,0.8970588235294118
+Iris 1 vs 2,query-only,10,outlier-lines,44,0.9826989619377163,0.9117647058823529
+Iris 1 vs 2,both,10,logistic,,0.7984429065743945,0.7647058823529411
+Iris 1 vs 2,both,10,logistic-clipped,,0.8468858131487889,0.7941176470588235
+Iris 1 vs 2,both,10,course-lines,42,0.7673010380622837,0.7058823529411765
+Iris 1 vs 2,both,10,course-lines-clipped,42,0.7508650519031143,0.6911764705882353
+Iris 1 vs 2,both,10,outlier-lines,42,0.9316608996539792,0.8382352941176471
+Iris 1 vs 2,both,10,course-lines,43,0.8892733564013842,0.8235294117647058
+Iris 1 vs 2,both,10,course-lines-clipped,43,0.9108996539792387,0.8382352941176471
+Iris 1 vs 2,both,10,outlier-lines,43,0.9429065743944637,0.8382352941176471
+Iris 1 vs 2,both,10,course-lines,44,0.6859861591695502,0.5735294117647058
+Iris 1 vs 2,both,10,course-lines-clipped,44,0.7050173010380621,0.6911764705882353
+Iris 1 vs 2,both,10,outlier-lines,44,0.9576124567474048,0.8676470588235294
+Iris 1 vs 2,both-double-rate,10,logistic,,0.6660899653979239,0.6617647058823529
+Iris 1 vs 2,both-double-rate,10,logistic-clipped,,0.6946366782006921,0.6470588235294118
+Iris 1 vs 2,both-double-rate,10,course-lines,42,0.6600346020761245,0.6323529411764706
+Iris 1 vs 2,both-double-rate,10,course-lines-clipped,42,0.5865051903114187,0.6029411764705882
+Iris 1 vs 2,both-double-rate,10,outlier-lines,42,0.860726643598616,0.7647058823529411
+Iris 1 vs 2,both-double-rate,10,course-lines,43,0.7967128027681661,0.7058823529411765
+Iris 1 vs 2,both-double-rate,10,course-lines-clipped,43,0.8131487889273356,0.7647058823529411
+Iris 1 vs 2,both-double-rate,10,outlier-lines,43,0.9100346020761245,0.8088235294117647
+Iris 1 vs 2,both-double-rate,10,course-lines,44,0.5380622837370241,0.5
+Iris 1 vs 2,both-double-rate,10,course-lines-clipped,44,0.48702422145328716,0.5
+Iris 1 vs 2,both-double-rate,10,outlier-lines,44,0.8659169550173009,0.8235294117647058
+Wine 1 vs 2,clean,1,logistic,,0.9961538461538462,0.9770114942528736
+Wine 1 vs 2,clean,1,logistic-clipped,,0.9967032967032967,0.9770114942528736
+Wine 1 vs 2,clean,1,course-lines,42,0.7659340659340659,0.6781609195402298
+Wine 1 vs 2,clean,1,course-lines-clipped,42,0.7807692307692308,0.6666666666666666
+Wine 1 vs 2,clean,1,outlier-lines,42,0.8587912087912088,0.735632183908046
+Wine 1 vs 2,clean,1,course-lines,43,0.9802197802197803,0.8735632183908046
+Wine 1 vs 2,clean,1,course-lines-clipped,43,0.9846153846153846,0.9195402298850575
+Wine 1 vs 2,clean,1,outlier-lines,43,0.8126373626373626,0.7586206896551724
+Wine 1 vs 2,clean,1,course-lines,44,0.8802197802197802,0.7816091954022989
+Wine 1 vs 2,clean,1,course-lines-clipped,44,0.8972527472527472,0.7816091954022989
+Wine 1 vs 2,clean,1,outlier-lines,44,0.8087912087912088,0.735632183908046
+Wine 1 vs 2,context-only,1,logistic,,0.9648351648351647,0.9195402298850575
+Wine 1 vs 2,context-only,1,logistic-clipped,,0.9824175824175825,0.9425287356321839
+Wine 1 vs 2,context-only,1,course-lines,42,0.6758241758241759,0.6206896551724138
+Wine 1 vs 2,context-only,1,course-lines-clipped,42,0.6478021978021977,0.6091954022988506
+Wine 1 vs 2,context-only,1,outlier-lines,42,0.9065934065934066,0.7816091954022989
+Wine 1 vs 2,context-only,1,course-lines,43,0.7923076923076924,0.735632183908046
+Wine 1 vs 2,context-only,1,course-lines-clipped,43,0.8653846153846154,0.7816091954022989
+Wine 1 vs 2,context-only,1,outlier-lines,43,0.8692307692307693,0.7816091954022989
+Wine 1 vs 2,context-only,1,course-lines,44,0.7494505494505495,0.6551724137931034
+Wine 1 vs 2,context-only,1,course-lines-clipped,44,0.7791208791208791,0.6896551724137931
+Wine 1 vs 2,context-only,1,outlier-lines,44,0.8928571428571428,0.8390804597701149
+Wine 1 vs 2,query-only,1,logistic,,0.8247252747252747,0.7931034482758621
+Wine 1 vs 2,query-only,1,logistic-clipped,,0.9093406593406594,0.8505747126436781
+Wine 1 vs 2,query-only,1,course-lines,42,0.7115384615384616,0.632183908045977
+Wine 1 vs 2,query-only,1,course-lines-clipped,42,0.7840659340659342,0.632183908045977
+Wine 1 vs 2,query-only,1,outlier-lines,42,0.8087912087912088,0.6666666666666666
+Wine 1 vs 2,query-only,1,course-lines,43,0.8917582417582417,0.7931034482758621
+Wine 1 vs 2,query-only,1,course-lines-clipped,43,0.9428571428571428,0.8850574712643678
+Wine 1 vs 2,query-only,1,outlier-lines,43,0.7313186813186813,0.735632183908046
+Wine 1 vs 2,query-only,1,course-lines,44,0.7516483516483516,0.6666666666666666
+Wine 1 vs 2,query-only,1,course-lines-clipped,44,0.8335164835164836,0.7241379310344828
+Wine 1 vs 2,query-only,1,outlier-lines,44,0.6274725274725275,0.5747126436781609
+Wine 1 vs 2,both,1,logistic,,0.7978021978021979,0.7816091954022989
+Wine 1 vs 2,both,1,logistic-clipped,,0.8763736263736264,0.8275862068965517
+Wine 1 vs 2,both,1,course-lines,42,0.6791208791208792,0.632183908045977
+Wine 1 vs 2,both,1,course-lines-clipped,42,0.6934065934065934,0.6551724137931034
+Wine 1 vs 2,both,1,outlier-lines,42,0.8939560439560439,0.7586206896551724
+Wine 1 vs 2,both,1,course-lines,43,0.793956043956044,0.7241379310344828
+Wine 1 vs 2,both,1,course-lines-clipped,43,0.8384615384615385,0.735632183908046
+Wine 1 vs 2,both,1,outlier-lines,43,0.7434065934065934,0.7126436781609196
+Wine 1 vs 2,both,1,course-lines,44,0.6719780219780219,0.6666666666666666
+Wine 1 vs 2,both,1,course-lines-clipped,44,0.75989010989011,0.6896551724137931
+Wine 1 vs 2,both,1,outlier-lines,44,0.6978021978021979,0.6781609195402298
+Wine 1 vs 2,both-double-rate,1,logistic,,0.6978021978021978,0.7471264367816092
+Wine 1 vs 2,both-double-rate,1,logistic-clipped,,0.7472527472527473,0.7816091954022989
+Wine 1 vs 2,both-double-rate,1,course-lines,42,0.5928571428571429,0.5862068965517241
+Wine 1 vs 2,both-double-rate,1,course-lines-clipped,42,0.593956043956044,0.5862068965517241
+Wine 1 vs 2,both-double-rate,1,outlier-lines,42,0.7373626373626374,0.6206896551724138
+Wine 1 vs 2,both-double-rate,1,course-lines,43,0.6247252747252747,0.5517241379310345
+Wine 1 vs 2,both-double-rate,1,course-lines-clipped,43,0.6945054945054945,0.6781609195402298
+Wine 1 vs 2,both-double-rate,1,outlier-lines,43,0.5857142857142857,0.5977011494252874
+Wine 1 vs 2,both-double-rate,1,course-lines,44,0.6010989010989011,0.5747126436781609
+Wine 1 vs 2,both-double-rate,1,course-lines-clipped,44,0.6038461538461538,0.5747126436781609
+Wine 1 vs 2,both-double-rate,1,outlier-lines,44,0.6554945054945055,0.5977011494252874
+Wine 1 vs 2,clean,2,logistic,,1.0,0.9425287356321839
+Wine 1 vs 2,clean,2,logistic-clipped,,1.0,0.9540229885057471
+Wine 1 vs 2,clean,2,course-lines,42,0.7703296703296703,0.7126436781609196
+Wine 1 vs 2,clean,2,course-lines-clipped,42,0.7994505494505494,0.6896551724137931
+Wine 1 vs 2,clean,2,outlier-lines,42,0.7510989010989011,0.6666666666666666
+Wine 1 vs 2,clean,2,course-lines,43,0.9840659340659341,0.9080459770114943
+Wine 1 vs 2,clean,2,course-lines-clipped,43,0.9840659340659341,0.9080459770114943
+Wine 1 vs 2,clean,2,outlier-lines,43,0.7087912087912088,0.6551724137931034
+Wine 1 vs 2,clean,2,course-lines,44,0.871978021978022,0.8505747126436781
+Wine 1 vs 2,clean,2,course-lines-clipped,44,0.901098901098901,0.8505747126436781
+Wine 1 vs 2,clean,2,outlier-lines,44,0.8351648351648352,0.7241379310344828
+Wine 1 vs 2,context-only,2,logistic,,0.9873626373626373,0.8850574712643678
+Wine 1 vs 2,context-only,2,logistic-clipped,,0.9884615384615385,0.8735632183908046
+Wine 1 vs 2,context-only,2,course-lines,42,0.6527472527472528,0.6551724137931034
+Wine 1 vs 2,context-only,2,course-lines-clipped,42,0.6758241758241758,0.6091954022988506
+Wine 1 vs 2,context-only,2,outlier-lines,42,0.9175824175824175,0.8850574712643678
+Wine 1 vs 2,context-only,2,course-lines,43,0.9010989010989011,0.8390804597701149
+Wine 1 vs 2,context-only,2,course-lines-clipped,43,0.9324175824175824,0.8505747126436781
+Wine 1 vs 2,context-only,2,outlier-lines,43,0.7945054945054945,0.7241379310344828
+Wine 1 vs 2,context-only,2,course-lines,44,0.7659340659340659,0.7126436781609196
+Wine 1 vs 2,context-only,2,course-lines-clipped,44,0.7741758241758241,0.6666666666666666
+Wine 1 vs 2,context-only,2,outlier-lines,44,0.910989010989011,0.8390804597701149
+Wine 1 vs 2,query-only,2,logistic,,0.9192307692307693,0.8620689655172413
+Wine 1 vs 2,query-only,2,logistic-clipped,,0.9609890109890109,0.8735632183908046
+Wine 1 vs 2,query-only,2,course-lines,42,0.6351648351648351,0.632183908045977
+Wine 1 vs 2,query-only,2,course-lines-clipped,42,0.7043956043956043,0.6091954022988506
+Wine 1 vs 2,query-only,2,outlier-lines,42,0.6972527472527473,0.5517241379310345
+Wine 1 vs 2,query-only,2,course-lines,43,0.8670329670329671,0.7816091954022989
+Wine 1 vs 2,query-only,2,course-lines-clipped,43,0.9005494505494506,0.7931034482758621
+Wine 1 vs 2,query-only,2,outlier-lines,43,0.6307692307692307,0.632183908045977
+Wine 1 vs 2,query-only,2,course-lines,44,0.7230769230769231,0.7126436781609196
+Wine 1 vs 2,query-only,2,course-lines-clipped,44,0.8115384615384615,0.7471264367816092
+Wine 1 vs 2,query-only,2,outlier-lines,44,0.7725274725274726,0.6091954022988506
+Wine 1 vs 2,both,2,logistic,,0.9280219780219781,0.8160919540229885
+Wine 1 vs 2,both,2,logistic-clipped,,0.9631868131868132,0.8620689655172413
+Wine 1 vs 2,both,2,course-lines,42,0.5923076923076923,0.5402298850574713
+Wine 1 vs 2,both,2,course-lines-clipped,42,0.6307692307692309,0.5747126436781609
+Wine 1 vs 2,both,2,outlier-lines,42,0.8362637362637362,0.7701149425287356
+Wine 1 vs 2,both,2,course-lines,43,0.7362637362637362,0.6896551724137931
+Wine 1 vs 2,both,2,course-lines-clipped,43,0.8016483516483516,0.7471264367816092
+Wine 1 vs 2,both,2,outlier-lines,43,0.6543956043956044,0.5977011494252874
+Wine 1 vs 2,both,2,course-lines,44,0.6142857142857142,0.5862068965517241
+Wine 1 vs 2,both,2,course-lines-clipped,44,0.6989010989010989,0.6206896551724138
+Wine 1 vs 2,both,2,outlier-lines,44,0.7263736263736265,0.6551724137931034
+Wine 1 vs 2,both-double-rate,2,logistic,,0.7862637362637364,0.7241379310344828
+Wine 1 vs 2,both-double-rate,2,logistic-clipped,,0.843956043956044,0.7816091954022989
+Wine 1 vs 2,both-double-rate,2,course-lines,42,0.510989010989011,0.5057471264367817
+Wine 1 vs 2,both-double-rate,2,course-lines-clipped,42,0.5565934065934066,0.5517241379310345
+Wine 1 vs 2,both-double-rate,2,outlier-lines,42,0.7917582417582417,0.6896551724137931
+Wine 1 vs 2,both-double-rate,2,course-lines,43,0.6675824175824175,0.6551724137931034
+Wine 1 vs 2,both-double-rate,2,course-lines-clipped,43,0.7703296703296703,0.735632183908046
+Wine 1 vs 2,both-double-rate,2,outlier-lines,43,0.5873626373626373,0.5632183908045977
+Wine 1 vs 2,both-double-rate,2,course-lines,44,0.4909340659340659,0.5172413793103449
+Wine 1 vs 2,both-double-rate,2,course-lines-clipped,44,0.5675824175824176,0.5517241379310345
+Wine 1 vs 2,both-double-rate,2,outlier-lines,44,0.637912087912088,0.6436781609195402
+Wine 1 vs 2,clean,3,logistic,,0.9983516483516484,0.9655172413793104
+Wine 1 vs 2,clean,3,logistic-clipped,,0.9983516483516484,0.9655172413793104
+Wine 1 vs 2,clean,3,course-lines,42,0.7857142857142857,0.7011494252873564
+Wine 1 vs 2,clean,3,course-lines-clipped,42,0.8159340659340659,0.7126436781609196
+Wine 1 vs 2,clean,3,outlier-lines,42,0.8258241758241758,0.6896551724137931
+Wine 1 vs 2,clean,3,course-lines,43,0.9148351648351648,0.8160919540229885
+Wine 1 vs 2,clean,3,course-lines-clipped,43,0.9258241758241758,0.8390804597701149
+Wine 1 vs 2,clean,3,outlier-lines,43,0.7571428571428571,0.6896551724137931
+Wine 1 vs 2,clean,3,course-lines,44,0.8923076923076922,0.8160919540229885
+Wine 1 vs 2,clean,3,course-lines-clipped,44,0.9219780219780219,0.8160919540229885
+Wine 1 vs 2,clean,3,outlier-lines,44,0.904945054945055,0.8275862068965517
+Wine 1 vs 2,context-only,3,logistic,,0.9785714285714285,0.9195402298850575
+Wine 1 vs 2,context-only,3,logistic-clipped,,0.9961538461538462,0.9655172413793104
+Wine 1 vs 2,context-only,3,course-lines,42,0.5560439560439561,0.5287356321839081
+Wine 1 vs 2,context-only,3,course-lines-clipped,42,0.6423076923076924,0.6091954022988506
+Wine 1 vs 2,context-only,3,outlier-lines,42,0.8752747252747253,0.8275862068965517
+Wine 1 vs 2,context-only,3,course-lines,43,0.7549450549450549,0.6666666666666666
+Wine 1 vs 2,context-only,3,course-lines-clipped,43,0.8252747252747252,0.735632183908046
+Wine 1 vs 2,context-only,3,outlier-lines,43,0.7423076923076923,0.6436781609195402
+Wine 1 vs 2,context-only,3,course-lines,44,0.7412087912087912,0.6896551724137931
+Wine 1 vs 2,context-only,3,course-lines-clipped,44,0.7697802197802197,0.6896551724137931
+Wine 1 vs 2,context-only,3,outlier-lines,44,0.9038461538461539,0.8160919540229885
+Wine 1 vs 2,query-only,3,logistic,,0.9153846153846154,0.8045977011494253
+Wine 1 vs 2,query-only,3,logistic-clipped,,0.968131868131868,0.8735632183908046
+Wine 1 vs 2,query-only,3,course-lines,42,0.5587912087912088,0.5517241379310345
+Wine 1 vs 2,query-only,3,course-lines-clipped,42,0.6247252747252747,0.5517241379310345
+Wine 1 vs 2,query-only,3,outlier-lines,42,0.6785714285714286,0.4942528735632184
+Wine 1 vs 2,query-only,3,course-lines,43,0.7302197802197802,0.6781609195402298
+Wine 1 vs 2,query-only,3,course-lines-clipped,43,0.8203296703296703,0.7701149425287356
+Wine 1 vs 2,query-only,3,outlier-lines,43,0.5829670329670329,0.5632183908045977
+Wine 1 vs 2,query-only,3,course-lines,44,0.6505494505494506,0.6896551724137931
+Wine 1 vs 2,query-only,3,course-lines-clipped,44,0.7335164835164835,0.6896551724137931
+Wine 1 vs 2,query-only,3,outlier-lines,44,0.7631868131868133,0.6666666666666666
+Wine 1 vs 2,both,3,logistic,,0.8368131868131868,0.7471264367816092
+Wine 1 vs 2,both,3,logistic-clipped,,0.9428571428571428,0.8620689655172413
+Wine 1 vs 2,both,3,course-lines,42,0.48021978021978023,0.4482758620689655
+Wine 1 vs 2,both,3,course-lines-clipped,42,0.5214285714285715,0.5172413793103449
+Wine 1 vs 2,both,3,outlier-lines,42,0.7846153846153846,0.735632183908046
+Wine 1 vs 2,both,3,course-lines,43,0.6285714285714286,0.5862068965517241
+Wine 1 vs 2,both,3,course-lines-clipped,43,0.7241758241758242,0.6781609195402298
+Wine 1 vs 2,both,3,outlier-lines,43,0.4950549450549451,0.5172413793103449
+Wine 1 vs 2,both,3,course-lines,44,0.5785714285714285,0.5747126436781609
+Wine 1 vs 2,both,3,course-lines-clipped,44,0.6126373626373627,0.5632183908045977
+Wine 1 vs 2,both,3,outlier-lines,44,0.7434065934065934,0.6666666666666666
+Wine 1 vs 2,both-double-rate,3,logistic,,0.7346153846153846,0.6436781609195402
+Wine 1 vs 2,both-double-rate,3,logistic-clipped,,0.8082417582417583,0.7126436781609196
+Wine 1 vs 2,both-double-rate,3,course-lines,42,0.47307692307692306,0.42528735632183906
+Wine 1 vs 2,both-double-rate,3,course-lines-clipped,42,0.37967032967032965,0.41379310344827586
+Wine 1 vs 2,both-double-rate,3,outlier-lines,42,0.7280219780219781,0.5977011494252874
+Wine 1 vs 2,both-double-rate,3,course-lines,43,0.5098901098901099,0.5747126436781609
+Wine 1 vs 2,both-double-rate,3,course-lines-clipped,43,0.5076923076923077,0.5402298850574713
+Wine 1 vs 2,both-double-rate,3,outlier-lines,43,0.4208791208791209,0.4827586206896552
+Wine 1 vs 2,both-double-rate,3,course-lines,44,0.4967032967032967,0.5172413793103449
+Wine 1 vs 2,both-double-rate,3,course-lines-clipped,44,0.44670329670329667,0.42528735632183906
+Wine 1 vs 2,both-double-rate,3,outlier-lines,44,0.6104395604395605,0.5862068965517241
+Wine 1 vs 2,clean,4,logistic,,0.9983516483516484,0.9540229885057471
+Wine 1 vs 2,clean,4,logistic-clipped,,0.9978021978021978,0.9655172413793104
+Wine 1 vs 2,clean,4,course-lines,42,0.8598901098901098,0.7931034482758621
+Wine 1 vs 2,clean,4,course-lines-clipped,42,0.8829670329670329,0.8160919540229885
+Wine 1 vs 2,clean,4,outlier-lines,42,0.8923076923076924,0.7931034482758621
+Wine 1 vs 2,clean,4,course-lines,43,0.9752747252747253,0.896551724137931
+Wine 1 vs 2,clean,4,course-lines-clipped,43,0.9637362637362638,0.8735632183908046
+Wine 1 vs 2,clean,4,outlier-lines,43,0.824175824175824,0.7701149425287356
+Wine 1 vs 2,clean,4,course-lines,44,0.915934065934066,0.8160919540229885
+Wine 1 vs 2,clean,4,course-lines-clipped,44,0.9230769230769231,0.8275862068965517
+Wine 1 vs 2,clean,4,outlier-lines,44,0.8467032967032966,0.7586206896551724
+Wine 1 vs 2,context-only,4,logistic,,0.9923076923076923,0.9425287356321839
+Wine 1 vs 2,context-only,4,logistic-clipped,,1.0,0.9770114942528736
+Wine 1 vs 2,context-only,4,course-lines,42,0.8137362637362637,0.7471264367816092
+Wine 1 vs 2,context-only,4,course-lines-clipped,42,0.8598901098901098,0.7586206896551724
+Wine 1 vs 2,context-only,4,outlier-lines,42,0.9917582417582418,0.8850574712643678
+Wine 1 vs 2,context-only,4,course-lines,43,0.8813186813186813,0.8275862068965517
+Wine 1 vs 2,context-only,4,course-lines-clipped,43,0.9203296703296703,0.8160919540229885
+Wine 1 vs 2,context-only,4,outlier-lines,43,0.956043956043956,0.8505747126436781
+Wine 1 vs 2,context-only,4,course-lines,44,0.9280219780219781,0.8390804597701149
+Wine 1 vs 2,context-only,4,course-lines-clipped,44,0.9351648351648352,0.8275862068965517
+Wine 1 vs 2,context-only,4,outlier-lines,44,0.978021978021978,0.8735632183908046
+Wine 1 vs 2,query-only,4,logistic,,0.906043956043956,0.8505747126436781
+Wine 1 vs 2,query-only,4,logistic-clipped,,0.9818681318681319,0.9195402298850575
+Wine 1 vs 2,query-only,4,course-lines,42,0.6247252747252747,0.5977011494252874
+Wine 1 vs 2,query-only,4,course-lines-clipped,42,0.7527472527472527,0.6666666666666666
+Wine 1 vs 2,query-only,4,outlier-lines,42,0.7241758241758242,0.6091954022988506
+Wine 1 vs 2,query-only,4,course-lines,43,0.8472527472527472,0.7126436781609196
+Wine 1 vs 2,query-only,4,course-lines-clipped,43,0.9010989010989011,0.7931034482758621
+Wine 1 vs 2,query-only,4,outlier-lines,43,0.6879120879120879,0.632183908045977
+Wine 1 vs 2,query-only,4,course-lines,44,0.6153846153846153,0.5977011494252874
+Wine 1 vs 2,query-only,4,course-lines-clipped,44,0.7983516483516484,0.6896551724137931
+Wine 1 vs 2,query-only,4,outlier-lines,44,0.7543956043956044,0.6436781609195402
+Wine 1 vs 2,both,4,logistic,,0.8994505494505494,0.8505747126436781
+Wine 1 vs 2,both,4,logistic-clipped,,0.9730769230769232,0.9080459770114943
+Wine 1 vs 2,both,4,course-lines,42,0.5499999999999999,0.5747126436781609
+Wine 1 vs 2,both,4,course-lines-clipped,42,0.6884615384615385,0.632183908045977
+Wine 1 vs 2,both,4,outlier-lines,42,0.9208791208791209,0.8390804597701149
+Wine 1 vs 2,both,4,course-lines,43,0.778021978021978,0.735632183908046
+Wine 1 vs 2,both,4,course-lines-clipped,43,0.8456043956043955,0.735632183908046
+Wine 1 vs 2,both,4,outlier-lines,43,0.7967032967032968,0.6896551724137931
+Wine 1 vs 2,both,4,course-lines,44,0.660989010989011,0.6551724137931034
+Wine 1 vs 2,both,4,course-lines-clipped,44,0.7879120879120879,0.7241379310344828
+Wine 1 vs 2,both,4,outlier-lines,44,0.7967032967032968,0.7701149425287356
+Wine 1 vs 2,both-double-rate,4,logistic,,0.756043956043956,0.7471264367816092
+Wine 1 vs 2,both-double-rate,4,logistic-clipped,,0.8758241758241758,0.8275862068965517
+Wine 1 vs 2,both-double-rate,4,course-lines,42,0.49945054945054945,0.4827586206896552
+Wine 1 vs 2,both-double-rate,4,course-lines-clipped,42,0.5785714285714285,0.5517241379310345
+Wine 1 vs 2,both-double-rate,4,outlier-lines,42,0.7967032967032966,0.6551724137931034
+Wine 1 vs 2,both-double-rate,4,course-lines,43,0.5362637362637362,0.5287356321839081
+Wine 1 vs 2,both-double-rate,4,course-lines-clipped,43,0.5967032967032967,0.5862068965517241
+Wine 1 vs 2,both-double-rate,4,outlier-lines,43,0.5879120879120879,0.5747126436781609
+Wine 1 vs 2,both-double-rate,4,course-lines,44,0.4791208791208791,0.4942528735632184
+Wine 1 vs 2,both-double-rate,4,course-lines-clipped,44,0.595054945054945,0.5632183908045977
+Wine 1 vs 2,both-double-rate,4,outlier-lines,44,0.6489010989010988,0.5632183908045977
+Wine 1 vs 2,clean,5,logistic,,0.9983516483516484,0.9885057471264368
+Wine 1 vs 2,clean,5,logistic-clipped,,0.9983516483516484,0.9770114942528736
+Wine 1 vs 2,clean,5,course-lines,42,0.7928571428571428,0.6896551724137931
+Wine 1 vs 2,clean,5,course-lines-clipped,42,0.8032967032967033,0.735632183908046
+Wine 1 vs 2,clean,5,outlier-lines,42,0.8131868131868132,0.7471264367816092
+Wine 1 vs 2,clean,5,course-lines,43,0.9615384615384616,0.896551724137931
+Wine 1 vs 2,clean,5,course-lines-clipped,43,0.9560439560439561,0.8735632183908046
+Wine 1 vs 2,clean,5,outlier-lines,43,0.6851648351648352,0.6206896551724138
+Wine 1 vs 2,clean,5,course-lines,44,0.8895604395604396,0.7816091954022989
+Wine 1 vs 2,clean,5,course-lines-clipped,44,0.8961538461538461,0.7816091954022989
+Wine 1 vs 2,clean,5,outlier-lines,44,0.9126373626373627,0.7701149425287356
+Wine 1 vs 2,context-only,5,logistic,,0.9989010989010989,0.9885057471264368
+Wine 1 vs 2,context-only,5,logistic-clipped,,0.9978021978021978,0.9885057471264368
+Wine 1 vs 2,context-only,5,course-lines,42,0.7961538461538462,0.6091954022988506
+Wine 1 vs 2,context-only,5,course-lines-clipped,42,0.7840659340659342,0.6781609195402298
+Wine 1 vs 2,context-only,5,outlier-lines,42,0.9862637362637363,0.9425287356321839
+Wine 1 vs 2,context-only,5,course-lines,43,0.8428571428571429,0.7586206896551724
+Wine 1 vs 2,context-only,5,course-lines-clipped,43,0.895054945054945,0.7471264367816092
+Wine 1 vs 2,context-only,5,outlier-lines,43,0.8087912087912088,0.6896551724137931
+Wine 1 vs 2,context-only,5,course-lines,44,0.8505494505494505,0.7471264367816092
+Wine 1 vs 2,context-only,5,course-lines-clipped,44,0.8664835164835165,0.7816091954022989
+Wine 1 vs 2,context-only,5,outlier-lines,44,0.9005494505494506,0.735632183908046
+Wine 1 vs 2,query-only,5,logistic,,0.9494505494505494,0.8850574712643678
+Wine 1 vs 2,query-only,5,logistic-clipped,,0.9824175824175824,0.9425287356321839
+Wine 1 vs 2,query-only,5,course-lines,42,0.6802197802197801,0.5517241379310345
+Wine 1 vs 2,query-only,5,course-lines-clipped,42,0.7395604395604396,0.6436781609195402
+Wine 1 vs 2,query-only,5,outlier-lines,42,0.7214285714285714,0.5862068965517241
+Wine 1 vs 2,query-only,5,course-lines,43,0.8956043956043956,0.7816091954022989
+Wine 1 vs 2,query-only,5,course-lines-clipped,43,0.9357142857142857,0.8390804597701149
+Wine 1 vs 2,query-only,5,outlier-lines,43,0.593956043956044,0.632183908045977
+Wine 1 vs 2,query-only,5,course-lines,44,0.7692307692307693,0.7126436781609196
+Wine 1 vs 2,query-only,5,course-lines-clipped,44,0.8626373626373626,0.7471264367816092
+Wine 1 vs 2,query-only,5,outlier-lines,44,0.6945054945054946,0.5977011494252874
+Wine 1 vs 2,both,5,logistic,,0.9478021978021978,0.9540229885057471
+Wine 1 vs 2,both,5,logistic-clipped,,0.9752747252747253,0.9425287356321839
+Wine 1 vs 2,both,5,course-lines,42,0.7087912087912087,0.5862068965517241
+Wine 1 vs 2,both,5,course-lines-clipped,42,0.7225274725274724,0.632183908045977
+Wine 1 vs 2,both,5,outlier-lines,42,0.8472527472527472,0.6781609195402298
+Wine 1 vs 2,both,5,course-lines,43,0.8076923076923077,0.6896551724137931
+Wine 1 vs 2,both,5,course-lines-clipped,43,0.8730769230769231,0.735632183908046
+Wine 1 vs 2,both,5,outlier-lines,43,0.6510989010989011,0.632183908045977
+Wine 1 vs 2,both,5,course-lines,44,0.7686813186813187,0.6781609195402298
+Wine 1 vs 2,both,5,course-lines-clipped,44,0.8384615384615385,0.7011494252873564
+Wine 1 vs 2,both,5,outlier-lines,44,0.7296703296703296,0.6781609195402298
+Wine 1 vs 2,both-double-rate,5,logistic,,0.9027472527472528,0.8390804597701149
+Wine 1 vs 2,both-double-rate,5,logistic-clipped,,0.9357142857142857,0.8275862068965517
+Wine 1 vs 2,both-double-rate,5,course-lines,42,0.6604395604395604,0.5517241379310345
+Wine 1 vs 2,both-double-rate,5,course-lines-clipped,42,0.6351648351648351,0.5517241379310345
+Wine 1 vs 2,both-double-rate,5,outlier-lines,42,0.775824175824176,0.6781609195402298
+Wine 1 vs 2,both-double-rate,5,course-lines,43,0.7318681318681318,0.632183908045977
+Wine 1 vs 2,both-double-rate,5,course-lines-clipped,43,0.7675824175824176,0.6666666666666666
+Wine 1 vs 2,both-double-rate,5,outlier-lines,43,0.5736263736263736,0.5862068965517241
+Wine 1 vs 2,both-double-rate,5,course-lines,44,0.6901098901098901,0.5977011494252874
+Wine 1 vs 2,both-double-rate,5,course-lines-clipped,44,0.7032967032967032,0.6091954022988506
+Wine 1 vs 2,both-double-rate,5,outlier-lines,44,0.6675824175824175,0.6666666666666666
+Wine 1 vs 2,clean,6,logistic,,0.9972527472527473,0.9770114942528736
+Wine 1 vs 2,clean,6,logistic-clipped,,0.9972527472527473,0.9770114942528736
+Wine 1 vs 2,clean,6,course-lines,42,0.7923076923076923,0.7701149425287356
+Wine 1 vs 2,clean,6,course-lines-clipped,42,0.8082417582417583,0.7701149425287356
+Wine 1 vs 2,clean,6,outlier-lines,42,0.8516483516483516,0.7816091954022989
+Wine 1 vs 2,clean,6,course-lines,43,0.9912087912087912,0.9425287356321839
+Wine 1 vs 2,clean,6,course-lines-clipped,43,0.9906593406593407,0.9425287356321839
+Wine 1 vs 2,clean,6,outlier-lines,43,0.8313186813186814,0.8390804597701149
+Wine 1 vs 2,clean,6,course-lines,44,0.8686813186813187,0.8045977011494253
+Wine 1 vs 2,clean,6,course-lines-clipped,44,0.8648351648351649,0.8275862068965517
+Wine 1 vs 2,clean,6,outlier-lines,44,0.865934065934066,0.7586206896551724
+Wine 1 vs 2,context-only,6,logistic,,0.9945054945054945,0.9540229885057471
+Wine 1 vs 2,context-only,6,logistic-clipped,,0.9917582417582418,0.9655172413793104
+Wine 1 vs 2,context-only,6,course-lines,42,0.845054945054945,0.735632183908046
+Wine 1 vs 2,context-only,6,course-lines-clipped,42,0.8148351648351647,0.7471264367816092
+Wine 1 vs 2,context-only,6,outlier-lines,42,0.9725274725274725,0.8850574712643678
+Wine 1 vs 2,context-only,6,course-lines,43,0.9576923076923076,0.8735632183908046
+Wine 1 vs 2,context-only,6,course-lines-clipped,43,0.9752747252747254,0.9080459770114943
+Wine 1 vs 2,context-only,6,outlier-lines,43,0.9021978021978022,0.8620689655172413
+Wine 1 vs 2,context-only,6,course-lines,44,0.8989010989010989,0.8045977011494253
+Wine 1 vs 2,context-only,6,course-lines-clipped,44,0.8785714285714286,0.8045977011494253
+Wine 1 vs 2,context-only,6,outlier-lines,44,0.7549450549450549,0.6781609195402298
+Wine 1 vs 2,query-only,6,logistic,,0.8346153846153846,0.7586206896551724
+Wine 1 vs 2,query-only,6,logistic-clipped,,0.9335164835164835,0.8735632183908046
+Wine 1 vs 2,query-only,6,course-lines,42,0.6126373626373626,0.632183908045977
+Wine 1 vs 2,query-only,6,course-lines-clipped,42,0.656043956043956,0.6436781609195402
+Wine 1 vs 2,query-only,6,outlier-lines,42,0.7554945054945056,0.6896551724137931
+Wine 1 vs 2,query-only,6,course-lines,43,0.832967032967033,0.7816091954022989
+Wine 1 vs 2,query-only,6,course-lines-clipped,43,0.8802197802197802,0.8160919540229885
+Wine 1 vs 2,query-only,6,outlier-lines,43,0.743956043956044,0.7241379310344828
+Wine 1 vs 2,query-only,6,course-lines,44,0.6538461538461539,0.632183908045977
+Wine 1 vs 2,query-only,6,course-lines-clipped,44,0.7032967032967032,0.6896551724137931
+Wine 1 vs 2,query-only,6,outlier-lines,44,0.7192307692307692,0.6436781609195402
+Wine 1 vs 2,both,6,logistic,,0.839010989010989,0.735632183908046
+Wine 1 vs 2,both,6,logistic-clipped,,0.9153846153846154,0.8620689655172413
+Wine 1 vs 2,both,6,course-lines,42,0.621978021978022,0.6436781609195402
+Wine 1 vs 2,both,6,course-lines-clipped,42,0.6802197802197801,0.6666666666666666
+Wine 1 vs 2,both,6,outlier-lines,42,0.7906593406593406,0.6896551724137931
+Wine 1 vs 2,both,6,course-lines,43,0.7615384615384615,0.7241379310344828
+Wine 1 vs 2,both,6,course-lines-clipped,43,0.839010989010989,0.7701149425287356
+Wine 1 vs 2,both,6,outlier-lines,43,0.7642857142857142,0.735632183908046
+Wine 1 vs 2,both,6,course-lines,44,0.6417582417582417,0.6896551724137931
+Wine 1 vs 2,both,6,course-lines-clipped,44,0.6901098901098901,0.6666666666666666
+Wine 1 vs 2,both,6,outlier-lines,44,0.6598901098901099,0.5977011494252874
+Wine 1 vs 2,both-double-rate,6,logistic,,0.7434065934065933,0.735632183908046
+Wine 1 vs 2,both-double-rate,6,logistic-clipped,,0.8126373626373626,0.7471264367816092
+Wine 1 vs 2,both-double-rate,6,course-lines,42,0.506043956043956,0.5172413793103449
+Wine 1 vs 2,both-double-rate,6,course-lines-clipped,42,0.5906593406593407,0.5747126436781609
+Wine 1 vs 2,both-double-rate,6,outlier-lines,42,0.8038461538461539,0.7471264367816092
+Wine 1 vs 2,both-double-rate,6,course-lines,43,0.6494505494505495,0.6091954022988506
+Wine 1 vs 2,both-double-rate,6,course-lines-clipped,43,0.7181318681318681,0.6206896551724138
+Wine 1 vs 2,both-double-rate,6,outlier-lines,43,0.6807692307692308,0.6666666666666666
+Wine 1 vs 2,both-double-rate,6,course-lines,44,0.523076923076923,0.5172413793103449
+Wine 1 vs 2,both-double-rate,6,course-lines-clipped,44,0.5708791208791208,0.5402298850574713
+Wine 1 vs 2,both-double-rate,6,outlier-lines,44,0.7269230769230769,0.5862068965517241
+Wine 1 vs 2,clean,7,logistic,,0.9994505494505495,0.9885057471264368
+Wine 1 vs 2,clean,7,logistic-clipped,,0.9994505494505495,0.9885057471264368
+Wine 1 vs 2,clean,7,course-lines,42,0.7401098901098901,0.7126436781609196
+Wine 1 vs 2,clean,7,course-lines-clipped,42,0.7807692307692308,0.7126436781609196
+Wine 1 vs 2,clean,7,outlier-lines,42,0.8318681318681319,0.735632183908046
+Wine 1 vs 2,clean,7,course-lines,43,0.9291208791208792,0.8275862068965517
+Wine 1 vs 2,clean,7,course-lines-clipped,43,0.9368131868131868,0.8620689655172413
+Wine 1 vs 2,clean,7,outlier-lines,43,0.6851648351648352,0.6666666666666666
+Wine 1 vs 2,clean,7,course-lines,44,0.8884615384615385,0.7931034482758621
+Wine 1 vs 2,clean,7,course-lines-clipped,44,0.9065934065934067,0.8390804597701149
+Wine 1 vs 2,clean,7,outlier-lines,44,0.7593406593406594,0.735632183908046
+Wine 1 vs 2,context-only,7,logistic,,1.0,0.9770114942528736
+Wine 1 vs 2,context-only,7,logistic-clipped,,1.0,0.9770114942528736
+Wine 1 vs 2,context-only,7,course-lines,42,0.6285714285714286,0.6091954022988506
+Wine 1 vs 2,context-only,7,course-lines-clipped,42,0.7027472527472527,0.6436781609195402
+Wine 1 vs 2,context-only,7,outlier-lines,42,0.9456043956043956,0.8735632183908046
+Wine 1 vs 2,context-only,7,course-lines,43,0.8219780219780219,0.7011494252873564
+Wine 1 vs 2,context-only,7,course-lines-clipped,43,0.8873626373626374,0.8045977011494253
+Wine 1 vs 2,context-only,7,outlier-lines,43,0.8335164835164836,0.7586206896551724
+Wine 1 vs 2,context-only,7,course-lines,44,0.6307692307692307,0.632183908045977
+Wine 1 vs 2,context-only,7,course-lines-clipped,44,0.8241758241758242,0.735632183908046
+Wine 1 vs 2,context-only,7,outlier-lines,44,0.9774725274725274,0.8620689655172413
+Wine 1 vs 2,query-only,7,logistic,,0.967032967032967,0.9080459770114943
+Wine 1 vs 2,query-only,7,logistic-clipped,,0.9928571428571429,0.9655172413793104
+Wine 1 vs 2,query-only,7,course-lines,42,0.6,0.5402298850574713
+Wine 1 vs 2,query-only,7,course-lines-clipped,42,0.6395604395604396,0.5862068965517241
+Wine 1 vs 2,query-only,7,outlier-lines,42,0.7214285714285714,0.6436781609195402
+Wine 1 vs 2,query-only,7,course-lines,43,0.7774725274725275,0.7126436781609196
+Wine 1 vs 2,query-only,7,course-lines-clipped,43,0.8736263736263735,0.8045977011494253
+Wine 1 vs 2,query-only,7,outlier-lines,43,0.5791208791208791,0.5517241379310345
+Wine 1 vs 2,query-only,7,course-lines,44,0.671978021978022,0.6436781609195402
+Wine 1 vs 2,query-only,7,course-lines-clipped,44,0.7906593406593406,0.7126436781609196
+Wine 1 vs 2,query-only,7,outlier-lines,44,0.7736263736263735,0.6896551724137931
+Wine 1 vs 2,both,7,logistic,,0.9175824175824177,0.8620689655172413
+Wine 1 vs 2,both,7,logistic-clipped,,0.9934065934065934,0.9310344827586207
+Wine 1 vs 2,both,7,course-lines,42,0.49670329670329666,0.4827586206896552
+Wine 1 vs 2,both,7,course-lines-clipped,42,0.5780219780219781,0.5287356321839081
+Wine 1 vs 2,both,7,outlier-lines,42,0.8417582417582418,0.7701149425287356
+Wine 1 vs 2,both,7,course-lines,43,0.7258241758241758,0.7241379310344828
+Wine 1 vs 2,both,7,course-lines-clipped,43,0.7961538461538461,0.7816091954022989
+Wine 1 vs 2,both,7,outlier-lines,43,0.7192307692307692,0.7011494252873564
+Wine 1 vs 2,both,7,course-lines,44,0.5203296703296703,0.5517241379310345
+Wine 1 vs 2,both,7,course-lines-clipped,44,0.6791208791208792,0.6206896551724138
+Wine 1 vs 2,both,7,outlier-lines,44,0.8164835164835166,0.735632183908046
+Wine 1 vs 2,both-double-rate,7,logistic,,0.8417582417582418,0.7931034482758621
+Wine 1 vs 2,both-double-rate,7,logistic-clipped,,0.9445054945054945,0.8735632183908046
+Wine 1 vs 2,both-double-rate,7,course-lines,42,0.5,0.47126436781609193
+Wine 1 vs 2,both-double-rate,7,course-lines-clipped,42,0.554945054945055,0.4827586206896552
+Wine 1 vs 2,both-double-rate,7,outlier-lines,42,0.8565934065934065,0.6781609195402298
+Wine 1 vs 2,both-double-rate,7,course-lines,43,0.5010989010989011,0.47126436781609193
+Wine 1 vs 2,both-double-rate,7,course-lines-clipped,43,0.6417582417582417,0.5747126436781609
+Wine 1 vs 2,both-double-rate,7,outlier-lines,43,0.6214285714285714,0.5632183908045977
+Wine 1 vs 2,both-double-rate,7,course-lines,44,0.506043956043956,0.5057471264367817
+Wine 1 vs 2,both-double-rate,7,course-lines-clipped,44,0.6230769230769231,0.5402298850574713
+Wine 1 vs 2,both-double-rate,7,outlier-lines,44,0.6472527472527473,0.5977011494252874
+Wine 1 vs 2,clean,8,logistic,,0.9989010989010989,0.9885057471264368
+Wine 1 vs 2,clean,8,logistic-clipped,,0.9989010989010989,0.9885057471264368
+Wine 1 vs 2,clean,8,course-lines,42,0.737912087912088,0.7011494252873564
+Wine 1 vs 2,clean,8,course-lines-clipped,42,0.8093406593406594,0.7126436781609196
+Wine 1 vs 2,clean,8,outlier-lines,42,0.8857142857142857,0.7931034482758621
+Wine 1 vs 2,clean,8,course-lines,43,0.9038461538461539,0.8160919540229885
+Wine 1 vs 2,clean,8,course-lines-clipped,43,0.9225274725274726,0.8390804597701149
+Wine 1 vs 2,clean,8,outlier-lines,43,0.7818681318681319,0.7011494252873564
+Wine 1 vs 2,clean,8,course-lines,44,0.9153846153846155,0.8160919540229885
+Wine 1 vs 2,clean,8,course-lines-clipped,44,0.9126373626373627,0.8160919540229885
+Wine 1 vs 2,clean,8,outlier-lines,44,0.9203296703296703,0.8620689655172413
+Wine 1 vs 2,context-only,8,logistic,,0.9989010989010989,0.9770114942528736
+Wine 1 vs 2,context-only,8,logistic-clipped,,0.9994505494505495,0.9770114942528736
+Wine 1 vs 2,context-only,8,course-lines,42,0.7472527472527473,0.6206896551724138
+Wine 1 vs 2,context-only,8,course-lines-clipped,42,0.7862637362637362,0.6896551724137931
+Wine 1 vs 2,context-only,8,outlier-lines,42,0.8736263736263736,0.8160919540229885
+Wine 1 vs 2,context-only,8,course-lines,43,0.9423076923076923,0.8620689655172413
+Wine 1 vs 2,context-only,8,course-lines-clipped,43,0.9532967032967032,0.8850574712643678
+Wine 1 vs 2,context-only,8,outlier-lines,43,0.7708791208791209,0.7011494252873564
+Wine 1 vs 2,context-only,8,course-lines,44,0.9467032967032967,0.8505747126436781
+Wine 1 vs 2,context-only,8,course-lines-clipped,44,0.921978021978022,0.8275862068965517
+Wine 1 vs 2,context-only,8,outlier-lines,44,0.9587912087912088,0.8390804597701149
+Wine 1 vs 2,query-only,8,logistic,,0.9082417582417581,0.8735632183908046
+Wine 1 vs 2,query-only,8,logistic-clipped,,0.9532967032967032,0.9195402298850575
+Wine 1 vs 2,query-only,8,course-lines,42,0.6989010989010989,0.632183908045977
+Wine 1 vs 2,query-only,8,course-lines-clipped,42,0.7769230769230768,0.6436781609195402
+Wine 1 vs 2,query-only,8,outlier-lines,42,0.8340659340659341,0.6781609195402298
+Wine 1 vs 2,query-only,8,course-lines,43,0.8230769230769232,0.735632183908046
+Wine 1 vs 2,query-only,8,course-lines-clipped,43,0.9032967032967033,0.7931034482758621
+Wine 1 vs 2,query-only,8,outlier-lines,43,0.721978021978022,0.6551724137931034
+Wine 1 vs 2,query-only,8,course-lines,44,0.7945054945054945,0.6896551724137931
+Wine 1 vs 2,query-only,8,course-lines-clipped,44,0.8384615384615385,0.735632183908046
+Wine 1 vs 2,query-only,8,outlier-lines,44,0.7648351648351648,0.6896551724137931
+Wine 1 vs 2,both,8,logistic,,0.9280219780219781,0.8850574712643678
+Wine 1 vs 2,both,8,logistic-clipped,,0.9664835164835165,0.9425287356321839
+Wine 1 vs 2,both,8,course-lines,42,0.6461538461538462,0.5747126436781609
+Wine 1 vs 2,both,8,course-lines-clipped,42,0.7521978021978022,0.6091954022988506
+Wine 1 vs 2,both,8,outlier-lines,42,0.8664835164835165,0.8160919540229885
+Wine 1 vs 2,both,8,course-lines,43,0.8950549450549451,0.8160919540229885
+Wine 1 vs 2,both,8,course-lines-clipped,43,0.9500000000000001,0.8735632183908046
+Wine 1 vs 2,both,8,outlier-lines,43,0.721978021978022,0.6436781609195402
+Wine 1 vs 2,both,8,course-lines,44,0.7247252747252747,0.6551724137931034
+Wine 1 vs 2,both,8,course-lines-clipped,44,0.8186813186813187,0.735632183908046
+Wine 1 vs 2,both,8,outlier-lines,44,0.8807692307692307,0.7816091954022989
+Wine 1 vs 2,both-double-rate,8,logistic,,0.8609890109890109,0.8160919540229885
+Wine 1 vs 2,both-double-rate,8,logistic-clipped,,0.9137362637362639,0.8275862068965517
+Wine 1 vs 2,both-double-rate,8,course-lines,42,0.5318681318681319,0.45977011494252873
+Wine 1 vs 2,both-double-rate,8,course-lines-clipped,42,0.5576923076923077,0.5172413793103449
+Wine 1 vs 2,both-double-rate,8,outlier-lines,42,0.9131868131868132,0.7471264367816092
+Wine 1 vs 2,both-double-rate,8,course-lines,43,0.651098901098901,0.5977011494252874
+Wine 1 vs 2,both-double-rate,8,course-lines-clipped,43,0.7730769230769231,0.6896551724137931
+Wine 1 vs 2,both-double-rate,8,outlier-lines,43,0.5417582417582417,0.4942528735632184
+Wine 1 vs 2,both-double-rate,8,course-lines,44,0.5615384615384615,0.5402298850574713
+Wine 1 vs 2,both-double-rate,8,course-lines-clipped,44,0.6324175824175824,0.5632183908045977
+Wine 1 vs 2,both-double-rate,8,outlier-lines,44,0.7104395604395605,0.735632183908046
+Wine 1 vs 2,clean,9,logistic,,1.0,0.9885057471264368
+Wine 1 vs 2,clean,9,logistic-clipped,,1.0,0.9885057471264368
+Wine 1 vs 2,clean,9,course-lines,42,0.728021978021978,0.6781609195402298
+Wine 1 vs 2,clean,9,course-lines-clipped,42,0.7467032967032967,0.6896551724137931
+Wine 1 vs 2,clean,9,outlier-lines,42,0.7412087912087912,0.6436781609195402
+Wine 1 vs 2,clean,9,course-lines,43,0.9763736263736263,0.9195402298850575
+Wine 1 vs 2,clean,9,course-lines-clipped,43,0.978021978021978,0.9195402298850575
+Wine 1 vs 2,clean,9,outlier-lines,43,0.743956043956044,0.6896551724137931
+Wine 1 vs 2,clean,9,course-lines,44,0.8571428571428572,0.7931034482758621
+Wine 1 vs 2,clean,9,course-lines-clipped,44,0.8725274725274725,0.7816091954022989
+Wine 1 vs 2,clean,9,outlier-lines,44,0.8862637362637362,0.8160919540229885
+Wine 1 vs 2,context-only,9,logistic,,0.9813186813186813,0.9080459770114943
+Wine 1 vs 2,context-only,9,logistic-clipped,,0.9983516483516484,0.9655172413793104
+Wine 1 vs 2,context-only,9,course-lines,42,0.4950549450549451,0.5057471264367817
+Wine 1 vs 2,context-only,9,course-lines-clipped,42,0.6252747252747253,0.6091954022988506
+Wine 1 vs 2,context-only,9,outlier-lines,42,0.9379120879120879,0.8620689655172413
+Wine 1 vs 2,context-only,9,course-lines,43,0.8065934065934066,0.7701149425287356
+Wine 1 vs 2,context-only,9,course-lines-clipped,43,0.8357142857142856,0.7471264367816092
+Wine 1 vs 2,context-only,9,outlier-lines,43,0.8126373626373626,0.5977011494252874
+Wine 1 vs 2,context-only,9,course-lines,44,0.7554945054945055,0.6896551724137931
+Wine 1 vs 2,context-only,9,course-lines-clipped,44,0.7950549450549451,0.7586206896551724
+Wine 1 vs 2,context-only,9,outlier-lines,44,0.9109890109890111,0.7241379310344828
+Wine 1 vs 2,query-only,9,logistic,,0.9450549450549451,0.8850574712643678
+Wine 1 vs 2,query-only,9,logistic-clipped,,0.9824175824175825,0.9425287356321839
+Wine 1 vs 2,query-only,9,course-lines,42,0.48406593406593407,0.4367816091954023
+Wine 1 vs 2,query-only,9,course-lines-clipped,42,0.5318681318681319,0.47126436781609193
+Wine 1 vs 2,query-only,9,outlier-lines,42,0.5175824175824175,0.40229885057471265
+Wine 1 vs 2,query-only,9,course-lines,43,0.7835164835164835,0.7816091954022989
+Wine 1 vs 2,query-only,9,course-lines-clipped,43,0.8478021978021978,0.7816091954022989
+Wine 1 vs 2,query-only,9,outlier-lines,43,0.5252747252747252,0.5287356321839081
+Wine 1 vs 2,query-only,9,course-lines,44,0.5576923076923077,0.5632183908045977
+Wine 1 vs 2,query-only,9,course-lines-clipped,44,0.6642857142857143,0.6436781609195402
+Wine 1 vs 2,query-only,9,outlier-lines,44,0.739010989010989,0.6781609195402298
+Wine 1 vs 2,both,9,logistic,,0.8318681318681318,0.7701149425287356
+Wine 1 vs 2,both,9,logistic-clipped,,0.9423076923076923,0.8505747126436781
+Wine 1 vs 2,both,9,course-lines,42,0.40604395604395604,0.41379310344827586
+Wine 1 vs 2,both,9,course-lines-clipped,42,0.46703296703296704,0.4367816091954023
+Wine 1 vs 2,both,9,outlier-lines,42,0.7269230769230769,0.6781609195402298
+Wine 1 vs 2,both,9,course-lines,43,0.576923076923077,0.5517241379310345
+Wine 1 vs 2,both,9,course-lines-clipped,43,0.6752747252747253,0.6206896551724138
+Wine 1 vs 2,both,9,outlier-lines,43,0.5571428571428572,0.5402298850574713
+Wine 1 vs 2,both,9,course-lines,44,0.4791208791208791,0.4942528735632184
+Wine 1 vs 2,both,9,course-lines-clipped,44,0.543956043956044,0.5172413793103449
+Wine 1 vs 2,both,9,outlier-lines,44,0.7247252747252748,0.6896551724137931
+Wine 1 vs 2,both-double-rate,9,logistic,,0.7005494505494505,0.6206896551724138
+Wine 1 vs 2,both-double-rate,9,logistic-clipped,,0.8010989010989011,0.735632183908046
+Wine 1 vs 2,both-double-rate,9,course-lines,42,0.47527472527472525,0.4827586206896552
+Wine 1 vs 2,both-double-rate,9,course-lines-clipped,42,0.4642857142857143,0.45977011494252873
+Wine 1 vs 2,both-double-rate,9,outlier-lines,42,0.704945054945055,0.5977011494252874
+Wine 1 vs 2,both-double-rate,9,course-lines,43,0.515934065934066,0.5402298850574713
+Wine 1 vs 2,both-double-rate,9,course-lines-clipped,43,0.5846153846153845,0.5632183908045977
+Wine 1 vs 2,both-double-rate,9,outlier-lines,43,0.43351648351648353,0.45977011494252873
+Wine 1 vs 2,both-double-rate,9,course-lines,44,0.47747252747252744,0.4827586206896552
+Wine 1 vs 2,both-double-rate,9,course-lines-clipped,44,0.5104395604395604,0.4942528735632184
+Wine 1 vs 2,both-double-rate,9,outlier-lines,44,0.6884615384615385,0.6206896551724138
+Wine 1 vs 2,clean,10,logistic,,0.9983516483516484,0.9540229885057471
+Wine 1 vs 2,clean,10,logistic-clipped,,0.9983516483516484,0.9540229885057471
+Wine 1 vs 2,clean,10,course-lines,42,0.7082417582417582,0.6436781609195402
+Wine 1 vs 2,clean,10,course-lines-clipped,42,0.7373626373626374,0.6551724137931034
+Wine 1 vs 2,clean,10,outlier-lines,42,0.782967032967033,0.6896551724137931
+Wine 1 vs 2,clean,10,course-lines,43,0.9126373626373626,0.8160919540229885
+Wine 1 vs 2,clean,10,course-lines-clipped,43,0.9181318681318682,0.8275862068965517
+Wine 1 vs 2,clean,10,outlier-lines,43,0.7076923076923076,0.6666666666666666
+Wine 1 vs 2,clean,10,course-lines,44,0.8653846153846154,0.7701149425287356
+Wine 1 vs 2,clean,10,course-lines-clipped,44,0.8708791208791209,0.7931034482758621
+Wine 1 vs 2,clean,10,outlier-lines,44,0.8703296703296703,0.7931034482758621
+Wine 1 vs 2,context-only,10,logistic,,0.9846153846153847,0.9195402298850575
+Wine 1 vs 2,context-only,10,logistic-clipped,,0.9868131868131869,0.9195402298850575
+Wine 1 vs 2,context-only,10,course-lines,42,0.7489010989010989,0.6666666666666666
+Wine 1 vs 2,context-only,10,course-lines-clipped,42,0.7576923076923077,0.7011494252873564
+Wine 1 vs 2,context-only,10,outlier-lines,42,0.9423076923076923,0.9195402298850575
+Wine 1 vs 2,context-only,10,course-lines,43,0.765934065934066,0.735632183908046
+Wine 1 vs 2,context-only,10,course-lines-clipped,43,0.8054945054945055,0.7471264367816092
+Wine 1 vs 2,context-only,10,outlier-lines,43,0.7565934065934066,0.6551724137931034
+Wine 1 vs 2,context-only,10,course-lines,44,0.8494505494505494,0.735632183908046
+Wine 1 vs 2,context-only,10,course-lines-clipped,44,0.8428571428571429,0.7241379310344828
+Wine 1 vs 2,context-only,10,outlier-lines,44,0.9093406593406593,0.7816091954022989
+Wine 1 vs 2,query-only,10,logistic,,0.8736263736263736,0.8045977011494253
+Wine 1 vs 2,query-only,10,logistic-clipped,,0.9494505494505494,0.896551724137931
+Wine 1 vs 2,query-only,10,course-lines,42,0.6071428571428571,0.5402298850574713
+Wine 1 vs 2,query-only,10,course-lines-clipped,42,0.6505494505494506,0.5632183908045977
+Wine 1 vs 2,query-only,10,outlier-lines,42,0.6851648351648352,0.5632183908045977
+Wine 1 vs 2,query-only,10,course-lines,43,0.7736263736263737,0.6436781609195402
+Wine 1 vs 2,query-only,10,course-lines-clipped,43,0.865934065934066,0.7471264367816092
+Wine 1 vs 2,query-only,10,outlier-lines,43,0.6241758241758242,0.5977011494252874
+Wine 1 vs 2,query-only,10,course-lines,44,0.6664835164835166,0.6781609195402298
+Wine 1 vs 2,query-only,10,course-lines-clipped,44,0.7351648351648352,0.6666666666666666
+Wine 1 vs 2,query-only,10,outlier-lines,44,0.7467032967032967,0.6781609195402298
+Wine 1 vs 2,both,10,logistic,,0.8318681318681318,0.7701149425287356
+Wine 1 vs 2,both,10,logistic-clipped,,0.917032967032967,0.8505747126436781
+Wine 1 vs 2,both,10,course-lines,42,0.5818681318681318,0.5287356321839081
+Wine 1 vs 2,both,10,course-lines-clipped,42,0.682967032967033,0.6206896551724138
+Wine 1 vs 2,both,10,outlier-lines,42,0.7763736263736264,0.7241379310344828
+Wine 1 vs 2,both,10,course-lines,43,0.6582417582417582,0.6091954022988506
+Wine 1 vs 2,both,10,course-lines-clipped,43,0.7461538461538461,0.6896551724137931
+Wine 1 vs 2,both,10,outlier-lines,43,0.6390109890109891,0.5747126436781609
+Wine 1 vs 2,both,10,course-lines,44,0.634065934065934,0.5747126436781609
+Wine 1 vs 2,both,10,course-lines-clipped,44,0.7236263736263736,0.632183908045977
+Wine 1 vs 2,both,10,outlier-lines,44,0.75,0.6781609195402298
+Wine 1 vs 2,both-double-rate,10,logistic,,0.737912087912088,0.6666666666666666
+Wine 1 vs 2,both-double-rate,10,logistic-clipped,,0.8648351648351649,0.8045977011494253
+Wine 1 vs 2,both-double-rate,10,course-lines,42,0.5604395604395604,0.5517241379310345
+Wine 1 vs 2,both-double-rate,10,course-lines-clipped,42,0.6499999999999999,0.632183908045977
+Wine 1 vs 2,both-double-rate,10,outlier-lines,42,0.6780219780219781,0.6206896551724138
+Wine 1 vs 2,both-double-rate,10,course-lines,43,0.6126373626373627,0.6206896551724138
+Wine 1 vs 2,both-double-rate,10,course-lines-clipped,43,0.7137362637362638,0.6896551724137931
+Wine 1 vs 2,both-double-rate,10,outlier-lines,43,0.5956043956043956,0.5862068965517241
+Wine 1 vs 2,both-double-rate,10,course-lines,44,0.5236263736263737,0.5402298850574713
+Wine 1 vs 2,both-double-rate,10,course-lines-clipped,44,0.6093406593406594,0.5287356321839081
+Wine 1 vs 2,both-double-rate,10,outlier-lines,44,0.6758241758241759,0.6666666666666666
+Digits 3 vs 8,clean,1,logistic,,0.9892746153263094,0.9507692307692308
+Digits 3 vs 8,clean,1,logistic-clipped,,0.9904873796710376,0.9353846153846154
+Digits 3 vs 8,clean,1,course-lines,42,0.637497157583567,0.5876923076923077
+Digits 3 vs 8,clean,1,course-lines-clipped,42,0.6417039339043432,0.6
+Digits 3 vs 8,clean,1,outlier-lines,42,0.60346395815963,0.5753846153846154
+Digits 3 vs 8,clean,1,course-lines,43,0.8239975744713106,0.7230769230769231
+Digits 3 vs 8,clean,1,course-lines-clipped,43,0.8418479496702796,0.7476923076923077
+Digits 3 vs 8,clean,1,outlier-lines,43,0.6489236716440536,0.56
+Digits 3 vs 8,clean,1,course-lines,44,0.650193284317441,0.6123076923076923
+Digits 3 vs 8,clean,1,course-lines-clipped,44,0.6707723792920488,0.6092307692307692
+Digits 3 vs 8,clean,1,outlier-lines,44,0.4522095050405518,0.4461538461538462
+Digits 3 vs 8,context-only,1,logistic,,0.9581975289926477,0.9076923076923077
+Digits 3 vs 8,context-only,1,logistic-clipped,,0.9718032289850679,0.9353846153846154
+Digits 3 vs 8,context-only,1,course-lines,42,0.6084666110816342,0.5723076923076923
+Digits 3 vs 8,context-only,1,course-lines-clipped,42,0.6294246949139695,0.5846153846153846
+Digits 3 vs 8,context-only,1,outlier-lines,42,0.7950049268551505,0.6523076923076923
+Digits 3 vs 8,context-only,1,course-lines,43,0.8040248616690668,0.7046153846153846
+Digits 3 vs 8,context-only,1,course-lines-clipped,43,0.8398014098385507,0.7323076923076923
+Digits 3 vs 8,context-only,1,outlier-lines,43,0.6475782611991207,0.5753846153846154
+Digits 3 vs 8,context-only,1,course-lines,44,0.6602933373758813,0.6276923076923077
+Digits 3 vs 8,context-only,1,course-lines-clipped,44,0.643390434321231,0.6092307692307692
+Digits 3 vs 8,context-only,1,outlier-lines,44,0.45069354960964153,0.4430769230769231
+Digits 3 vs 8,query-only,1,logistic,,0.9242401273402562,0.8523076923076923
+Digits 3 vs 8,query-only,1,logistic-clipped,,0.9687334192374745,0.8923076923076924
+Digits 3 vs 8,query-only,1,course-lines,42,0.5627984537254606,0.5292307692307693
+Digits 3 vs 8,query-only,1,course-lines-clipped,42,0.540286515576442,0.5292307692307693
+Digits 3 vs 8,query-only,1,outlier-lines,42,0.5410065944061244,0.5230769230769231
+Digits 3 vs 8,query-only,1,course-lines,43,0.677632077616918,0.6153846153846154
+Digits 3 vs 8,query-only,1,course-lines-clipped,43,0.7352383839915106,0.6553846153846153
+Digits 3 vs 8,query-only,1,outlier-lines,43,0.6497384976881679,0.5261538461538462
+Digits 3 vs 8,query-only,1,course-lines,44,0.5876601227923899,0.5815384615384616
+Digits 3 vs 8,query-only,1,course-lines-clipped,44,0.5491927537330402,0.5661538461538461
+Digits 3 vs 8,query-only,1,outlier-lines,44,0.4306071401500795,0.5015384615384615
+Digits 3 vs 8,both,1,logistic,,0.8460926248768286,0.76
+Digits 3 vs 8,both,1,logistic-clipped,,0.9346244220419919,0.8523076923076923
+Digits 3 vs 8,both,1,course-lines,42,0.5524141590237247,0.5384615384615384
+Digits 3 vs 8,both,1,course-lines-clipped,42,0.5584021829758204,0.5169230769230769
+Digits 3 vs 8,both,1,outlier-lines,42,0.6318123247176533,0.5415384615384615
+Digits 3 vs 8,both,1,course-lines,43,0.6983248692488442,0.6246153846153846
+Digits 3 vs 8,both,1,course-lines-clipped,43,0.7737815508224059,0.6923076923076923
+Digits 3 vs 8,both,1,outlier-lines,43,0.6429166982490714,0.5415384615384615
+Digits 3 vs 8,both,1,course-lines,44,0.5881907071932085,0.5538461538461539
+Digits 3 vs 8,both,1,course-lines-clipped,44,0.5552186765709088,0.5384615384615384
+Digits 3 vs 8,both,1,outlier-lines,44,0.5058743272947774,0.49846153846153846
+Digits 3 vs 8,both-double-rate,1,logistic,,0.7991738042901539,0.7076923076923077
+Digits 3 vs 8,both-double-rate,1,logistic-clipped,,0.8645872811339346,0.803076923076923
+Digits 3 vs 8,both-double-rate,1,course-lines,42,0.5804024861669067,0.56
+Digits 3 vs 8,both-double-rate,1,course-lines-clipped,42,0.6254832107936026,0.6
+Digits 3 vs 8,both-double-rate,1,outlier-lines,42,0.6248389297354658,0.5692307692307692
+Digits 3 vs 8,both-double-rate,1,course-lines,43,0.6617903433639052,0.6338461538461538
+Digits 3 vs 8,both-double-rate,1,course-lines-clipped,43,0.7283407867808687,0.68
+Digits 3 vs 8,both-double-rate,1,outlier-lines,43,0.6442052603653453,0.5661538461538461
+Digits 3 vs 8,both-double-rate,1,course-lines,44,0.6026680815584022,0.5784615384615385
+Digits 3 vs 8,both-double-rate,1,course-lines-clipped,44,0.6292352004851056,0.5661538461538461
+Digits 3 vs 8,both-double-rate,1,outlier-lines,44,0.5469188205866746,0.56
+Digits 3 vs 8,clean,2,logistic,,0.9918138406730842,0.9723076923076923
+Digits 3 vs 8,clean,2,logistic-clipped,,0.9918896384446297,0.9692307692307692
+Digits 3 vs 8,clean,2,course-lines,42,0.4792693094823012,0.49230769230769234
+Digits 3 vs 8,clean,2,course-lines-clipped,42,0.5497233381338589,0.5415384615384615
+Digits 3 vs 8,clean,2,outlier-lines,42,0.598612900780717,0.5261538461538462
+Digits 3 vs 8,clean,2,course-lines,43,0.7276207079511863,0.6369230769230769
+Digits 3 vs 8,clean,2,course-lines-clipped,43,0.8118699310240279,0.7138461538461538
+Digits 3 vs 8,clean,2,outlier-lines,43,0.5897445615098916,0.5169230769230769
+Digits 3 vs 8,clean,2,course-lines,44,0.48186538315773514,0.5015384615384615
+Digits 3 vs 8,clean,2,course-lines-clipped,44,0.6158189949215492,0.5753846153846154
+Digits 3 vs 8,clean,2,outlier-lines,44,0.47601000530584403,0.5230769230769231
+Digits 3 vs 8,context-only,2,logistic,,0.9708936557265216,0.9076923076923077
+Digits 3 vs 8,context-only,2,logistic-clipped,,0.9842340635185326,0.9446153846153846
+Digits 3 vs 8,context-only,2,course-lines,42,0.46115364208292275,0.5169230769230769
+Digits 3 vs 8,context-only,2,course-lines-clipped,42,0.505646933980141,0.5046153846153846
+Digits 3 vs 8,context-only,2,outlier-lines,42,0.6541347684378078,0.5230769230769231
+Digits 3 vs 8,context-only,2,course-lines,43,0.605851587963314,0.5507692307692308
+Digits 3 vs 8,context-only,2,course-lines-clipped,43,0.6571666792996286,0.5784615384615385
+Digits 3 vs 8,context-only,2,outlier-lines,43,0.5867126506480709,0.5046153846153846
+Digits 3 vs 8,context-only,2,course-lines,44,0.4677859470931554,0.5015384615384615
+Digits 3 vs 8,context-only,2,course-lines-clipped,44,0.5322519517926173,0.5138461538461538
+Digits 3 vs 8,context-only,2,outlier-lines,44,0.5020844387175017,0.5138461538461538
+Digits 3 vs 8,query-only,2,logistic,,0.9462214810884559,0.88
+Digits 3 vs 8,query-only,2,logistic-clipped,,0.9765026908208899,0.9292307692307692
+Digits 3 vs 8,query-only,2,course-lines,42,0.5139278405214887,0.48923076923076925
+Digits 3 vs 8,query-only,2,course-lines-clipped,42,0.5186083529144243,0.5261538461538462
+Digits 3 vs 8,query-only,2,outlier-lines,42,0.5521867657090882,0.5076923076923077
+Digits 3 vs 8,query-only,2,course-lines,43,0.609110892139771,0.5476923076923077
+Digits 3 vs 8,query-only,2,course-lines-clipped,43,0.7206473129689986,0.6523076923076923
+Digits 3 vs 8,query-only,2,outlier-lines,43,0.5667020389600546,0.5261538461538462
+Digits 3 vs 8,query-only,2,course-lines,44,0.540286515576442,0.5446153846153846
+Digits 3 vs 8,query-only,2,course-lines-clipped,44,0.5592359584628213,0.56
+Digits 3 vs 8,query-only,2,outlier-lines,44,0.44572879557341016,0.5169230769230769
+Digits 3 vs 8,both,2,logistic,,0.8934283332070038,0.803076923076923
+Digits 3 vs 8,both,2,logistic-clipped,,0.9614568331691048,0.8923076923076924
+Digits 3 vs 8,both,2,course-lines,42,0.5037898885772758,0.5076923076923077
+Digits 3 vs 8,both,2,course-lines-clipped,42,0.5032782536193436,0.5230769230769231
+Digits 3 vs 8,both,2,outlier-lines,42,0.5458576517850375,0.5169230769230769
+Digits 3 vs 8,both,2,course-lines,43,0.5639354202986432,0.5353846153846153
+Digits 3 vs 8,both,2,course-lines-clipped,43,0.6259758963086485,0.5876923076923077
+Digits 3 vs 8,both,2,outlier-lines,43,0.5689380732206473,0.5353846153846153
+Digits 3 vs 8,both,2,course-lines,44,0.5224740392632456,0.5015384615384615
+Digits 3 vs 8,both,2,course-lines-clipped,44,0.5126961267338741,0.5169230769230769
+Digits 3 vs 8,both,2,outlier-lines,44,0.5602971272644584,0.5353846153846153
+Digits 3 vs 8,both-double-rate,2,logistic,,0.7840521488668233,0.72
+Digits 3 vs 8,both-double-rate,2,logistic-clipped,,0.88114909421663,0.803076923076923
+Digits 3 vs 8,both-double-rate,2,course-lines,42,0.48268020920184945,0.5015384615384615
+Digits 3 vs 8,both-double-rate,2,course-lines-clipped,42,0.4913211551580383,0.48615384615384616
+Digits 3 vs 8,both-double-rate,2,outlier-lines,42,0.5607519138937315,0.5292307692307693
+Digits 3 vs 8,both-double-rate,2,course-lines,43,0.5228530281209731,0.5415384615384615
+Digits 3 vs 8,both-double-rate,2,course-lines-clipped,43,0.5454028651557644,0.5415384615384615
+Digits 3 vs 8,both-double-rate,2,outlier-lines,43,0.5466156295004927,0.5138461538461538
+Digits 3 vs 8,both-double-rate,2,course-lines,44,0.4913590540438111,0.49230769230769234
+Digits 3 vs 8,both-double-rate,2,course-lines-clipped,44,0.4995452133707269,0.4676923076923077
+Digits 3 vs 8,both-double-rate,2,outlier-lines,44,0.5495717425907678,0.5261538461538462
+Digits 3 vs 8,clean,3,logistic,,0.9871143788372623,0.9476923076923077
+Digits 3 vs 8,clean,3,logistic-clipped,,0.9872659743803531,0.9323076923076923
+Digits 3 vs 8,clean,3,course-lines,42,0.5301675130751156,0.5230769230769231
+Digits 3 vs 8,clean,3,course-lines-clipped,42,0.5603350261502312,0.5415384615384615
+Digits 3 vs 8,clean,3,outlier-lines,42,0.5384294701735768,0.5046153846153846
+Digits 3 vs 8,clean,3,course-lines,43,0.7831804744940498,0.6984615384615385
+Digits 3 vs 8,clean,3,course-lines-clipped,43,0.8032668839536118,0.7076923076923077
+Digits 3 vs 8,clean,3,outlier-lines,43,0.6031228681876752,0.5476923076923077
+Digits 3 vs 8,clean,3,course-lines,44,0.48525733343439703,0.5138461538461538
+Digits 3 vs 8,clean,3,course-lines-clipped,44,0.5466535283862655,0.5446153846153846
+Digits 3 vs 8,clean,3,outlier-lines,44,0.598953990752672,0.5753846153846154
+Digits 3 vs 8,context-only,3,logistic,,0.9614947320548777,0.8984615384615384
+Digits 3 vs 8,context-only,3,logistic-clipped,,0.9825286136587584,0.9507692307692308
+Digits 3 vs 8,context-only,3,course-lines,42,0.549079057075722,0.5292307692307693
+Digits 3 vs 8,context-only,3,course-lines-clipped,42,0.5695823542787842,0.5323076923076923
+Digits 3 vs 8,context-only,3,outlier-lines,42,0.6477677556279845,0.5046153846153846
+Digits 3 vs 8,context-only,3,course-lines,43,0.6485636322292125,0.5784615384615385
+Digits 3 vs 8,context-only,3,course-lines-clipped,43,0.6998408246797543,0.6061538461538462
+Digits 3 vs 8,context-only,3,outlier-lines,43,0.6214659289016903,0.5384615384615384
+Digits 3 vs 8,context-only,3,course-lines,44,0.5516561813082695,0.5446153846153846
+Digits 3 vs 8,context-only,3,course-lines-clipped,44,0.5465019328431744,0.5353846153846153
+Digits 3 vs 8,context-only,3,outlier-lines,44,0.46179792314105966,0.5076923076923077
+Digits 3 vs 8,query-only,3,logistic,,0.8886909724854088,0.8061538461538461
+Digits 3 vs 8,query-only,3,logistic-clipped,,0.9302660501781248,0.8492307692307692
+Digits 3 vs 8,query-only,3,course-lines,42,0.5045857651785037,0.5292307692307693
+Digits 3 vs 8,query-only,3,course-lines-clipped,42,0.5316455696202531,0.5107692307692308
+Digits 3 vs 8,query-only,3,outlier-lines,42,0.5450238762980368,0.5353846153846153
+Digits 3 vs 8,query-only,3,course-lines,43,0.6007352383839915,0.563076923076923
+Digits 3 vs 8,query-only,3,course-lines-clipped,43,0.6993860380504814,0.64
+Digits 3 vs 8,query-only,3,outlier-lines,43,0.6118775108011825,0.5292307692307693
+Digits 3 vs 8,query-only,3,course-lines,44,0.5031077086333662,0.49230769230769234
+Digits 3 vs 8,query-only,3,course-lines-clipped,44,0.5458576517850375,0.5323076923076923
+Digits 3 vs 8,query-only,3,outlier-lines,44,0.4808610626847571,0.5384615384615384
+Digits 3 vs 8,both,3,logistic,,0.8454104449329188,0.7692307692307693
+Digits 3 vs 8,both,3,logistic-clipped,,0.9386038050481316,0.8861538461538462
+Digits 3 vs 8,both,3,course-lines,42,0.5432426286667171,0.5446153846153846
+Digits 3 vs 8,both,3,course-lines-clipped,42,0.536989312514212,0.52
+Digits 3 vs 8,both,3,outlier-lines,42,0.5540438111119532,0.5169230769230769
+Digits 3 vs 8,both,3,course-lines,43,0.5948230122034412,0.5723076923076923
+Digits 3 vs 8,both,3,course-lines-clipped,43,0.6538694762373987,0.6092307692307692
+Digits 3 vs 8,both,3,outlier-lines,43,0.5904267414538013,0.5292307692307693
+Digits 3 vs 8,both,3,course-lines,44,0.5366103236564845,0.5384615384615384
+Digits 3 vs 8,both,3,course-lines-clipped,44,0.5596717956492079,0.5476923076923077
+Digits 3 vs 8,both,3,outlier-lines,44,0.46865762146592893,0.5323076923076923
+Digits 3 vs 8,both-double-rate,3,logistic,,0.727658606836959,0.6892307692307692
+Digits 3 vs 8,both-double-rate,3,logistic-clipped,,0.8615174713863412,0.7723076923076924
+Digits 3 vs 8,both-double-rate,3,course-lines,42,0.5603729250360039,0.5323076923076923
+Digits 3 vs 8,both-double-rate,3,course-lines-clipped,42,0.5582884863185023,0.5353846153846153
+Digits 3 vs 8,both-double-rate,3,outlier-lines,42,0.563821723641325,0.5353846153846153
+Digits 3 vs 8,both-double-rate,3,course-lines,43,0.6019859016144926,0.5476923076923077
+Digits 3 vs 8,both-double-rate,3,course-lines-clipped,43,0.598006518608353,0.556923076923077
+Digits 3 vs 8,both-double-rate,3,outlier-lines,43,0.5974759342075343,0.5292307692307693
+Digits 3 vs 8,both-double-rate,3,course-lines,44,0.543185780338058,0.5446153846153846
+Digits 3 vs 8,both-double-rate,3,course-lines-clipped,44,0.532782536193436,0.5292307692307693
+Digits 3 vs 8,both-double-rate,3,outlier-lines,44,0.484954142348215,0.49846153846153846
+Digits 3 vs 8,clean,4,logistic,,0.9851815356628515,0.9476923076923077
+Digits 3 vs 8,clean,4,logistic-clipped,,0.9868111877510801,0.9446153846153846
+Digits 3 vs 8,clean,4,course-lines,42,0.5907678314257561,0.6030769230769231
+Digits 3 vs 8,clean,4,course-lines-clipped,42,0.6187372091260517,0.5969230769230769
+Digits 3 vs 8,clean,4,outlier-lines,42,0.6103615553702721,0.6307692307692307
+Digits 3 vs 8,clean,4,course-lines,43,0.7567649511104373,0.7046153846153846
+Digits 3 vs 8,clean,4,course-lines-clipped,43,0.7615781096035776,0.7107692307692308
+Digits 3 vs 8,clean,4,outlier-lines,43,0.5761767604032442,0.5292307692307693
+Digits 3 vs 8,clean,4,course-lines,44,0.678086864246191,0.5661538461538461
+Digits 3 vs 8,clean,4,course-lines-clipped,44,0.722011672856818,0.6707692307692308
+Digits 3 vs 8,clean,4,outlier-lines,44,0.4942772682483135,0.4676923076923077
+Digits 3 vs 8,context-only,4,logistic,,0.9647919351171075,0.9138461538461539
+Digits 3 vs 8,context-only,4,logistic-clipped,,0.978359736223755,0.9384615384615385
+Digits 3 vs 8,context-only,4,course-lines,42,0.6132418706890017,0.5876923076923077
+Digits 3 vs 8,context-only,4,course-lines-clipped,42,0.666186614113545,0.6092307692307692
+Digits 3 vs 8,context-only,4,outlier-lines,42,0.6694080194042296,0.6246153846153846
+Digits 3 vs 8,context-only,4,course-lines,43,0.7420601834306071,0.6584615384615384
+Digits 3 vs 8,context-only,4,course-lines-clipped,43,0.7760175850829987,0.683076923076923
+Digits 3 vs 8,context-only,4,outlier-lines,43,0.6404153717880694,0.5476923076923077
+Digits 3 vs 8,context-only,4,course-lines,44,0.6222428560600318,0.5815384615384616
+Digits 3 vs 8,context-only,4,course-lines-clipped,44,0.7068142196619419,0.6615384615384615
+Digits 3 vs 8,context-only,4,outlier-lines,44,0.40074281816114604,0.38769230769230767
+Digits 3 vs 8,query-only,4,logistic,,0.8986204805578716,0.8276923076923077
+Digits 3 vs 8,query-only,4,logistic-clipped,,0.956567876904419,0.8892307692307693
+Digits 3 vs 8,query-only,4,course-lines,42,0.5287652543015235,0.556923076923077
+Digits 3 vs 8,query-only,4,course-lines-clipped,42,0.5356249526263926,0.5415384615384615
+Digits 3 vs 8,query-only,4,outlier-lines,42,0.5382778746304859,0.5261538461538462
+Digits 3 vs 8,query-only,4,course-lines,43,0.6224512999317819,0.6092307692307692
+Digits 3 vs 8,query-only,4,course-lines-clipped,43,0.6837716971121048,0.6215384615384615
+Digits 3 vs 8,query-only,4,outlier-lines,43,0.6445842492230729,0.5261538461538462
+Digits 3 vs 8,query-only,4,course-lines,44,0.6211248389297355,0.56
+Digits 3 vs 8,query-only,4,course-lines-clipped,44,0.5968316531493973,0.5815384615384616
+Digits 3 vs 8,query-only,4,outlier-lines,44,0.5446448874403093,0.49846153846153846
+Digits 3 vs 8,both,4,logistic,,0.8146365496854393,0.7353846153846154
+Digits 3 vs 8,both,4,logistic-clipped,,0.9275373304024861,0.8676923076923077
+Digits 3 vs 8,both,4,course-lines,42,0.5133025089062382,0.5169230769230769
+Digits 3 vs 8,both,4,course-lines-clipped,42,0.6064200712499053,0.5815384615384616
+Digits 3 vs 8,both,4,outlier-lines,42,0.48336238914575913,0.5353846153846153
+Digits 3 vs 8,both,4,course-lines,43,0.6265443795952398,0.6
+Digits 3 vs 8,both,4,course-lines-clipped,43,0.7208368073978624,0.64
+Digits 3 vs 8,both,4,outlier-lines,43,0.6218449177594179,0.5323076923076923
+Digits 3 vs 8,both,4,course-lines,44,0.5665883423027362,0.5323076923076923
+Digits 3 vs 8,both,4,course-lines-clipped,44,0.5958462821193057,0.6
+Digits 3 vs 8,both,4,outlier-lines,44,0.5657924657015084,0.5046153846153846
+Digits 3 vs 8,both-double-rate,4,logistic,,0.7367164405366482,0.6646153846153846
+Digits 3 vs 8,both-double-rate,4,logistic-clipped,,0.8336996892291366,0.7169230769230769
+Digits 3 vs 8,both-double-rate,4,course-lines,42,0.5504055180777685,0.5507692307692308
+Digits 3 vs 8,both-double-rate,4,course-lines-clipped,42,0.6118017130296369,0.56
+Digits 3 vs 8,both-double-rate,4,outlier-lines,42,0.4997347077995907,0.5138461538461538
+Digits 3 vs 8,both-double-rate,4,course-lines,43,0.5905783369968924,0.5723076923076923
+Digits 3 vs 8,both-double-rate,4,course-lines-clipped,43,0.677177290987645,0.6215384615384615
+Digits 3 vs 8,both-double-rate,4,outlier-lines,43,0.5845524141590237,0.5292307692307693
+Digits 3 vs 8,both-double-rate,4,course-lines,44,0.5416508754642614,0.5169230769230769
+Digits 3 vs 8,both-double-rate,4,course-lines-clipped,44,0.5560524520579095,0.49846153846153846
+Digits 3 vs 8,both-double-rate,4,outlier-lines,44,0.5725005684832867,0.5692307692307692
+Digits 3 vs 8,clean,5,logistic,,0.9861669066929433,0.9353846153846154
+Digits 3 vs 8,clean,5,logistic-clipped,,0.9877965587811718,0.9446153846153846
+Digits 3 vs 8,clean,5,course-lines,42,0.5063670128098234,0.5015384615384615
+Digits 3 vs 8,clean,5,course-lines-clipped,42,0.5357765481694838,0.5107692307692308
+Digits 3 vs 8,clean,5,outlier-lines,42,0.5117107557037823,0.49538461538461537
+Digits 3 vs 8,clean,5,course-lines,43,0.761540210717805,0.6676923076923077
+Digits 3 vs 8,clean,5,course-lines-clipped,43,0.799931782005609,0.7076923076923077
+Digits 3 vs 8,clean,5,outlier-lines,43,0.5710983097096946,0.5384615384615384
+Digits 3 vs 8,clean,5,course-lines,44,0.626203289623285,0.6
+Digits 3 vs 8,clean,5,course-lines-clipped,44,0.6836580004547868,0.6615384615384615
+Digits 3 vs 8,clean,5,outlier-lines,44,0.5204274994315168,0.5107692307692308
+Digits 3 vs 8,context-only,5,logistic,,0.9790798150534374,0.9292307692307692
+Digits 3 vs 8,context-only,5,logistic-clipped,,0.9766542863639808,0.9323076923076923
+Digits 3 vs 8,context-only,5,course-lines,42,0.5333131205942545,0.5169230769230769
+Digits 3 vs 8,context-only,5,course-lines-clipped,42,0.5351701659971198,0.5323076923076923
+Digits 3 vs 8,context-only,5,outlier-lines,42,0.6703554915485485,0.5138461538461538
+Digits 3 vs 8,context-only,5,course-lines,43,0.6436746759645268,0.6030769230769231
+Digits 3 vs 8,context-only,5,course-lines-clipped,43,0.7451678920639733,0.6707692307692308
+Digits 3 vs 8,context-only,5,outlier-lines,43,0.6006973394982188,0.52
+Digits 3 vs 8,context-only,5,course-lines,44,0.5284999621011142,0.5076923076923077
+Digits 3 vs 8,context-only,5,course-lines-clipped,44,0.6188888046691428,0.5661538461538461
+Digits 3 vs 8,context-only,5,outlier-lines,44,0.41298415826574697,0.4646153846153846
+Digits 3 vs 8,query-only,5,logistic,,0.9229515652239825,0.84
+Digits 3 vs 8,query-only,5,logistic-clipped,,0.9559235958462821,0.8769230769230769
+Digits 3 vs 8,query-only,5,course-lines,42,0.47502463427575226,0.47692307692307695
+Digits 3 vs 8,query-only,5,course-lines-clipped,42,0.49541423482149627,0.48923076923076925
+Digits 3 vs 8,query-only,5,outlier-lines,42,0.4777533540513909,0.48615384615384616
+Digits 3 vs 8,query-only,5,course-lines,43,0.5809899188963845,0.52
+Digits 3 vs 8,query-only,5,course-lines-clipped,43,0.6972258015614341,0.6092307692307692
+Digits 3 vs 8,query-only,5,outlier-lines,43,0.5313423785340712,0.49846153846153846
+Digits 3 vs 8,query-only,5,course-lines,44,0.5067839005533237,0.5138461538461538
+Digits 3 vs 8,query-only,5,course-lines-clipped,44,0.5361934359129842,0.5292307692307693
+Digits 3 vs 8,query-only,5,outlier-lines,44,0.4753657242477071,0.5261538461538462
+Digits 3 vs 8,both,5,logistic,,0.8903206245736375,0.796923076923077
+Digits 3 vs 8,both,5,logistic-clipped,,0.9442128401424998,0.8830769230769231
+Digits 3 vs 8,both,5,course-lines,42,0.496551201394679,0.48307692307692307
+Digits 3 vs 8,both,5,course-lines-clipped,42,0.4879102554384901,0.48923076923076925
+Digits 3 vs 8,both,5,outlier-lines,42,0.5064807094671417,0.48923076923076925
+Digits 3 vs 8,both,5,course-lines,43,0.5657545668157358,0.5415384615384615
+Digits 3 vs 8,both,5,course-lines-clipped,43,0.6716061547790495,0.6030769230769231
+Digits 3 vs 8,both,5,outlier-lines,43,0.5695065565072387,0.5046153846153846
+Digits 3 vs 8,both,5,course-lines,44,0.4824907147729856,0.49230769230769234
+Digits 3 vs 8,both,5,course-lines-clipped,44,0.4980861062684757,0.48615384615384616
+Digits 3 vs 8,both,5,outlier-lines,44,0.4811642537709391,0.4707692307692308
+Digits 3 vs 8,both-double-rate,5,logistic,,0.7438793299476995,0.6492307692307693
+Digits 3 vs 8,both-double-rate,5,logistic-clipped,,0.8419616463275981,0.7476923076923077
+Digits 3 vs 8,both-double-rate,5,course-lines,42,0.4713863412415675,0.49538461538461537
+Digits 3 vs 8,both-double-rate,5,course-lines-clipped,42,0.4821875236868036,0.49230769230769234
+Digits 3 vs 8,both-double-rate,5,outlier-lines,42,0.5363071325703024,0.5107692307692308
+Digits 3 vs 8,both-double-rate,5,course-lines,43,0.5263018267262942,0.5292307692307693
+Digits 3 vs 8,both-double-rate,5,course-lines-clipped,43,0.5895171681952551,0.5784615384615385
+Digits 3 vs 8,both-double-rate,5,outlier-lines,43,0.5740923216857424,0.5138461538461538
+Digits 3 vs 8,both-double-rate,5,course-lines,44,0.471310543470022,0.48
+Digits 3 vs 8,both-double-rate,5,course-lines-clipped,44,0.4799893883119837,0.47384615384615386
+Digits 3 vs 8,both-double-rate,5,outlier-lines,44,0.4680512392935648,0.48615384615384616
+Digits 3 vs 8,clean,6,logistic,,0.9962101114227242,0.9784615384615385
+Digits 3 vs 8,clean,6,logistic-clipped,,0.9967027969377701,0.9753846153846154
+Digits 3 vs 8,clean,6,course-lines,42,0.588418100507845,0.5538461538461539
+Digits 3 vs 8,clean,6,course-lines-clipped,42,0.6419692261047525,0.5907692307692308
+Digits 3 vs 8,clean,6,outlier-lines,42,0.57227317516865,0.5692307692307692
+Digits 3 vs 8,clean,6,course-lines,43,0.761994997347078,0.6892307692307692
+Digits 3 vs 8,clean,6,course-lines-clipped,43,0.8057682104146139,0.7138461538461538
+Digits 3 vs 8,clean,6,outlier-lines,43,0.6203289623285075,0.556923076923077
+Digits 3 vs 8,clean,6,course-lines,44,0.5245205790949745,0.49538461538461537
+Digits 3 vs 8,clean,6,course-lines-clipped,44,0.5533995300538165,0.5107692307692308
+Digits 3 vs 8,clean,6,outlier-lines,44,0.5946335177745774,0.5261538461538462
+Digits 3 vs 8,context-only,6,logistic,,0.9876449632380808,0.9476923076923077
+Digits 3 vs 8,context-only,6,logistic-clipped,,0.9932160994466763,0.9661538461538461
+Digits 3 vs 8,context-only,6,course-lines,42,0.6514060486621692,0.6123076923076923
+Digits 3 vs 8,context-only,6,course-lines-clipped,42,0.689721822178428,0.6369230769230769
+Digits 3 vs 8,context-only,6,outlier-lines,42,0.7007124990525277,0.5538461538461539
+Digits 3 vs 8,context-only,6,course-lines,43,0.7486166906692943,0.6676923076923077
+Digits 3 vs 8,context-only,6,course-lines-clipped,43,0.8174410672326233,0.72
+Digits 3 vs 8,context-only,6,outlier-lines,43,0.5937618434018039,0.5476923076923077
+Digits 3 vs 8,context-only,6,course-lines,44,0.6696354127188661,0.6369230769230769
+Digits 3 vs 8,context-only,6,course-lines-clipped,44,0.7223906617145455,0.6646153846153846
+Digits 3 vs 8,context-only,6,outlier-lines,44,0.544682786326082,0.49846153846153846
+Digits 3 vs 8,query-only,6,logistic,,0.9286363980898962,0.8523076923076923
+Digits 3 vs 8,query-only,6,logistic-clipped,,0.9695671947244751,0.9015384615384615
+Digits 3 vs 8,query-only,6,course-lines,42,0.5361934359129841,0.52
+Digits 3 vs 8,query-only,6,course-lines-clipped,42,0.5795687106799059,0.5661538461538461
+Digits 3 vs 8,query-only,6,outlier-lines,42,0.5685969832486926,0.49846153846153846
+Digits 3 vs 8,query-only,6,course-lines,43,0.615705298264231,0.6123076923076923
+Digits 3 vs 8,query-only,6,course-lines-clipped,43,0.7026453422269385,0.6492307692307693
+Digits 3 vs 8,query-only,6,outlier-lines,43,0.6547032517243994,0.5230769230769231
+Digits 3 vs 8,query-only,6,course-lines,44,0.5730311528841052,0.5076923076923077
+Digits 3 vs 8,query-only,6,course-lines-clipped,44,0.5438490108390812,0.5076923076923077
+Digits 3 vs 8,query-only,6,outlier-lines,44,0.4711210490411582,0.52
+Digits 3 vs 8,both,6,logistic,,0.9010460092473281,0.84
+Digits 3 vs 8,both,6,logistic-clipped,,0.95891760782233,0.8892307692307693
+Digits 3 vs 8,both,6,course-lines,42,0.5881907071932084,0.5323076923076923
+Digits 3 vs 8,both,6,course-lines-clipped,42,0.6262790873948306,0.5815384615384616
+Digits 3 vs 8,both,6,outlier-lines,42,0.6526567118926703,0.5815384615384616
+Digits 3 vs 8,both,6,course-lines,43,0.6477677556279845,0.5876923076923077
+Digits 3 vs 8,both,6,course-lines-clipped,43,0.7390661714545592,0.6615384615384615
+Digits 3 vs 8,both,6,outlier-lines,43,0.5745092094292428,0.5323076923076923
+Digits 3 vs 8,both,6,course-lines,44,0.5713636019101038,0.5446153846153846
+Digits 3 vs 8,both,6,course-lines-clipped,44,0.6008868339270825,0.556923076923077
+Digits 3 vs 8,both,6,outlier-lines,44,0.5143257788221026,0.5415384615384615
+Digits 3 vs 8,both-double-rate,6,logistic,,0.7940195558250587,0.7138461538461538
+Digits 3 vs 8,both-double-rate,6,logistic-clipped,,0.8826650496475402,0.796923076923077
+Digits 3 vs 8,both-double-rate,6,course-lines,42,0.5081103615553703,0.5169230769230769
+Digits 3 vs 8,both-double-rate,6,course-lines-clipped,42,0.5776548169483817,0.5507692307692308
+Digits 3 vs 8,both-double-rate,6,outlier-lines,42,0.5546880921700903,0.5384615384615384
+Digits 3 vs 8,both-double-rate,6,course-lines,43,0.5516940801940423,0.5538461538461539
+Digits 3 vs 8,both-double-rate,6,course-lines-clipped,43,0.6387099219282953,0.5969230769230769
+Digits 3 vs 8,both-double-rate,6,outlier-lines,43,0.5261881300689759,0.49538461538461537
+Digits 3 vs 8,both-double-rate,6,course-lines,44,0.5059880239520957,0.5015384615384615
+Digits 3 vs 8,both-double-rate,6,course-lines-clipped,44,0.5698097475934207,0.56
+Digits 3 vs 8,both-double-rate,6,outlier-lines,44,0.5213749715758358,0.5292307692307693
+Digits 3 vs 8,clean,7,logistic,,0.9880618509815811,0.9415384615384615
+Digits 3 vs 8,clean,7,logistic-clipped,,0.9903357841279467,0.9476923076923077
+Digits 3 vs 8,clean,7,course-lines,42,0.6130523762601381,0.5753846153846154
+Digits 3 vs 8,clean,7,course-lines-clipped,42,0.6415144394754795,0.5876923076923077
+Digits 3 vs 8,clean,7,outlier-lines,42,0.6357159099522474,0.6153846153846154
+Digits 3 vs 8,clean,7,course-lines,43,0.7830288789509587,0.683076923076923
+Digits 3 vs 8,clean,7,course-lines-clipped,43,0.8199802925793982,0.7230769230769231
+Digits 3 vs 8,clean,7,outlier-lines,43,0.5522246645948609,0.5015384615384615
+Digits 3 vs 8,clean,7,course-lines,44,0.6396573940726142,0.5692307692307692
+Digits 3 vs 8,clean,7,course-lines-clipped,44,0.6931327218979763,0.6307692307692307
+Digits 3 vs 8,clean,7,outlier-lines,44,0.5578715985750019,0.5323076923076923
+Digits 3 vs 8,context-only,7,logistic,,0.9837034791177139,0.916923076923077
+Digits 3 vs 8,context-only,7,logistic-clipped,,0.9949215493064504,0.96
+Digits 3 vs 8,context-only,7,course-lines,42,0.6221102099598271,0.5753846153846154
+Digits 3 vs 8,context-only,7,course-lines-clipped,42,0.6128628818312741,0.563076923076923
+Digits 3 vs 8,context-only,7,outlier-lines,42,0.6346926400363829,0.5815384615384616
+Digits 3 vs 8,context-only,7,course-lines,43,0.6792996285909194,0.6
+Digits 3 vs 8,context-only,7,course-lines-clipped,43,0.7305389221556887,0.6276923076923077
+Digits 3 vs 8,context-only,7,outlier-lines,43,0.6106647464564542,0.5230769230769231
+Digits 3 vs 8,context-only,7,course-lines,44,0.6681952550595012,0.5969230769230769
+Digits 3 vs 8,context-only,7,course-lines-clipped,44,0.6783142575608277,0.6092307692307692
+Digits 3 vs 8,context-only,7,outlier-lines,44,0.48419616463275983,0.5046153846153846
+Digits 3 vs 8,query-only,7,logistic,,0.8993405593875541,0.84
+Digits 3 vs 8,query-only,7,logistic-clipped,,0.9515273250966423,0.8861538461538462
+Digits 3 vs 8,query-only,7,course-lines,42,0.49476995376335936,0.5107692307692308
+Digits 3 vs 8,query-only,7,course-lines-clipped,42,0.5657545668157357,0.5661538461538461
+Digits 3 vs 8,query-only,7,outlier-lines,42,0.5168650041688775,0.5046153846153846
+Digits 3 vs 8,query-only,7,course-lines,43,0.5775032214052906,0.5476923076923077
+Digits 3 vs 8,query-only,7,course-lines-clipped,43,0.6855529447434247,0.6307692307692307
+Digits 3 vs 8,query-only,7,outlier-lines,43,0.5332752217084817,0.49538461538461537
+Digits 3 vs 8,query-only,7,course-lines,44,0.5551428787993633,0.48307692307692307
+Digits 3 vs 8,query-only,7,course-lines-clipped,44,0.5652997801864624,0.5415384615384615
+Digits 3 vs 8,query-only,7,outlier-lines,44,0.5231183203213825,0.49846153846153846
+Digits 3 vs 8,both,7,logistic,,0.8562116273781551,0.796923076923077
+Digits 3 vs 8,both,7,logistic-clipped,,0.955468809217009,0.8953846153846153
+Digits 3 vs 8,both,7,course-lines,42,0.5227014325778823,0.5076923076923077
+Digits 3 vs 8,both,7,course-lines-clipped,42,0.552527855681043,0.556923076923077
+Digits 3 vs 8,both,7,outlier-lines,42,0.5491548548472674,0.5046153846153846
+Digits 3 vs 8,both,7,course-lines,43,0.5548207382702949,0.5353846153846153
+Digits 3 vs 8,both,7,course-lines-clipped,43,0.6384067308421132,0.5815384615384616
+Digits 3 vs 8,both,7,outlier-lines,43,0.537481998029258,0.5076923076923077
+Digits 3 vs 8,both,7,course-lines,44,0.5142499810505571,0.5107692307692308
+Digits 3 vs 8,both,7,course-lines-clipped,44,0.557378913059956,0.5261538461538462
+Digits 3 vs 8,both,7,outlier-lines,44,0.5496854392480861,0.5415384615384615
+Digits 3 vs 8,both-double-rate,7,logistic,,0.6958993405593876,0.6523076923076923
+Digits 3 vs 8,both-double-rate,7,logistic-clipped,,0.8757295535511256,0.7784615384615384
+Digits 3 vs 8,both-double-rate,7,course-lines,42,0.5013264610020466,0.49846153846153846
+Digits 3 vs 8,both-double-rate,7,course-lines-clipped,42,0.5457060562419465,0.5384615384615384
+Digits 3 vs 8,both-double-rate,7,outlier-lines,42,0.5574168119457288,0.5169230769230769
+Digits 3 vs 8,both-double-rate,7,course-lines,43,0.5152353520806489,0.5138461538461538
+Digits 3 vs 8,both-double-rate,7,course-lines-clipped,43,0.5613582960660957,0.56
+Digits 3 vs 8,both-double-rate,7,outlier-lines,43,0.5090957325854619,0.5076923076923077
+Digits 3 vs 8,both-double-rate,7,course-lines,44,0.46771014932161,0.4676923076923077
+Digits 3 vs 8,both-double-rate,7,course-lines-clipped,44,0.524293185780338,0.5384615384615384
+Digits 3 vs 8,both-double-rate,7,outlier-lines,44,0.5220571515197453,0.5169230769230769
+Digits 3 vs 8,clean,8,logistic,,0.9874175699234442,0.9292307692307692
+Digits 3 vs 8,clean,8,logistic-clipped,,0.9901462896990828,0.9415384615384615
+Digits 3 vs 8,clean,8,course-lines,42,0.5290305465019328,0.5169230769230769
+Digits 3 vs 8,clean,8,course-lines-clipped,42,0.5715909952247404,0.556923076923077
+Digits 3 vs 8,clean,8,outlier-lines,42,0.6347305389221558,0.5692307692307692
+Digits 3 vs 8,clean,8,course-lines,43,0.745054195406655,0.6523076923076923
+Digits 3 vs 8,clean,8,course-lines-clipped,43,0.80118244523611,0.7107692307692308
+Digits 3 vs 8,clean,8,outlier-lines,43,0.6171454559235958,0.5415384615384615
+Digits 3 vs 8,clean,8,course-lines,44,0.6013037216705828,0.6061538461538462
+Digits 3 vs 8,clean,8,course-lines-clipped,44,0.69002501326461,0.6461538461538462
+Digits 3 vs 8,clean,8,outlier-lines,44,0.5127719245054195,0.52
+Digits 3 vs 8,context-only,8,logistic,,0.9892746153263094,0.9353846153846154
+Digits 3 vs 8,context-only,8,logistic-clipped,,0.9869627832941712,0.9384615384615385
+Digits 3 vs 8,context-only,8,course-lines,42,0.5346395815963011,0.5446153846153846
+Digits 3 vs 8,context-only,8,course-lines-clipped,42,0.5172060941408323,0.5415384615384615
+Digits 3 vs 8,context-only,8,outlier-lines,42,0.7722276965057226,0.5415384615384615
+Digits 3 vs 8,context-only,8,course-lines,43,0.6595543091033124,0.5876923076923077
+Digits 3 vs 8,context-only,8,course-lines-clipped,43,0.6988933525354355,0.6215384615384615
+Digits 3 vs 8,context-only,8,outlier-lines,43,0.6273781550822406,0.5476923076923077
+Digits 3 vs 8,context-only,8,course-lines,44,0.5431668308951717,0.56
+Digits 3 vs 8,context-only,8,course-lines-clipped,44,0.5311907829909801,0.5446153846153846
+Digits 3 vs 8,context-only,8,outlier-lines,44,0.3239596755855378,0.4461538461538462
+Digits 3 vs 8,query-only,8,logistic,,0.9249223072841658,0.8430769230769231
+Digits 3 vs 8,query-only,8,logistic-clipped,,0.9593344955658303,0.8953846153846153
+Digits 3 vs 8,query-only,8,course-lines,42,0.5155006442810581,0.52
+Digits 3 vs 8,query-only,8,course-lines-clipped,42,0.5520351701659971,0.5230769230769231
+Digits 3 vs 8,query-only,8,outlier-lines,42,0.5271735010990677,0.5323076923076923
+Digits 3 vs 8,query-only,8,course-lines,43,0.6024027893579929,0.5784615384615385
+Digits 3 vs 8,query-only,8,course-lines-clipped,43,0.7072311074054423,0.6184615384615385
+Digits 3 vs 8,query-only,8,outlier-lines,43,0.6256348063366937,0.5292307692307693
+Digits 3 vs 8,query-only,8,course-lines,44,0.5495717425907678,0.5107692307692308
+Digits 3 vs 8,query-only,8,course-lines-clipped,44,0.5792086712650648,0.5538461538461539
+Digits 3 vs 8,query-only,8,outlier-lines,44,0.4895399075267187,0.5323076923076923
+Digits 3 vs 8,both,8,logistic,,0.8953611763814144,0.84
+Digits 3 vs 8,both,8,logistic-clipped,,0.9555067081027817,0.8984615384615384
+Digits 3 vs 8,both,8,course-lines,42,0.5228151292352005,0.5169230769230769
+Digits 3 vs 8,both,8,course-lines-clipped,42,0.5127719245054194,0.5230769230769231
+Digits 3 vs 8,both,8,outlier-lines,42,0.5562040476010005,0.5384615384615384
+Digits 3 vs 8,both,8,course-lines,43,0.5958462821193057,0.5815384615384616
+Digits 3 vs 8,both,8,course-lines-clipped,43,0.6507996664898051,0.6215384615384615
+Digits 3 vs 8,both,8,outlier-lines,43,0.5925490790570758,0.5446153846153846
+Digits 3 vs 8,both,8,course-lines,44,0.5501402258773592,0.5169230769230769
+Digits 3 vs 8,both,8,course-lines-clipped,44,0.522587735920564,0.5046153846153846
+Digits 3 vs 8,both,8,outlier-lines,44,0.43667096187372095,0.48307692307692307
+Digits 3 vs 8,both-double-rate,8,logistic,,0.783786856666414,0.7169230769230769
+Digits 3 vs 8,both-double-rate,8,logistic-clipped,,0.8745925869779427,0.7907692307692308
+Digits 3 vs 8,both-double-rate,8,course-lines,42,0.4890661714545592,0.48
+Digits 3 vs 8,both-double-rate,8,course-lines-clipped,42,0.45287273554157514,0.44
+Digits 3 vs 8,both-double-rate,8,outlier-lines,42,0.5174334874554688,0.5015384615384615
+Digits 3 vs 8,both-double-rate,8,course-lines,43,0.5299780186462517,0.5261538461538462
+Digits 3 vs 8,both-double-rate,8,course-lines-clipped,43,0.546426135071629,0.5076923076923077
+Digits 3 vs 8,both-double-rate,8,outlier-lines,43,0.5264913211551581,0.5138461538461538
+Digits 3 vs 8,both-double-rate,8,course-lines,44,0.48146744485712123,0.49846153846153846
+Digits 3 vs 8,both-double-rate,8,course-lines-clipped,44,0.45994087773819453,0.44
+Digits 3 vs 8,both-double-rate,8,outlier-lines,44,0.48760706435230805,0.5323076923076923
+Digits 3 vs 8,clean,9,logistic,,0.9991283256272265,0.9784615384615385
+Digits 3 vs 8,clean,9,logistic-clipped,,0.9988630334268173,0.9723076923076923
+Digits 3 vs 8,clean,9,course-lines,42,0.5876601227923899,0.5753846153846154
+Digits 3 vs 8,clean,9,course-lines-clipped,42,0.5764799514894261,0.5661538461538461
+Digits 3 vs 8,clean,9,outlier-lines,42,0.5974380353217615,0.5384615384615384
+Digits 3 vs 8,clean,9,course-lines,43,0.789888577275828,0.6984615384615385
+Digits 3 vs 8,clean,9,course-lines-clipped,43,0.8025089062381566,0.7076923076923077
+Digits 3 vs 8,clean,9,outlier-lines,43,0.6043356325324035,0.563076923076923
+Digits 3 vs 8,clean,9,course-lines,44,0.659535359660426,0.5969230769230769
+Digits 3 vs 8,clean,9,course-lines-clipped,44,0.6486773288865306,0.563076923076923
+Digits 3 vs 8,clean,9,outlier-lines,44,0.5548775865989539,0.5323076923076923
+Digits 3 vs 8,context-only,9,logistic,,0.941976805881907,0.8523076923076923
+Digits 3 vs 8,context-only,9,logistic-clipped,,0.9808989615705298,0.9138461538461539
+Digits 3 vs 8,context-only,9,course-lines,42,0.5706814219661943,0.556923076923077
+Digits 3 vs 8,context-only,9,course-lines-clipped,42,0.5804972333813385,0.5446153846153846
+Digits 3 vs 8,context-only,9,outlier-lines,42,0.6082392177669977,0.49846153846153846
+Digits 3 vs 8,context-only,9,course-lines,43,0.7380050026529219,0.676923076923077
+Digits 3 vs 8,context-only,9,course-lines-clipped,43,0.7438793299476996,0.6553846153846153
+Digits 3 vs 8,context-only,9,outlier-lines,43,0.5885696960509361,0.5323076923076923
+Digits 3 vs 8,context-only,9,course-lines,44,0.5418403698931251,0.52
+Digits 3 vs 8,context-only,9,course-lines-clipped,44,0.6451148336238914,0.6030769230769231
+Digits 3 vs 8,context-only,9,outlier-lines,44,0.4577806412491473,0.4707692307692308
+Digits 3 vs 8,query-only,9,logistic,,0.9663836883195634,0.8984615384615384
+Digits 3 vs 8,query-only,9,logistic-clipped,,0.9917380429015387,0.9569230769230769
+Digits 3 vs 8,query-only,9,course-lines,42,0.4810884559993936,0.4646153846153846
+Digits 3 vs 8,query-only,9,course-lines-clipped,42,0.5209012355036762,0.49846153846153846
+Digits 3 vs 8,query-only,9,outlier-lines,42,0.47707117410748123,0.4584615384615385
+Digits 3 vs 8,query-only,9,course-lines,43,0.6255590085651482,0.5969230769230769
+Digits 3 vs 8,query-only,9,course-lines-clipped,43,0.7136739179868111,0.6492307692307693
+Digits 3 vs 8,query-only,9,outlier-lines,43,0.5699992420222846,0.5230769230769231
+Digits 3 vs 8,query-only,9,course-lines,44,0.5601076328355945,0.5661538461538461
+Digits 3 vs 8,query-only,9,course-lines-clipped,44,0.5560145531721368,0.5323076923076923
+Digits 3 vs 8,query-only,9,outlier-lines,44,0.4240885317971651,0.5230769230769231
+Digits 3 vs 8,both,9,logistic,,0.8440081861593269,0.7353846153846154
+Digits 3 vs 8,both,9,logistic-clipped,,0.9520200106116881,0.8861538461538462
+Digits 3 vs 8,both,9,course-lines,42,0.46001667550974,0.4707692307692308
+Digits 3 vs 8,both,9,course-lines-clipped,42,0.5349427726824831,0.5323076923076923
+Digits 3 vs 8,both,9,outlier-lines,42,0.4788524217388009,0.4584615384615385
+Digits 3 vs 8,both,9,course-lines,43,0.6014553172136738,0.5723076923076923
+Digits 3 vs 8,both,9,course-lines-clipped,43,0.6891154400060637,0.6092307692307692
+Digits 3 vs 8,both,9,outlier-lines,43,0.5616993860380504,0.52
+Digits 3 vs 8,both,9,course-lines,44,0.4642234518305161,0.4676923076923077
+Digits 3 vs 8,both,9,course-lines-clipped,44,0.542333055408171,0.5230769230769231
+Digits 3 vs 8,both,9,outlier-lines,44,0.5865989539907527,0.5292307692307693
+Digits 3 vs 8,both-double-rate,9,logistic,,0.780338058061093,0.7169230769230769
+Digits 3 vs 8,both-double-rate,9,logistic-clipped,,0.868149776396574,0.7723076923076924
+Digits 3 vs 8,both-double-rate,9,course-lines,42,0.489956795270219,0.5015384615384615
+Digits 3 vs 8,both-double-rate,9,course-lines-clipped,42,0.5282725687864777,0.5015384615384615
+Digits 3 vs 8,both-double-rate,9,outlier-lines,42,0.5302433108466611,0.5046153846153846
+Digits 3 vs 8,both-double-rate,9,course-lines,43,0.5480557871598575,0.5169230769230769
+Digits 3 vs 8,both-double-rate,9,course-lines-clipped,43,0.5571515197453194,0.5230769230769231
+Digits 3 vs 8,both-double-rate,9,outlier-lines,43,0.5648070946714167,0.5169230769230769
+Digits 3 vs 8,both-double-rate,9,course-lines,44,0.46486773288865313,0.48
+Digits 3 vs 8,both-double-rate,9,course-lines-clipped,44,0.5097021147578261,0.48
+Digits 3 vs 8,both-double-rate,9,outlier-lines,44,0.5632911392405063,0.5323076923076923
+Digits 3 vs 8,clean,10,logistic,,0.9929887061320397,0.9569230769230769
+Digits 3 vs 8,clean,10,logistic-clipped,,0.9925339195027666,0.963076923076923
+Digits 3 vs 8,clean,10,course-lines,42,0.559179110134162,0.5384615384615384
+Digits 3 vs 8,clean,10,course-lines-clipped,42,0.6097551731979081,0.5815384615384616
+Digits 3 vs 8,clean,10,outlier-lines,42,0.5480557871598576,0.5323076923076923
+Digits 3 vs 8,clean,10,course-lines,43,0.7252330781475025,0.6492307692307693
+Digits 3 vs 8,clean,10,course-lines-clipped,43,0.7606306374592589,0.6984615384615385
+Digits 3 vs 8,clean,10,outlier-lines,43,0.5548396877131812,0.5046153846153846
+Digits 3 vs 8,clean,10,course-lines,44,0.6328734935192906,0.5907692307692308
+Digits 3 vs 8,clean,10,course-lines-clipped,44,0.7167816266201774,0.676923076923077
+Digits 3 vs 8,clean,10,outlier-lines,44,0.5601834306071402,0.5476923076923077
+Digits 3 vs 8,context-only,10,logistic,,0.9844614568331691,0.9507692307692308
+Digits 3 vs 8,context-only,10,logistic-clipped,,0.9855226256348064,0.9323076923076923
+Digits 3 vs 8,context-only,10,course-lines,42,0.6125217918593193,0.5723076923076923
+Digits 3 vs 8,context-only,10,course-lines-clipped,42,0.5763283559463352,0.5507692307692308
+Digits 3 vs 8,context-only,10,outlier-lines,42,0.7514212082164785,0.52
+Digits 3 vs 8,context-only,10,course-lines,43,0.6793375274766922,0.5938461538461538
+Digits 3 vs 8,context-only,10,course-lines-clipped,43,0.6516334419768058,0.5907692307692308
+Digits 3 vs 8,context-only,10,outlier-lines,43,0.6673235806867278,0.5907692307692308
+Digits 3 vs 8,context-only,10,course-lines,44,0.697415295990298,0.5907692307692308
+Digits 3 vs 8,context-only,10,course-lines-clipped,44,0.6824452361100584,0.6153846153846154
+Digits 3 vs 8,context-only,10,outlier-lines,44,0.37095429394375806,0.4492307692307692
+Digits 3 vs 8,query-only,10,logistic,,0.9154854847267491,0.8461538461538461
+Digits 3 vs 8,query-only,10,logistic-clipped,,0.9588039111650117,0.8892307692307693
+Digits 3 vs 8,query-only,10,course-lines,42,0.5188357462290608,0.5076923076923077
+Digits 3 vs 8,query-only,10,course-lines-clipped,42,0.562078374895778,0.5384615384615384
+Digits 3 vs 8,query-only,10,outlier-lines,42,0.5431668308951717,0.5046153846153846
+Digits 3 vs 8,query-only,10,course-lines,43,0.5610172060941409,0.5292307692307693
+Digits 3 vs 8,query-only,10,course-lines-clipped,43,0.654589555067081,0.6123076923076923
+Digits 3 vs 8,query-only,10,outlier-lines,43,0.5174713863412416,0.5015384615384615
+Digits 3 vs 8,query-only,10,course-lines,44,0.5554081709997726,0.5230769230769231
+Digits 3 vs 8,query-only,10,course-lines-clipped,44,0.5714393996816494,0.5692307692307692
+Digits 3 vs 8,query-only,10,outlier-lines,44,0.5440006063821723,0.5076923076923077
+Digits 3 vs 8,both,10,logistic,,0.8870992192829531,0.8153846153846154
+Digits 3 vs 8,both,10,logistic-clipped,,0.9438338512847723,0.88
+Digits 3 vs 8,both,10,course-lines,42,0.5059880239520957,0.5138461538461538
+Digits 3 vs 8,both,10,course-lines-clipped,42,0.5254301523535209,0.5353846153846153
+Digits 3 vs 8,both,10,outlier-lines,42,0.5861441673614796,0.49846153846153846
+Digits 3 vs 8,both,10,course-lines,43,0.5739028272568787,0.556923076923077
+Digits 3 vs 8,both,10,course-lines-clipped,43,0.5882665049647541,0.5692307692307692
+Digits 3 vs 8,both,10,outlier-lines,43,0.607557037823088,0.52
+Digits 3 vs 8,both,10,course-lines,44,0.527685136057,0.5261538461538462
+Digits 3 vs 8,both,10,course-lines-clipped,44,0.5348290760251648,0.5353846153846153
+Digits 3 vs 8,both,10,outlier-lines,44,0.5133025089062382,0.5353846153846153
+Digits 3 vs 8,both-double-rate,10,logistic,,0.8013340407792011,0.7415384615384616
+Digits 3 vs 8,both-double-rate,10,logistic-clipped,,0.8924050632911392,0.8061538461538461
+Digits 3 vs 8,both-double-rate,10,course-lines,42,0.5234973091791101,0.5169230769230769
+Digits 3 vs 8,both-double-rate,10,course-lines-clipped,42,0.5236868036079739,0.5107692307692308
+Digits 3 vs 8,both-double-rate,10,outlier-lines,42,0.5873190328204351,0.5107692307692308
+Digits 3 vs 8,both-double-rate,10,course-lines,43,0.552527855681043,0.5446153846153846
+Digits 3 vs 8,both-double-rate,10,course-lines-clipped,43,0.5678390055332373,0.5538461538461539
+Digits 3 vs 8,both-double-rate,10,outlier-lines,43,0.570719320851967,0.5015384615384615
+Digits 3 vs 8,both-double-rate,10,course-lines,44,0.5416508754642614,0.5507692307692308
+Digits 3 vs 8,both-double-rate,10,course-lines-clipped,44,0.5008337754870007,0.5046153846153846
+Digits 3 vs 8,both-double-rate,10,outlier-lines,44,0.4821875236868036,0.49846153846153846
