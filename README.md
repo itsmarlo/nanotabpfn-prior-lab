@@ -2,7 +2,7 @@
 
 An empty office measures **21.00°C**. We inject an error into the thermometer reading, which now says **15.65°C**. The room is still empty. Can a model learn from practice examples where the measurement changes and the answer stays the same?
 
-[Watch the narrated experiment with English captions](occupancy-walkthrough.mp4) · [Prior Labs Advent, Day 22](https://platform.priorlabs.ai/advent/day/22)
+[Watch the silent walkthrough (62 seconds, 1080p)](occupancy-walkthrough.mp4) · [Prior Labs Advent, Day 22](https://platform.priorlabs.ai/advent/day/22)
 
 The example comes from the second labeled row of our first office split. The readings and occupancy labels are real. We simulated the faults so we could give every model exactly the same errors.
 
