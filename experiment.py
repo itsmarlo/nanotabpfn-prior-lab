@@ -155,13 +155,13 @@ def score(dataset, condition, split, prior, seed, labels, probabilities):
     }
 
 
-def real_splits():
-    for dataset, x, y in real_datasets():
+def real_splits(datasets=None):
+    for dataset, x, y in (real_datasets() if datasets is None else datasets):
         splitter = StratifiedShuffleSplit(n_splits=SPLITS, train_size=CONTEXT_SIZE,
                                          random_state=2201)
         for split, (context, query) in enumerate(splitter.split(x, y), start=1):
             # A context-constant column has no reliable scale.
-            active = x[context].std(axis=0) > 0
+            active = np.ptp(x[context], axis=0) > 0
             yield dataset, split, x[context][:, active], y[context], x[query][:, active], y[query]
 
 

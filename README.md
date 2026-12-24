@@ -2,9 +2,11 @@
 
 An empty office measures **21.00°C**. We inject an error into the thermometer reading, which now says **15.65°C**. The room is still empty. Can a model learn from practice examples where the measurement changes and the answer stays the same?
 
-[Watch the silent walkthrough (62 seconds, 1080p)](occupancy-walkthrough.mp4) · [Prior Labs Advent, Day 22](https://platform.priorlabs.ai/advent/day/22)
+[Watch the silent walkthrough (84 seconds, 1080p)](occupancy-walkthrough.mp4) · [All nine datasets](results/report.md) · [Trained weights](#scores-and-trained-weights) · [Prior Labs Advent, Day 22](https://platform.priorlabs.ai/advent/day/22)
 
-The example comes from the second labeled row of our first office split. The readings and occupancy labels are real. We simulated the faults so we could give every model exactly the same errors.
+**Hypothesis.** If the practice tables sometimes contain wrong measurements with correct labels, nanoTabPFN will rank occupied rooms more reliably when spikes affect both calibration and later readings.
+
+**Result.** With 8% spikes in both sets, all three training seeds beat the course model in both rooms. Mean ROC AUC rose by **0.127 in the office** and **0.105 in the lab**. The advantage disappeared on clean data and varied when a sensor froze. Across nine datasets, simply clipping the course model’s inputs scored higher on average than changing the prior.
 
 ## What changed and why
 
@@ -12,7 +14,9 @@ The **prior** is the recipe that generates practice tables. The [course baseline
 
 On each table, nanoTabPFN gets some labeled rows (the **context**) and guesses the hidden labels of the other rows (the **queries**). Training updates the model after each batch of guesses. By the end, it has practiced on 24,000 tables. When we give it a real room's examples, the weights stay fixed.
 
-**Our hypothesis** was that a model trained with occasional measurement errors would rank occupied readings above empty ones more reliably when both the examples and new readings contain spikes. We also tested clean data to measure the cost.
+Imagine Sprout sorting dots above and below a line. You color each dot according to its side, slide a few dots across the line without changing their colors, then hide some colors for Sprout to guess. Now a dot far from the others can be misleading. A model that trusts every extreme value can make a very confident mistake, which costs more during training than a cautious guess.
+
+![A measurement error moves a blue dot below the line among orange squares. It keeps its original label.](prior.svg)
 
 We changed one step in [the training loop](experiment.py). After generating the labels, we independently gave each feature value an 8% chance of moving up or down by six standard deviations. We measured the scale of each column using its clean labeled rows. This makes the size of a glitch relative to the sensor's usual variation, whether it measures degrees or parts per million.
 
@@ -21,7 +25,7 @@ We changed one step in [the training loop](experiment.py). After generating the 
 | Recorded | 21.00°C | 24.36% | 0 lux | 443 ppm | Empty |
 | With the injected spike | **15.65°C** | 24.36% | 0 lux | 443 ppm | Empty |
 
-Why keep the label? A thermometer can give a false reading even when nobody enters or leaves the room. Keeping the original answer gives the model a reason to use the other measurements when one looks suspicious. The experiment measures whether predictions improve. It cannot tell us exactly which cues the model used.
+This is the second labeled row of the first office split. We simulated the spike. Why keep the label? A thermometer can give a false reading even when nobody enters or leaves the room. Keeping the original answer gives the model a reason to use the other measurements when one looks suspicious. The experiment measures whether predictions improve. It cannot tell us exactly which cues the model used.
 
 ## What happened in two real rooms?
 
@@ -36,68 +40,63 @@ We gave each model 32 earlier readings, half occupied and half empty, then score
 
 At the 8% training spike rate, **all three matched training seeds improved in both rooms** when both sets contained spikes. On clean readings the course model beat the outlier prior in both rooms. In the lab, clipping extreme values before fitting logistic regression worked best across all five conditions.
 
-## Does it help beyond those rooms?
+## What if a sensor gets stuck?
 
-We tested four more real datasets. With 8% spikes in both sets of rows, the largest gains came from iris and wine. Breast cancer lost 0.073 AUC with spikes, and digits barely changed. On average, the gain with spikes came with a 0.030 loss on clean data.
+We kept calibration clean and froze the CO₂ channel at its first later reading for all 1,024 queries. Every other measurement and label stayed unchanged. This failure never appeared in training.
 
-| Dataset | Course · clean | Outlier prior · clean | Course · spikes | Outlier prior · spikes | Δ spikes |
+| Room | Course | Outlier prior | Δ AUC | Course + clipping | Logistic + clipping |
 |:--|--:|--:|--:|--:|--:|
-| Breast cancer | 0.544 | 0.583 | 0.445 | 0.372 | -0.073 |
-| Iris 1 vs 2 | 0.982 | 0.951 | 0.805 | 0.949 | +0.144 |
-| Wine 1 vs 2 | 0.869 | 0.813 | 0.647 | 0.752 | +0.104 |
-| Digits 3 vs 8 | 0.642 | 0.570 | 0.552 | 0.553 | +0.001 |
-| **Mean** | 0.759 | 0.729 | 0.612 | 0.656 | +0.044 |
+| Office | 0.907 | 0.943 | +0.036 | 0.903 | 0.992 |
+| Lab | 0.927 | 0.888 | −0.039 | 0.878 | 1.000 |
 
-Each of the four tasks contributes equally. The mean change with spikes ranged from −0.066 to +0.147 across training seeds. That spread makes the four-task average sensitive to initialization and the practice tables each seed generated.
+The average difference was **−0.002**. Only seed 44 improved in the office. A frozen sensor can report a perfectly ordinary value for hours. Our model sees rows without timestamps, so it has no direct way to check how long a reading has stayed the same.
 
-### Why the location of a glitch matters
+## How far does the result travel?
 
-A bad **context** value can affect many predictions. The model uses those rows to calculate each column's mean and standard deviation and to look up labeled examples. A bad **query** value affects the row being scored. We tested the two cases separately, reusing the same spikes.
+We added seven binary tasks to the two rooms. For each dataset we compared the same checkpoints on the same rows, first clean and then with simulated spikes. Only the two room datasets test occupancy. The other seven test whether the effect carries over to different kinds of measurements.
 
-Across the four tasks, the outlier prior gained **0.046 AUC** when only the context had spikes. When only queries had spikes, it lost **0.091 AUC** and all three seeds declined on average. A clean calibration set followed by a faulty sensor is a different problem from faults throughout calibration and use.
+| Dataset | Clean Δ AUC | Course with spikes | Outlier with spikes | Δ AUC with spikes |
+|:--|--:|--:|--:|--:|
+| Office | −0.013 | 0.830 | 0.958 | +0.127 |
+| Lab | −0.054 | 0.732 | 0.837 | +0.105 |
+| Breast cancer | +0.039 | 0.445 | 0.372 | −0.073 |
+| Iris 1 vs 2 | −0.031 | 0.805 | 0.949 | +0.144 |
+| Wine 1 vs 2 | −0.056 | 0.647 | 0.752 | +0.104 |
+| Digits 3 vs 8 | −0.072 | 0.552 | 0.553 | +0.001 |
+| Sonar | −0.038 | 0.603 | 0.606 | +0.003 |
+| Ionosphere | −0.075 | 0.641 | 0.631 | −0.009 |
+| Banknote | +0.058 | 0.488 | 0.519 | +0.031 |
+| **Mean** | **−0.027** | **0.638** | **0.686** | **+0.048** |
 
-<details>
-<summary>All five conditions and preprocessing controls on the four bundled tasks</summary>
+Δ is outlier minus course, computed before rounding. Each dataset counts equally. The average change with spikes was **+0.110, −0.032 and +0.066** for seeds 42, 43 and 44. On breast cancer and banknote data the course model even ranked below chance with spikes. Three seeds leave considerable uncertainty.
 
-| Where spikes appear | Course | Outlier prior | Δ prior | Course + clipping | Logistic | Logistic + clipping |
+### Would simpler preprocessing work?
+
+| Location of spikes | Course | Outlier prior | Δ AUC | Course + clipping | Logistic | Logistic + clipping |
 |:--|--:|--:|--:|--:|--:|--:|
-| Clean | 0.759 | 0.729 | -0.030 | 0.769 | 0.992 | 0.993 |
-| Labeled context only, 8% | 0.637 | 0.683 | +0.046 | 0.689 | 0.970 | 0.981 |
-| Unlabeled queries only, 8% | 0.716 | 0.624 | -0.091 | 0.738 | 0.904 | 0.948 |
-| Both, 8% | 0.612 | 0.656 | +0.044 | 0.676 | 0.866 | 0.933 |
-| Both, 16% | 0.529 | 0.619 | +0.090 | 0.579 | 0.766 | 0.846 |
+| Clean | 0.771 | 0.744 | −0.027 | 0.770 | 0.956 | 0.956 |
+| Context only, 8% | 0.711 | 0.732 | +0.020 | 0.739 | 0.917 | 0.932 |
+| Queries only, 8% | 0.700 | 0.669 | −0.031 | 0.726 | 0.839 | 0.893 |
+| Both, 8% | 0.638 | 0.686 | +0.048 | 0.699 | 0.804 | 0.868 |
+| Both, 16% | 0.581 | 0.655 | +0.075 | 0.629 | 0.711 | 0.782 |
 
-</details>
+A bad context value can change every prediction because the model uses the labeled rows to normalize each column. A bad query value affects just that row. When spikes began only after calibration, the outlier prior lost 0.031 AUC on average.
 
-<details>
-<summary>All five conditions and preprocessing controls in the two rooms</summary>
+For a new dataset I would try clipped logistic regression first. It led the nine-task average in every spike condition. The strongest case for changing the prior is narrower. In the office with spikes throughout, it beat even clipped logistic regression by 0.081 AUC.
 
-| Dataset | Where spikes appear | Course | Outlier prior | Δ prior | Course + clipping | Logistic | Logistic + clipping |
-|:--|:--|--:|--:|--:|--:|--:|--:|
-| Office | Clean | 0.959 | 0.945 | -0.013 | 0.954 | 0.994 | 0.993 |
-| Office | Context only, 8% | 0.918 | 0.978 | +0.060 | 0.922 | 0.973 | 0.968 |
-| Office | Queries only, 8% | 0.902 | 0.917 | +0.015 | 0.909 | 0.876 | 0.907 |
-| Office | Both, 8% | 0.830 | 0.958 | +0.127 | 0.843 | 0.867 | 0.877 |
-| Office | Both, 16% | 0.711 | 0.924 | +0.213 | 0.741 | 0.758 | 0.797 |
-| Lab | Clean | 0.920 | 0.866 | -0.054 | 0.868 | 0.999 | 1.000 |
-| Lab | Context only, 8% | 0.987 | 0.937 | -0.050 | 0.988 | 0.988 | 0.995 |
-| Lab | Queries only, 8% | 0.745 | 0.842 | +0.097 | 0.766 | 0.852 | 0.933 |
-| Lab | Both, 8% | 0.732 | 0.837 | +0.105 | 0.852 | 0.822 | 0.920 |
-| Lab | Both, 16% | 0.693 | 0.783 | +0.090 | 0.784 | 0.730 | 0.837 |
-
-</details>
+[Inspect all five methods and paired seed differences](results/report.md)
 
 ## How we kept the comparison fair
 
 - **Matched training.** We reproduced the course's first fast run with two attention blocks, 48-dimensional embeddings, four heads, 32 tables per batch and 750 AdamW steps. The learning rate starts at 0.001 and follows a cosine schedule. Both versions use seeds 42, 43 and 44. A separate random generator adds spikes so each pair starts with identical weights and underlying tables. The course model at seed 42 scored 79.8% mean accuracy on the three fixed synthetic tasks. The cookbook reports 80.0%.
 - **Later readings from each room.** The office uses temperature, humidity, light and CO₂ from `datatraining.txt` and later `datatest2.txt`. The lab uses 13 temperature, light, sound and CO₂ channels from December for calibration and January for testing. Any positive count means occupied. We drew ten sets of 32 examples per room and reused the same 1,024 evenly spaced later rows. [UCI Occupancy Detection](https://doi.org/10.24432/C5X01N) · [UCI Room Occupancy Estimation](https://doi.org/10.24432/C5P605)
-- **Four other datasets.** Each task uses ten stratified splits with 32 labeled examples and all remaining rows for testing. Digit pixels serve as table columns. [scikit-learn datasets](https://scikit-learn.org/stable/datasets/toy_dataset.html)
+- **Seven other datasets.** Each task uses ten stratified splits with 32 labeled examples and all remaining rows for testing. Four come from [scikit-learn](https://scikit-learn.org/stable/datasets/toy_dataset.html), with digit pixels treated as columns. The three follow-up UCI tasks use every numeric input in [Sonar](https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks) (208 rows, M positive), [Ionosphere](https://archive.ics.uci.edu/dataset/52/ionosphere) (351 rows, g positive) and [Banknote Authentication](https://archive.ics.uci.edu/dataset/267/banknote+authentication) (1,372 rows, 1 positive). These are random row splits, so related observations may occur on both sides.
 - **Identical inputs.** We dropped columns constant in the clean context and reused each corrupted table across methods. We also doubled the spike rate to 16% while keeping the spike size fixed. For the clipping controls, we estimated quartiles from the observed labeled rows and restricted both sets to 1.5 interquartile ranges beyond those quartiles. Columns with zero interquartile range passed through unchanged.
-- **Scoring.** We averaged ROC AUC across ten splits and, for nanoTabPFN, three training seeds. Differences use unrounded scores. The splits share rows. The 8% test deliberately matches training, and even the 16% test uses the same spike shape. Sensor drift, outages and real failure rates remain open questions.
+- **Scoring.** We averaged ROC AUC across ten splits and, for nanoTabPFN, three training seeds. Differences use unrounded scores. The splits share rows. The 8% test deliberately matches training, and even the 16% test uses the same spike shape. The CO₂ freeze is a separate simulation. We have no field measurements of fault rates.
 
 ## Reproduce the experiment
 
-On an Apple M5 CPU, training all six checkpoints took **105.2 seconds** in total (16.6–18.6 seconds each). Evaluating the two rooms from saved weights took another 34 seconds. A second CPU training run reproduced every saved parameter and all 560 original score rows exactly.
+On an Apple M5 CPU, training all six checkpoints took **105.2 seconds** in total (16.6–18.6 seconds each). Evaluating the two rooms from saved weights took another 34 seconds. A repeat CPU run took **1 minute 57 seconds** including the initial evaluation. It reproduced every saved parameter and all 560 original score rows exactly. The additional robustness tests below run separately.
 
 From the repository root, use Python 3.12 and run
 
@@ -108,19 +107,23 @@ python -m pip install -r requirements.txt
 python experiment.py --device cpu --output reproduced
 ```
 
-The runner uses CUDA or Apple Metal when available and falls back to CPU. Use `--device cpu` to force CPU. A short end-to-end check is `python experiment.py --steps 2 --seeds 99 --output smoke`.
+By default the runner uses CUDA or Apple Metal when available and falls back to CPU. Use `--device cpu` to force CPU. A short end-to-end check is `python experiment.py --steps 2 --seeds 99 --output smoke`.
 
-Run the four-task stress test with `python robustness.py --checkpoints reproduced --output reproduced/robustness.csv`. To use the six published checkpoints instead, omit `--checkpoints reproduced` in either evaluation command.
+Run `python -m unittest` for offline checks of the corruption patterns and score files. To check the published numbers without installing PyTorch, run `python3 report.py` with Python 3.10 or newer. It checks every expected dataset, condition, split, model and seed before calculating the tables.
 
-To rerun the occupancy benchmark, download the original UCI archives and pass their directory to the same runner.
+To rerun all evaluations, use the commands below. The download script checks SHA-256 hashes and reuses local files. The three extra UCI tasks took about 40 seconds on CPU and the freeze test took 8 seconds. To skip training, set `weights=results` and keep the output directory separate.
 
 ```sh
-mkdir -p .data
-curl -fL 'https://archive.ics.uci.edu/static/public/357/occupancy%2Bdetection.zip' \
-  -o .data/occupancy-detection.zip
-curl -fL 'https://archive.ics.uci.edu/static/public/864/room%2Boccupancy%2Bestimation.zip' \
-  -o .data/room-occupancy-estimation.zip
-python robustness.py --occupancy-data .data --checkpoints reproduced --output reproduced/occupancy.csv
+sh fetch-data.sh
+weights=reproduced
+mkdir -p reproduced
+if [ "$weights" = results ]; then cp results/run.json reproduced/run.json; fi
+python robustness.py --checkpoints "$weights" --output reproduced/robustness.csv
+python robustness.py --occupancy-data .data --checkpoints "$weights" --output reproduced/occupancy.csv
+python robustness.py --transfer-data .data --checkpoints "$weights" --output reproduced/transfer.csv
+python robustness.py --freeze-data .data --checkpoints "$weights" --output reproduced/freeze.csv
+python report.py reproduced > reproduced/report.md
+diff -u results/report.md reproduced/report.md
 ```
 
 ## Scores and trained weights
@@ -128,6 +131,7 @@ python robustness.py --occupancy-data .data --checkpoints reproduced --output re
 - [Per-split scores](results/scores.csv) include ROC AUC and accuracy.
 - [Robustness scores](results/robustness.csv) include every follow-up condition, split, and checkpoint.
 - [Occupancy scores](results/occupancy.csv) include every calibration draw and checkpoint on both sensor datasets.
+- [Transfer scores](results/transfer.csv) and [frozen CO₂ scores](results/freeze.csv) cover the follow-up tests.
 - [Run metadata](results/run.json) records seeds, device, and elapsed pretraining time per checkpoint.
 - [Course checkpoint](results/course-lines-42.pt) and [outlier checkpoint](results/outlier-lines-42.pt) are PyTorch state dictionaries. The results directory includes both checkpoints for seeds 42, 43, and 44.
 

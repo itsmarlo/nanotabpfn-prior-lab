@@ -65,8 +65,30 @@ def occupancy_splits(directory):
                 rng.choice(rows, CONTEXT_SIZE // 2, replace=False) for rows in by_class
             ]))
             active = np.ptp(context_pool[context], axis=0) > 0
+            if not active[-1]:
+                raise ValueError("CO2 is constant in the calibration sample")
             yield (dataset, split, context_pool[context][:, active], context_labels[context],
                    query_pool[query][:, active], query_labels[query])
+
+
+def transfer_datasets(directory):
+    for name, filename, positive in (
+        ("Sonar", "sonar.all-data", "M"),
+        ("Ionosphere", "ionosphere.data", "g"),
+        ("Banknote", "banknote.txt", "1"),
+    ):
+        with (directory / filename).open(newline="") as file:
+            rows = list(csv.reader(file))
+        x = np.asarray([row[:-1] for row in rows], dtype=np.float32)
+        y = np.asarray([row[-1] == positive for row in rows], dtype=int)
+        yield name, x, y
+
+
+def frozen_co2(context, query, split):
+    """Both room schemas put CO2 last. Hold its first later reading."""
+    frozen = query.copy()
+    frozen[:, -1] = query[0, -1]
+    yield "frozen-co2", context, frozen
 
 
 def load_checkpoints(directory):
@@ -109,9 +131,9 @@ def clip_to_context(context, query):
     return np.clip(context, lower, upper), np.clip(query, lower, upper)
 
 
-def evaluate_robustness(models, splits):
+def evaluate_robustness(models, splits, conditions=stress_conditions):
     for dataset, split, context, context_y, query, query_y in splits:
-        for condition, context_x, query_x in stress_conditions(context, query, split):
+        for condition, context_x, query_x in conditions(context, query, split):
             clipped_context, clipped_query = clip_to_context(context_x, query_x)
             yield score(dataset, condition, split, "logistic", "", query_y,
                         logistic_probabilities(context_x, context_y, query_x))
@@ -128,19 +150,30 @@ def evaluate_robustness(models, splits):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoints", type=Path, default=Path("results"))
-    parser.add_argument("--occupancy-data", type=Path, help="directory with the two UCI archives")
+    data = parser.add_mutually_exclusive_group()
+    data.add_argument("--transfer-data", type=Path, help="directory with three UCI text files")
+    data.add_argument("--freeze-data", type=Path, help="room archives for CO2 freeze test")
+    data.add_argument("--occupancy-data", type=Path, help="directory with the two UCI archives")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
 
     torch.set_num_threads(2)
     models = load_checkpoints(args.checkpoints)
-    if args.occupancy_data is None:
+    conditions = stress_conditions
+    if args.transfer_data:
+        splits = real_splits(transfer_datasets(args.transfer_data))
+        output = args.output or Path("results/transfer.csv")
+    elif args.freeze_data:
+        splits = occupancy_splits(args.freeze_data)
+        conditions = frozen_co2
+        output = args.output or Path("results/freeze.csv")
+    elif args.occupancy_data is None:
         splits = real_splits()
         output = args.output or Path("results/robustness.csv")
     else:
         splits = occupancy_splits(args.occupancy_data)
         output = args.output or Path("results/occupancy.csv")
-    scores = list(evaluate_robustness(models, splits))
+    scores = list(evaluate_robustness(models, splits, conditions))
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(scores[0]), lineterminator="\n")

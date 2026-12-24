@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" role="img" aria-labelledby="title desc">
+  <title id="title">One practice table before and after a faulty measurement</title>
+  <desc id="desc">The blue circle starts above a diagonal line. A faulty second measurement moves it below the line among orange squares. Its original label stays blue.</desc>
+  <defs>
+    <g id="table">
+      <rect width="410" height="186" rx="12" fill="#152c40"/>
+      <path d="M25 168L385 18" fill="none" stroke="#b1c6d9" stroke-width="2" stroke-dasharray="6 6"/>
+      <g fill="#79baff">
+        <circle cx="50" cy="61" r="7"/><circle cx="96" cy="113" r="7"/>
+        <circle cx="125" cy="31" r="7"/><circle cx="180" cy="83" r="7"/>
+        <circle cx="277" cy="41" r="7"/><circle cx="62" cy="135" r="7"/>
+      </g>
+      <g fill="#ffb28e">
+        <rect x="131" y="139" width="13" height="13"/><rect x="182" y="113" width="13" height="13"/>
+        <rect x="279" y="127" width="13" height="13"/><rect x="343" y="74" width="13" height="13"/>
+        <rect x="317" y="151" width="13" height="13"/><rect x="303" y="63" width="13" height="13"/>
+      </g>
+    </g>
+    <circle id="focus" r="10" stroke="white" stroke-width="3" fill="#79baff"/>
+  </defs>
+  <rect width="920" height="320" rx="16" fill="#0b1926"/>
+  <g font-family="Arial, sans-serif" fill="#f3faf9" font-size="21" font-weight="bold">
+    <text x="34" y="41">1. Assign labels using the line</text>
+    <text x="476" y="41">2. Change one measurement</text>
+    <use href="#table" x="34" y="62"/><use href="#table" x="476" y="62"/>
+    <use href="#focus" x="264" y="98"/>
+    <circle cx="706" cy="98" r="10" stroke="#b1c6d9" stroke-width="2" fill="none"/>
+    <path d="M706 114V183 M698 173L706 183L714 173" stroke="white" stroke-width="3" fill="none"/>
+    <use href="#focus" x="706" y="203"/>
+    <g font-size="18" font-weight="normal">
+      <text x="34" y="287">The highlighted dot starts above the line.</text>
+      <text x="476" y="287">It crosses the line and keeps its blue label.</text>
+    </g>
+  </g>
+</svg>
